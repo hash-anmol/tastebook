@@ -89,26 +89,37 @@ function syncChrome() {
   if (location.hash !== hash) history.replaceState(null, '', hash);
 }
 
-let queue = Promise.resolve();
+// Navigation coalesces: every input only moves `desired`; one runner turns leaves until
+// the book catches up. Fast key presses become one longer jump instead of a long queue
+// of full-length turns, and a reversal never replays stale steps.
+let desired = 0;
+let busy = null;
+const clampView = (v) => Math.max(0, Math.min(viewCount() - 1, v));
+const step = (d) => go(desired + d);
 function go(target, { instant = false } = {}) {
-  queue = queue.then(async () => {
-    target = Math.max(0, Math.min(viewCount() - 1, target));
-    if (target === view) return;
-    if (instant) { view = target; render(); return; }
+  desired = clampView(target);
+  if (instant) { if (!busy) { view = desired; render(); } return Promise.resolve(); }
+  if (!busy) busy = run().finally(() => { busy = null; });
+  return busy;
+}
+async function run() {
+  while (view !== desired) {
+    const target = desired;
     const dir = target > view ? 1 : -1;
     const [cl, cr] = viewPages(view);
     const [nl, nr] = viewPages(target);
-    const ghosts = Math.min(3, Math.abs(target - view) - 1);
+    const gap = Math.abs(target - view);
+    const ghosts = Math.min(3, gap - 1);
     const p = progressOf(target);
     view = target;
     syncChrome();
+    const ms = gap > 1 ? 760 : 900;
     if (dir > 0) {
-      await b3.turn(1, { front: cr, back: single ? null : nl, under: nr, landed: single ? null : nl, progressTo: p, ghosts });
+      await b3.turn(1, { front: cr, back: single ? null : nl, under: nr, landed: single ? null : nl, progressTo: p, ghosts, ms });
     } else {
-      await b3.turn(-1, { front: nr, back: single ? null : cl, under: nl, landed: nr, progressTo: p, ghosts });
+      await b3.turn(-1, { front: nr, back: single ? null : cl, under: nl, landed: nr, progressTo: p, ghosts, ms });
     }
-  });
-  return queue;
+  }
 }
 const goPage = (i) => go(viewOfPage(i));
 
@@ -120,7 +131,7 @@ async function openBook(toView) {
   isOpen = true;
   body.classList.remove('is-closed');
   body.classList.add('is-opening');
-  view = 0;
+  view = desired = 0;
   render();
   await b3.openBook();
   body.classList.remove('is-opening');
@@ -132,7 +143,7 @@ async function closeBook() {
   isOpen = false;
   body.classList.remove('is-open');
   body.classList.add('is-closed');
-  view = 0;
+  view = desired = 0;
   await b3.closeBook();
   history.replaceState(null, '', location.pathname + location.search);
 }
@@ -142,7 +153,7 @@ b3.onResize = (s) => {
   const page = firstPageOf(view) + (single ? 0 : 1);
   single = s;
   body.classList.toggle('is-single', single);
-  view = viewOfPage(page);
+  view = desired = viewOfPage(page);
   if (isOpen) render();
 };
 b3.onResize(b3.single);
@@ -217,8 +228,8 @@ document.addEventListener('click', (e) => {
     const act = a.dataset.action;
     if (act === 'open') openBook();
     if (act === 'home') closeBook();
-    if (act === 'prev') go(view - 1);
-    if (act === 'next') go(view + 1);
+    if (act === 'prev') step(-1);
+    if (act === 'next') step(1);
     if (act === 'index') toggleIndex();
     if (act === 'close-index') toggleIndex(false);
     if (act === 'agents') toggleAgents(true);
@@ -240,11 +251,11 @@ stage.addEventListener('pointerup', (e) => {
   down = null;
   if (e.target.closest('a, button')) return;
   if (!isOpen) { if (e.target.closest('.board, .page, .edge, .spine')) openBook(); return; }
-  if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) && dt < 800) { go(view + (dx < 0 ? 1 : -1)); return; }
+  if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) && dt < 800) { step(dx < 0 ? 1 : -1); return; }
   if (Math.abs(dx) < 6 && Math.abs(dy) < 6 && e.target.closest('.page')) {
     const pageEl = e.target.closest('.page');
-    if (pageEl.classList.contains('page--right') || single) go(view + 1);
-    else go(view - 1);
+    if (pageEl.classList.contains('page--right') || single) step(1);
+    else step(-1);
   }
 });
 
@@ -254,15 +265,15 @@ addEventListener('wheel', (e) => {
   const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
   if (Math.abs(d) < 18 || performance.now() < wheelLock) return;
   wheelLock = performance.now() + 900;
-  go(view + (d > 0 ? 1 : -1));
+  step(d > 0 ? 1 : -1);
 }, { passive: true });
 
 addEventListener('keydown', (e) => {
   if (e.target.matches('input, textarea')) { if (e.key === 'Escape') toggleIndex(false); return; }
   if (e.key === 'Escape') { toggleIndex(false); toggleAgents(false); return; }
   if (!isOpen) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight') { e.preventDefault(); openBook(); } return; }
-  if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(view + 1); }
-  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(view - 1); }
+  if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); step(1); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); step(-1); }
   if (e.key === 'Home') go(0);
   if (e.key === 'End') go(viewCount() - 1);
   if (e.key.toLowerCase() === 'i') { e.preventDefault(); toggleIndex(); }

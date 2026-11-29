@@ -84,7 +84,7 @@ if (only !== 'films') {
         try {
           const resp = await page.goto(e.url, { waitUntil: 'domcontentloaded', timeout: 40000 });
           await page.waitForLoadState('networkidle', { timeout: 12000 }).catch(() => {});
-          await page.waitForTimeout(3000);
+          await page.waitForTimeout(Number(process.env.WAIT) || 3000);
           for (const t of ['Accept all', 'Accept', 'Got it', 'I agree', 'Allow all', 'OK', 'Reject all', 'Decline']) {
             const b = page.getByRole('button', { name: t, exact: true });
             if (await b.count().catch(() => 0)) { await b.first().click({ timeout: 800 }).catch(() => {}); break; }
