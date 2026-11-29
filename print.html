@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tastebook — flat edition</title>
+  <meta name="description" content="Every page of Tastebook in one scrollable, printable document." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    html, body { overflow: auto; height: auto; }
+    body { background: #1b1916; }
+    .flat-bar { position: sticky; top: 0; z-index: 5; display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 14px 22px; background: rgba(14,13,12,0.85); backdrop-filter: blur(12px); }
+    .flat-bar .wordmark { font-size: 22px; text-decoration: none; }
+    .flat-bar .btn { height: 38px; font-size: 13px; }
+    .sheets { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 34px 12px 80px; }
+    .sheet-page { width: 640px; height: 860px; flex: none; box-shadow: 0 30px 80px rgba(0,0,0,0.45); transform-origin: top center; }
+    .sheet-page .page__shade { display: none; }
+    @media (max-width: 680px) { .sheet-page { zoom: 0.56; } }
+    @page { size: 640px 860px; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .flat-bar, .grain { display: none !important; }
+      .sheets { padding: 0; gap: 0; display: block; }
+      .sheet-page { box-shadow: none; break-after: page; page-break-after: always; zoom: 1 !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .page::after, .page::before, .sp .noise { display: none; }
+    }
+  </style>
+</head>
+<body class="is-ready">
+  <div class="flat-bar">
+    <a class="wordmark" href="./"><span class="wordmark__mark"></span>Tastebook<span class="mono wordmark__vol">flat edition</span></a>
+    <div style="display:flex;gap:8px">
+      <a class="btn btn--ghost" href="./">Open in 3D</a>
+      <button class="btn btn--solid" onclick="print()">Save as PDF</button>
+    </div>
+  </div>
+  <main class="sheets" aria-label="All pages"></main>
+  <script type="module">
+    import { buildPages, fontLinks } from './js/pages.js';
+    window.__tbImg = (img) => {
+      const rest = (img.dataset.fallbacks || '').split('|').filter(Boolean);
+      if (rest.length) { img.dataset.fallbacks = rest.slice(1).join('|'); img.src = rest[0]; return; }
+      const tpl = img.nextElementSibling;
+      if (tpl && tpl.tagName === 'TEMPLATE') img.replaceWith(tpl.content.cloneNode(true)); else img.remove();
+    };
+    const book = await fetch('data/book.json').then((r) => r.json());
+    const data = {};
+    for (const s of book.sections) data[s.id] = await fetch(s.file).then((r) => r.json()).catch(() => []);
+    const fonts = book.sections.filter((s) => s.layout === 'font').flatMap((s) => data[s.id]);
+    for (const href of fontLinks(fonts)) document.head.insertAdjacentHTML('beforeend', `<link rel="stylesheet" href="${href}">`);
+    const { pages } = buildPages(book, data);
+    // cover first
+    const cover = `<div class="sheet-page board board--cover" style="position:relative"><div class="cover">
+      <span class="cover__vol mono">VOL. ${book.volume}</span><span class="cover__title">Taste<em>book</em></span>
+      <span class="cover__tag mono">${book.tagline}</span><span class="cover__foot mono">LAUNCH FILMS · LANDING PAGES · TYPE · IMAGE</span></div></div>`;
+    document.querySelector('.sheets').innerHTML = cover + pages.map((p, i) =>
+      `<div class="sheet-page page ${i % 2 ? 'page--right' : 'page--left'}" data-kind="${p.kind}" id="p${i}">
+        <div class="page__inner">${p.html}</div></div>`).join('');
+    // contents links scroll within the flat view
+    document.addEventListener('click', (e) => {
+      const g = e.target.closest('[data-goto]');
+      if (g) document.getElementById('p' + g.dataset.goto)?.scrollIntoView({ behavior: 'smooth' });
+    });
+    window.__tastebookReady = true;
+  </script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+[
+  {
+    "name": "Linear",
+    "url": "https://linear.app",
+    "category": "dev tools",
+    "tags": [
+      "dark",
+      "minimal",
+      "product-ui",
+      "precise"
+    ],
+    "note": "Near-black canvas with realistic product mockups; restraint and crisp hierarchy set the benchmark for SaaS pages.",
+    "thumbnail": "https://linear.app/api/og/main?title=Linear&v=4"
+  },
+  {
+    "name": "Vercel",
+    "url": "https://vercel.com",
+    "category": "dev tools",
+    "tags": [
+      "dark",
+      "minimal",
+      "glow",
+      "monochrome"
+    ],
+    "note": "Black-first layout with glowing imagery and tight, confident developer-focused copy.",
+    "thumbnail": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png"
+  },
+  {
+    "name": "Stripe",
+    "url": "https://stripe.com",
+    "category": "fintech",
+    "tags": [
+      "light",
+      "gradient",
+      "bento",
+      "editorial"
+    ],
+    "note": "Big italic headlines, bento feature cards and rich imagery make a dense product feel polished.",
+    "thumbnail": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg"
+  },
+  {
+    "name": "Raycast",
+    "url": "https://raycast.com",
+    "category": "productivity",
+    "tags": [
+      "dark",
+      "glass",
+      "keyboard",
+      "product-ui"
+    ],
+    "note": "Blue glass backdrops and keyboard graphics turn a launcher into something tactile and desirable.",
+    "thumbnail": "https://www.raycast.com/opengraph-image-pwu6ef.png?opengraph-image.1f-98etzkaz5s.png"
+  },
+  {
+    "name": "Framer",
+    "url": "https://www.framer.com",
+    "category": "design tools",
+    "tags": [
+      "product-led",
+      "spacious",
+      "bold-type"
+    ],
+    "note": "Large headlines, interface screenshots and generous spacing; the product sells itself.",
+    "thumbnail": "https://framerusercontent.com/images/vt65Mbfi3w8ymfTyRfbmgM4Tyo.png"
+  },
+  {
+    "name": "Cursor",
+    "url": "https://cursor.com",
+    "category": "ai",
+    "tags": [
+      "dark",
+      "minimal",
+      "product-ui",
+      "bold-type"
+    ],
+    "note": "Muted brand backdrops and embedded editor UI keep the focus on the product.",
+    "thumbnail": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+  },
+  {
+    "name": "Resend",
+    "url": "https://resend.com",
+    "category": "dev tools",
+    "tags": [
+      "dark",
+      "code",
+      "minimal",
+      "monochrome"
+    ],
+    "note": "Black background, bold headings and real code snippets; developer-first with taste.",
+    "thumbnail": "https://resend.com/static/cover.jpg"
+  },
+  {
+    "name": "Clerk",
+    "url": "https://clerk.com",
+    "category": "dev tools",
+    "tags": [
+      "light",
+      "bento",
+      "product-ui",
+      "modern"
+    ],
+    "note": "Bento grids of real UI components show the product instead of describing it.",
+    "thumbnail": "https://clerk.com/opengraph-image.jpg?opengraph-image.17r31whircaqh.jpg"
+  },
+  {
+    "name": "Mercury",
+    "url": "https://mercury.com",
+    "category": "fintech",
+    "tags": [
+      "light",
+      "whitespace",
+      "illustration",
+      "minimal"
+    ],
+    "note": "Whitespace, abstract illustration and short scannable sections make banking feel calm.",
+    "thumbnail": "https://www.datocms-assets.com/115132/1746056008-2025-04-30_fem_homepage-social_1200x630.webp?auto=format&fit=crop&w=1200"
+  },
+  {
+    "name": "Ramp",
+    "url": "https://ramp.com",
+    "category": "fintech",
+    "tags": [
+      "light",
+      "bold-type",
+      "video",
+      "testimonials"
+    ],
+    "note": "Punchy copy, looping hero video and testimonial cards give a corporate-finance product real energy.",
+    "thumbnail": "https://next.ramp.com/assets/images/default-og-image.jpg"
+  },
+  {
+    "name": "Superlist",
+    "url": "https://superlist.com",
+    "category": "productivity",
+    "tags": [
+      "light",
+      "airy",
+      "minimal",
+      "bold-type"
+    ],
+    "note": "Short bold headlines and plenty of air; the page feels as uncluttered as the app promises to be.",
+    "thumbnail": "https://framerusercontent.com/images/xlouachsGTVuJaHXsYmxxI66e2s.png"
+  },
+  {
+    "name": "Perplexity",
+    "url": "https://perplexity.ai",
+    "category": "ai",
+    "tags": [
+      "dark",
+      "minimal",
+      "search-first"
+    ],
+    "note": "Search-first, stripped-down interface on a dark theme; the product is the landing page.",
+    "thumbnail": "https://frontend-cdn.perplexity.ai/_agi_assets/og/perplexity-default-v1.jpg"
+  },
+  {
+    "name": "Granola",
+    "url": "https://www.granola.ai",
+    "category": "ai",
+    "tags": [
+      "light",
+      "minimal",
+      "product-ui",
+      "clean"
+    ],
+    "note": "White, calm and screenshot-led; bold headlines and clean app shots suit a note-taking tool.",
+    "thumbnail": "https://www.granola.ai/og-image.png"
+  },
+  {
+    "name": "Attio",
+    "url": "https://attio.com",
+    "category": "saas",
+    "tags": [
+      "modern",
+      "product-ui",
+      "bold-type"
+    ],
+    "note": "Bold headline sections with embedded product UI make CRM look contemporary.",
+    "thumbnail": "https://a.storyblok.com/f/234930/2b22c9dfb2/attio-og-default.png"
+  },
+  {
+    "name": "Pitch",
+    "url": "https://pitch.com",
+    "category": "productivity",
+    "tags": [
+      "light",
+      "product-ui",
+      "testimonials",
+      "bold-type"
+    ],
+    "note": "Bold headlines, product screenshots and customer cards in a clean, confident SaaS layout.",
+    "thumbnail": "https://framerusercontent.com/assets/WJrArV3ktU515VCNK75vEu7SjNg.jpg"
+  },
+  {
+    "name": "Rauno Freiberg",
+    "url": "https://rauno.me",
+    "category": "portfolio",
+    "tags": [
+      "minimal",
+      "typography",
+      "text-only",
+      "craft"
+    ],
+    "note": "Typography-led personal site with short imperative statements and plain text navigation.",
+    "thumbnail": "https://rauno.me/og4.png"
+  },
+  {
+    "name": "Cal.com",
+    "url": "https://cal.com",
+    "category": "dev tools",
+    "tags": [
+      "open-source",
+      "benefit-led",
+      "saas"
+    ],
+    "note": "Clear, benefit-led positioning ('scheduling infrastructure for everyone'); strong copy-first structure. Visual details not verified via fetch."
+  },
+  {
+    "name": "PostHog",
+    "url": "https://posthog.com",
+    "category": "dev tools",
+    "tags": [
+      "playful",
+      "illustrative",
+      "neutral-palette",
+      "irreverent"
+    ],
+    "note": "Tongue-in-cheek tone, illustrative mockups and a soft neutral palette; personality in a sea of sameness.",
+    "thumbnail": "https://posthog.com/images/og/default.png"
+  },
+  {
+    "name": "teenage engineering",
+    "url": "https://teenage.engineering",
+    "category": "hardware",
+    "tags": [
+      "minimal",
+      "lowercase",
+      "grid",
+      "product-photography"
+    ],
+    "note": "Lowercase navigation and image-driven product grids; industrial design carried onto the web.",
+    "thumbnail": "https://assets.teenage.engineering/_img/6b0043cbd58c8c7c5a396130_1024.webp"
+  },
+  {
+    "name": "Nothing",
+    "url": "https://nothing.tech",
+    "category": "hardware",
+    "tags": [
+      "light",
+      "minimal",
+      "product-photography",
+      "bold-type"
+    ],
+    "note": "Light, restrained layout with bold headings and large product photography."
+  },
+  {
+    "name": "Notion",
+    "url": "https://www.notion.com",
+    "category": "productivity",
+    "tags": [
+      "light",
+      "minimal",
+      "bold-type",
+      "imagery"
+    ],
+    "note": "Large bold headings, full-width product imagery and grids of customer workspaces.",
+    "thumbnail": "https://www.notion.com/front-static/meta/homepage-dollywood.jpg"
+  },
+  {
+    "name": "Supabase",
+    "url": "https://supabase.com",
+    "category": "dev tools",
+    "tags": [
+      "dark",
+      "code",
+      "cards",
+      "developer"
+    ],
+    "note": "Bold headline, feature cards and inline code samples; developer credibility without clutter.",
+    "thumbnail": "https://supabase.com/images/og/supabase-og.png"
+  },
+  {
+    "name": "Lusion",
+    "url": "https://lusion.co",
+    "category": "studio",
+    "tags": [
+      "3d",
+      "immersive",
+      "interactive",
+      "awwwards"
+    ],
+    "note": "Immersive 3D and motion-heavy studio site; a reference for what interactive web can feel like.",
+    "thumbnail": "https://lusion.co/assets/meta/social_sharing.jpg"
+  },
+  {
+    "name": "basement.studio",
+    "url": "https://basement.studio",
+    "category": "studio",
+    "tags": [
+      "dark",
+      "playful",
+      "bold",
+      "irreverent"
+    ],
+    "note": "Dark, high-energy studio site with irreverent copy ('We make cool shit that performs')."
+  }
+]

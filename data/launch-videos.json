@@ -1,0 +1,221 @@
+[
+  {
+    "title": "To understand the true nature of the universe.",
+    "company": "xAI",
+    "url": "https://x.com/bot/status/2087224798078517251",
+    "platform": "x",
+    "year": 2026,
+    "note": "Mission-statement launch with a grand, minimal tone.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Don't type, just speak.",
+    "company": "Wispr Flow",
+    "url": "https://x.com/tankots/status/2085033208882831615",
+    "platform": "x",
+    "year": 2026,
+    "note": "One-line product promise carried by a simple demo.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "A vibe design partner with an AI-native canvas.",
+    "company": "Stitch (Google)",
+    "url": "https://x.com/stitchbygoogle/status/2034332847893574080",
+    "platform": "x",
+    "year": 2026,
+    "note": "Design-tool launch that shows the canvas up front.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Vibe Code Business Apps. Protect Your Data.",
+    "company": "Superblocks",
+    "url": "https://x.com/bradmenezes/status/2084328970649026710",
+    "platform": "x",
+    "year": 2026,
+    "note": "Enterprise vibe-coding pitch with a security angle.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Launch your fleet of agents.",
+    "company": "Airtable (Hyperagent)",
+    "url": "https://x.com/howietl/status/2057823823526014990",
+    "platform": "x",
+    "year": 2026,
+    "note": "Agent-fleet framing for a familiar product.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "The world's first AI CMO.",
+    "company": "Okara",
+    "url": "https://x.com/askOkara/status/2033562024651968657",
+    "platform": "x",
+    "year": 2026,
+    "note": "Bold category claim in the title.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "AI-powered answer engine",
+    "company": "Perplexity",
+    "url": "https://x.com/perplexity_ai/status/2044805973085454518",
+    "platform": "x",
+    "year": 2026,
+    "note": "Clean product-led launch from a search challenger.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "The first model built for long-context tasks",
+    "company": "Subquadratic",
+    "url": "https://x.com/alex_whedon/status/2051663268704636937",
+    "platform": "x",
+    "year": 2026,
+    "note": "Technical model launch with a single clear claim.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Bookmarks, reinvented",
+    "company": "Mark",
+    "url": "https://x.com/thinkwithmark/status/2054970441035354562",
+    "platform": "x",
+    "year": 2026,
+    "note": "Small consumer app, tight reinvention story.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Seeking the optimal conversion from energy to intelligence",
+    "company": "Moonshot AI (Kimi)",
+    "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+    "platform": "x",
+    "year": 2026,
+    "note": "Philosophical tagline for a model release.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Built to Clean, Born to Communicate",
+    "company": "Matic Robots",
+    "url": "https://x.com/maticrobots/status/2087962897267990915",
+    "platform": "x",
+    "year": 2026,
+    "note": "Hardware launch with a personality-led hook.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "An app designed with every stage of research in mind.",
+    "company": "Claude (Anthropic)",
+    "url": "https://x.com/claudeai/status/2072002740830842899",
+    "platform": "x",
+    "year": 2026,
+    "note": "Workflow-by-stage walkthrough of an app.",
+    "via": "Okara Launch Library",
+    "viaUrl": "https://okara.ai/launch-library"
+  },
+  {
+    "title": "Introducing Claude Code",
+    "company": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+    "platform": "youtube",
+    "year": 2025,
+    "thumbnail": "https://i.ytimg.com/vi/AJpK3YTTKZ4/hqdefault.jpg",
+    "note": "Terminal-first dev tool shown with restraint."
+  },
+  {
+    "title": "Introducing Notion 3.0: Agents",
+    "company": "Notion",
+    "url": "https://www.youtube.com/watch?v=R1cF4T4lgI4",
+    "platform": "youtube",
+    "year": 2025,
+    "thumbnail": "https://i.ytimg.com/vi/R1cF4T4lgI4/hqdefault.jpg",
+    "note": "Polished, playful brand film for an agent feature."
+  },
+  {
+    "title": "Introducing r1",
+    "company": "Rabbit",
+    "url": "https://www.youtube.com/watch?v=22wlLy7hKP4",
+    "platform": "youtube",
+    "year": 2024,
+    "thumbnail": "https://i.ytimg.com/vi/22wlLy7hKP4/hqdefault.jpg",
+    "note": "Hardware reveal with bold orange identity."
+  },
+  {
+    "title": "Introducing v0: Generative UI",
+    "company": "Vercel",
+    "url": "https://www.youtube.com/watch?v=By9wCB9IZp0",
+    "platform": "youtube",
+    "year": 2023,
+    "thumbnail": "https://i.ytimg.com/vi/By9wCB9IZp0/hqdefault.jpg",
+    "note": "Short, clear demo of prompt-to-UI."
+  },
+  {
+    "title": "Introducing Sora 2",
+    "company": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=gzneGhpXwjU",
+    "platform": "youtube",
+    "year": 2025,
+    "thumbnail": "https://i.ytimg.com/vi/gzneGhpXwjU/hqdefault.jpg",
+    "note": "Launch built around the output footage."
+  },
+  {
+    "title": "Introducing GPT-4o",
+    "company": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=DQacCB9tDaw",
+    "platform": "youtube",
+    "year": 2024,
+    "thumbnail": "https://i.ytimg.com/vi/DQacCB9tDaw/hqdefault.jpg",
+    "note": "Live-demo launch that sells the product by using it."
+  },
+  {
+    "title": "Introducing Manus: The General AI Agent",
+    "company": "Manus",
+    "url": "https://www.youtube.com/watch?v=K27diMbCsuw",
+    "platform": "youtube",
+    "year": 2025,
+    "thumbnail": "https://i.ytimg.com/vi/K27diMbCsuw/hqdefault.jpg",
+    "note": "Agent launch with a tight demo cadence."
+  },
+  {
+    "title": "Gen-3 Alpha: Available Now",
+    "company": "Runway",
+    "url": "https://www.youtube.com/watch?v=nByslCkykj8",
+    "platform": "youtube",
+    "year": 2024,
+    "thumbnail": "https://i.ytimg.com/vi/nByslCkykj8/hqdefault.jpg",
+    "note": "Cinematic sizzle reel as the launch itself."
+  },
+  {
+    "title": "All New Atlas",
+    "company": "Boston Dynamics",
+    "url": "https://www.youtube.com/watch?v=29ECwExc-_M",
+    "platform": "youtube",
+    "year": 2024,
+    "thumbnail": "https://i.ytimg.com/vi/29ECwExc-_M/hqdefault.jpg",
+    "note": "Wordless hardware reveal; the motion is the story."
+  },
+  {
+    "title": "Introducing Amazon Go and the world's most advanced shopping technology",
+    "company": "Amazon",
+    "url": "https://www.youtube.com/watch?v=NrmMk1Myrxc",
+    "platform": "youtube",
+    "year": 2016,
+    "thumbnail": "https://i.ytimg.com/vi/NrmMk1Myrxc/hqdefault.jpg",
+    "note": "Concept film that explains a new behavior simply."
+  },
+  {
+    "title": "Veo 3 is now available in preview!",
+    "company": "Google",
+    "url": "https://www.youtube.com/watch?v=3NxT1kxL1nY",
+    "platform": "youtube",
+    "year": 2025,
+    "thumbnail": "https://i.ytimg.com/vi/3NxT1kxL1nY/hqdefault.jpg",
+    "note": "Model launch led by generated footage."
+  }
+]

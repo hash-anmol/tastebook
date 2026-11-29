@@ -1,0 +1,57 @@
+{
+  "title": "Tastebook",
+  "volume": "01",
+  "tagline": "An open library of good taste.",
+  "description": "A hand-picked, open-source reference book of launch films, landing pages, typefaces and image styles. For designers, founders and the agents that work for them.",
+  "editor": { "name": "Anmol", "url": "https://heyanmol.com" },
+  "siteUrl": "https://heyanmol.com/tastebook",
+  "repo": "https://github.com/heyanmol/tastebook",
+  "license": "MIT (code) · references belong to their owners",
+  "sections": [
+    {
+      "id": "launch-films",
+      "title": "Launch Films",
+      "kicker": "Films that made people care",
+      "description": "Launch videos worth studying for pacing, restraint and the moment the product appears. Each card opens the original film.",
+      "file": "data/launch-videos.json",
+      "layout": "video",
+      "perPage": 4
+    },
+    {
+      "id": "landing-pages",
+      "title": "Landing Pages",
+      "kicker": "First impressions, perfected",
+      "description": "Homepages that set the bar for hierarchy, motion and confidence. Each card opens the live site.",
+      "file": "data/landing-pages.json",
+      "layout": "site",
+      "perPage": 4
+    },
+    {
+      "id": "typefaces",
+      "title": "Typefaces",
+      "kicker": "Letters with a point of view",
+      "description": "Typefaces shaping the web right now, the sites that use them well, and what to pair them with. Free faces render live.",
+      "file": "data/fonts.json",
+      "layout": "font",
+      "perPage": 4
+    },
+    {
+      "id": "image-styles",
+      "title": "Image Styles",
+      "kicker": "Visual languages, decoded",
+      "description": "Image and illustration styles with their traits, palettes and a prompt fragment you or your agent can reuse.",
+      "file": "data/image-styles.json",
+      "layout": "style",
+      "perPage": 4
+    }
+  ],
+  "credits": [
+    { "label": "Okara — Launch Library", "url": "https://okara.ai/launch-library", "for": "Launch films marked “via Okara”" },
+    { "label": "echai ventures — Startup videos", "url": "https://echai.ventures/videos?category=launch", "for": "Discovery of official YouTube launches" },
+    { "label": "Refero", "url": "https://refero.design", "for": "Landing page inspiration" },
+    { "label": "Taste — buildwithtaste.com", "url": "https://buildwithtaste.com/discover", "for": "The “why it works” note format" },
+    { "label": "Typewolf", "url": "https://www.typewolf.com", "for": "Fonts in the wild" },
+    { "label": "Fonts In Use", "url": "https://fontsinuse.com", "for": "Typeface usage" },
+    { "label": "Google Fonts & Fontshare", "url": "https://fonts.google.com", "for": "Live specimens" }
+  ]
+}

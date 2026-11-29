@@ -1,0 +1,8 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "headers": [
+    { "source": "/(llms.txt|llms-full.txt|tastebook.md)", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }, { "key": "Access-Control-Allow-Origin", "value": "*" }] },
+    { "source": "/(tastebook.json|data/(.*))", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] }
+  ]
+}

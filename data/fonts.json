@@ -1,0 +1,682 @@
+[
+  {
+    "name": "Inter",
+    "foundry": "Rasmus Andersson",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Inter",
+    "usedBy": [
+      {
+        "name": "The Org",
+        "url": "https://theorg.com"
+      },
+      {
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      }
+    ],
+    "pairsWith": [
+      "Instrument Serif",
+      "Fraunces",
+      "JetBrains Mono"
+    ],
+    "vibe": [
+      "neutral",
+      "technical",
+      "utilitarian"
+    ],
+    "note": "The default UI workhorse: tuned for screens, invisible in the best way."
+  },
+  {
+    "name": "Space Grotesk",
+    "foundry": "Florian Karsten (derived from Colophon's Space Mono)",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Space Grotesk",
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Space+Grotesk",
+    "usedBy": [
+      {
+        "name": "Versus Hotels",
+        "url": "https://versushotels.co"
+      },
+      {
+        "name": "Type Directors Club",
+        "url": "https://www.tdc.org"
+      },
+      {
+        "name": "Formance",
+        "url": "https://www.formance.com"
+      }
+    ],
+    "pairsWith": [
+      "Space Mono",
+      "Instrument Serif",
+      "Inter"
+    ],
+    "vibe": [
+      "quirky",
+      "technical",
+      "retro-futurist"
+    ],
+    "note": "A grotesk with odd, geometric quirks; great for tech brands that want personality."
+  },
+  {
+    "name": "DM Sans",
+    "foundry": "Colophon Foundry (for Google)",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "DM Sans",
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/DM+Sans",
+    "usedBy": [
+      {
+        "name": "Zenchef",
+        "url": "https://www.zenchef.com"
+      }
+    ],
+    "pairsWith": [
+      "DM Mono",
+      "Fraunces",
+      "Playfair Display"
+    ],
+    "vibe": [
+      "friendly",
+      "geometric",
+      "clean"
+    ],
+    "note": "Low-contrast geometric sans that reads warm at body sizes."
+  },
+  {
+    "name": "Manrope",
+    "foundry": "Mikhail Sharanda",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Manrope",
+      "weights": [
+        300,
+        400,
+        600,
+        800
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Manrope",
+    "usedBy": [
+      {
+        "name": "Phosphor Icons",
+        "url": "https://phosphoricons.com"
+      },
+      {
+        "name": "Free Faces",
+        "url": "https://www.freefaces.gallery"
+      }
+    ],
+    "pairsWith": [
+      "IBM Plex Mono",
+      "Playfair Display"
+    ],
+    "vibe": [
+      "modern",
+      "airy",
+      "product"
+    ],
+    "note": "Semi-condensed modern sans; the light weights look elegant at large sizes."
+  },
+  {
+    "name": "Satoshi",
+    "foundry": "Indian Type Foundry (Fontshare)",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "fontshare",
+      "family": "satoshi",
+      "weights": [
+        400,
+        500,
+        700,
+        900
+      ],
+      "cssFamily": "Satoshi"
+    },
+    "url": "https://www.fontshare.com/fonts/satoshi",
+    "usedBy": [
+      {
+        "name": "Corby Wenzelbach",
+        "url": "https://corbyw.ca"
+      },
+      {
+        "name": "Monumental",
+        "url": "https://www.monumental.co"
+      }
+    ],
+    "pairsWith": [
+      "Instrument Serif"
+    ],
+    "vibe": [
+      "modern",
+      "startup",
+      "crisp"
+    ],
+    "note": "The startup-default geometric-grotesk; heavy weights get punchy with tight tracking."
+  },
+  {
+    "name": "General Sans",
+    "foundry": "Indian Type Foundry (Fontshare)",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "fontshare",
+      "family": "general-sans",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "cssFamily": "General Sans"
+    },
+    "url": "https://www.fontshare.com/fonts/general-sans",
+    "usedBy": [
+      {
+        "name": "Bien Public",
+        "url": "https://bienpublic-bordeaux.com"
+      }
+    ],
+    "pairsWith": [
+      "Instrument Serif"
+    ],
+    "vibe": [
+      "friendly",
+      "neutral",
+      "editorial"
+    ],
+    "note": "A calm, slightly humanist grotesk that suits brand sites and portfolios."
+  },
+  {
+    "name": "Cabinet Grotesk",
+    "foundry": "Indian Type Foundry (Fontshare)",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "fontshare",
+      "family": "cabinet-grotesk",
+      "weights": [
+        400,
+        500,
+        700,
+        800
+      ],
+      "cssFamily": "Cabinet Grotesk"
+    },
+    "url": "https://www.fontshare.com/fonts/cabinet-grotesk",
+    "usedBy": [
+      {
+        "name": "Matt Imling",
+        "url": "https://mattimling.com"
+      }
+    ],
+    "pairsWith": [
+      "Satoshi",
+      "Instrument Serif"
+    ],
+    "vibe": [
+      "characterful",
+      "bold",
+      "creative"
+    ],
+    "note": "Grotesk with bent, expressive details; shines in heavy display weights."
+  },
+  {
+    "name": "Switzer",
+    "foundry": "Indian Type Foundry (Fontshare), Jeremie Hornus",
+    "classification": "sans",
+    "license": "free",
+    "embed": {
+      "provider": "fontshare",
+      "family": "switzer",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "cssFamily": "Switzer"
+    },
+    "url": "https://www.fontshare.com/fonts/switzer",
+    "usedBy": [
+      {
+        "name": "Every",
+        "url": "https://every.to"
+      },
+      {
+        "name": "StudioWemento",
+        "url": "http://www.studiowemento.com"
+      },
+      {
+        "name": "Aadil Abedi",
+        "url": "https://www.aadilabedi.com"
+      }
+    ],
+    "pairsWith": [
+      "Signifier",
+      "Instrument Serif"
+    ],
+    "vibe": [
+      "swiss",
+      "neutral",
+      "editorial"
+    ],
+    "note": "Clean Swiss-style grotesque; a free stand-in for the Helvetica look in editorial layouts."
+  },
+  {
+    "name": "Fraunces",
+    "foundry": "Undercase Type (Phaedra Charles, Flavia Zimbardi)",
+    "classification": "serif",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Fraunces",
+      "weights": [
+        400,
+        600,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Fraunces",
+    "usedBy": [
+      {
+        "name": "Flask & Field",
+        "url": "https://flaskandfield.com"
+      }
+    ],
+    "pairsWith": [
+      "DM Sans",
+      "DM Mono",
+      "Inter"
+    ],
+    "vibe": [
+      "warm",
+      "soft",
+      "old-style"
+    ],
+    "note": "A soft, wonky old-style serif with a lot of charm; great for food and lifestyle brands."
+  },
+  {
+    "name": "Playfair Display",
+    "foundry": "Claus Eggers Sorensen",
+    "classification": "serif",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Playfair Display",
+      "weights": [
+        400,
+        600,
+        700,
+        900
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Playfair+Display",
+    "usedBy": [
+      {
+        "name": "Parcel",
+        "url": "https://www.fromparcel.com"
+      }
+    ],
+    "pairsWith": [
+      "DM Sans",
+      "Manrope",
+      "Inter"
+    ],
+    "vibe": [
+      "elegant",
+      "high-contrast",
+      "editorial"
+    ],
+    "note": "High-contrast transitional serif for fashion-style headlines; keep it large."
+  },
+  {
+    "name": "Instrument Serif",
+    "foundry": "Rodrigo Fuenzalida, Jordan Egstad (Instrument)",
+    "classification": "serif",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Instrument Serif",
+      "weights": [
+        400
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Instrument+Serif",
+    "usedBy": [
+      {
+        "name": "DJDB (Daejang Dakbal archive)",
+        "url": "https://djdb.kr"
+      }
+    ],
+    "pairsWith": [
+      "Inter",
+      "Satoshi"
+    ],
+    "vibe": [
+      "condensed",
+      "editorial",
+      "trendy"
+    ],
+    "note": "Condensed display serif that adds instant editorial flair over a plain sans."
+  },
+  {
+    "name": "JetBrains Mono",
+    "foundry": "JetBrains",
+    "classification": "mono",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "JetBrains Mono",
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/JetBrains+Mono",
+    "usedBy": [
+      {
+        "name": "Mux",
+        "url": "https://www.mux.com"
+      }
+    ],
+    "pairsWith": [
+      "Inter",
+      "Space Grotesk"
+    ],
+    "vibe": [
+      "technical",
+      "developer",
+      "legible"
+    ],
+    "note": "Tall x-height coding mono built for long reading; good for dev-tool UIs."
+  },
+  {
+    "name": "Space Mono",
+    "foundry": "Colophon Foundry",
+    "classification": "mono",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "Space Mono",
+      "weights": [
+        400,
+        700
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/Space+Mono",
+    "usedBy": [
+      {
+        "name": "Help Scout",
+        "url": "https://www.helpscout.com"
+      },
+      {
+        "name": "Formance",
+        "url": "https://www.formance.com"
+      }
+    ],
+    "pairsWith": [
+      "Space Grotesk",
+      "Inter"
+    ],
+    "vibe": [
+      "retro-futurist",
+      "quirky",
+      "technical"
+    ],
+    "note": "Geometric mono with a playful retro feel; use for labels, overlines and annotations."
+  },
+  {
+    "name": "IBM Plex Mono",
+    "foundry": "Mike Abbink / Bold Monday (for IBM)",
+    "classification": "mono",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "IBM Plex Mono",
+      "weights": [
+        400,
+        500,
+        600
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+    "usedBy": [
+      {
+        "name": "Phosphor Icons",
+        "url": "https://phosphoricons.com"
+      }
+    ],
+    "pairsWith": [
+      "Manrope"
+    ],
+    "vibe": [
+      "technical",
+      "corporate",
+      "dependable"
+    ],
+    "note": "Sturdy, slightly serious mono for code and tags."
+  },
+  {
+    "name": "DM Mono",
+    "foundry": "Colophon Foundry (for Google)",
+    "classification": "mono",
+    "license": "free",
+    "embed": {
+      "provider": "google",
+      "family": "DM Mono",
+      "weights": [
+        300,
+        400,
+        500
+      ]
+    },
+    "url": "https://fonts.google.com/specimen/DM+Mono",
+    "usedBy": [
+      {
+        "name": "Dirty Vine",
+        "url": "https://dirtyvine.com"
+      },
+      {
+        "name": "Poetry Camera",
+        "url": "https://poetry.camera"
+      },
+      {
+        "name": "Zenchef",
+        "url": "https://www.zenchef.com"
+      },
+      {
+        "name": "Flask & Field",
+        "url": "https://flaskandfield.com"
+      }
+    ],
+    "pairsWith": [
+      "DM Sans",
+      "Fraunces"
+    ],
+    "vibe": [
+      "soft",
+      "friendly",
+      "editorial"
+    ],
+    "note": "A gentle, rounded mono that works as a design accent rather than just code."
+  },
+  {
+    "name": "Neue Haas Grotesk",
+    "foundry": "Christian Schwartz (revival of Haas Grotesk by Max Miedinger and Eduard Hoffmann)",
+    "classification": "sans",
+    "license": "commercial",
+    "embed": {
+      "provider": "none",
+      "family": "",
+      "weights": []
+    },
+    "url": "https://commercialtype.com/catalog/neue_haas_grotesk",
+    "usedBy": [
+      {
+        "name": "Checkout.com",
+        "url": "https://www.checkout.com"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com"
+      }
+    ],
+    "pairsWith": [],
+    "vibe": [
+      "swiss",
+      "timeless",
+      "corporate"
+    ],
+    "note": "The original Helvetica look, revived; the quiet backbone of countless editorial sites."
+  },
+  {
+    "name": "Signifier",
+    "foundry": "Klim Type Foundry",
+    "classification": "serif",
+    "license": "commercial",
+    "embed": {
+      "provider": "none",
+      "family": "",
+      "weights": []
+    },
+    "url": "https://klim.co.nz/retail-fonts/signifier/",
+    "usedBy": [
+      {
+        "name": "Every",
+        "url": "https://every.to"
+      },
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com"
+      }
+    ],
+    "pairsWith": [
+      "Switzer",
+      "Soehne"
+    ],
+    "vibe": [
+      "literary",
+      "warm",
+      "contemporary"
+    ],
+    "note": "A literary serif with a modern edge; the go-to for AI and media brands wanting warmth."
+  },
+  {
+    "name": "Söhne",
+    "foundry": "Klim Type Foundry",
+    "classification": "sans",
+    "license": "commercial",
+    "embed": {
+      "provider": "none",
+      "family": "",
+      "weights": []
+    },
+    "url": "https://klim.co.nz/retail-fonts/soehne/",
+    "usedBy": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com"
+      },
+      {
+        "name": "Type Directors Club",
+        "url": "https://www.tdc.org"
+      }
+    ],
+    "pairsWith": [
+      "Signifier"
+    ],
+    "vibe": [
+      "neutral",
+      "refined",
+      "modern"
+    ],
+    "note": "A refined, Akzidenz-flavored grotesk; the premium choice for polished tech sites. (Spelled Söhne by the foundry.)"
+  },
+  {
+    "name": "Canela",
+    "foundry": "Commercial Type",
+    "classification": "serif",
+    "license": "commercial",
+    "embed": {
+      "provider": "none",
+      "family": "",
+      "weights": []
+    },
+    "url": "https://commercialtype.com/catalog/canela",
+    "usedBy": [
+      {
+        "name": "Vanta",
+        "url": "https://www.vanta.com"
+      },
+      {
+        "name": "The Pudding",
+        "url": "https://pudding.cool"
+      }
+    ],
+    "pairsWith": [],
+    "vibe": [
+      "luxurious",
+      "sharp",
+      "editorial"
+    ],
+    "note": "Sharp, sculpted serif between old-style and display; the darling of beauty and brand sites."
+  },
+  {
+    "name": "GT America",
+    "foundry": "Grilli Type",
+    "classification": "sans",
+    "license": "commercial",
+    "embed": {
+      "provider": "none",
+      "family": "",
+      "weights": []
+    },
+    "url": "https://www.grillitype.com/typeface/gt-america",
+    "usedBy": [
+      {
+        "name": "Help Scout",
+        "url": "https://www.helpscout.com"
+      }
+    ],
+    "pairsWith": [
+      "Space Mono"
+    ],
+    "vibe": [
+      "versatile",
+      "american-gothic",
+      "grotesk"
+    ],
+    "note": "Blend of American gothics and European grotesks; huge widths and weights range for flexible systems."
+  }
+]

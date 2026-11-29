@@ -1,0 +1,561 @@
+[
+  {
+    "name": "Risograph",
+    "slug": "risograph",
+    "summary": "Print look from Riso duplicators: flat spot-colour layers that overlap into new hues, with visible grain and slightly off-register edges. Feels handmade, zine-like and affordable.",
+    "traits": [
+      "grainy ink texture",
+      "2-3 limited spot colours",
+      "overprint multiply blending",
+      "misregistration",
+      "uncoated paper tooth"
+    ],
+    "palette": [
+      "#FF48B0",
+      "#0078BF",
+      "#FFE800",
+      "#F7F3EA"
+    ],
+    "prompt": "risograph print illustration, 3 spot colours (fluorescent pink, blue, yellow) on off-white uncoated paper, overprinted layers with multiply blending, grainy ink texture, slight misregistration, flat shapes, no gradients",
+    "avoid": "smooth digital gradients, photorealism, more than 3-4 colours, perfect alignment, glossy lighting",
+    "goodFor": [
+      "posters",
+      "zines",
+      "editorial illustration",
+      "event flyers"
+    ],
+    "references": [
+      {
+        "label": "Dribbble: An Intro to Risograph Printing",
+        "url": "https://dribbble.com/stories/2020/03/02/intro-to-risograph"
+      },
+      {
+        "label": "Creative Bloq: How to design a three-colour Risograph print",
+        "url": "https://www.creativebloq.com/print-design/three-colour-risograph-print-5128047/2"
+      },
+      {
+        "label": "MasterClass: Risograph printing guide",
+        "url": "https://www.masterclass.com/articles/risograph-printing-guide"
+      }
+    ]
+  },
+  {
+    "name": "3D Clay",
+    "slug": "3d-clay",
+    "summary": "Soft, inflated, matte 3D forms that look like hand-sculpted plasticine or toy vinyl. Friendly and tactile, popular for SaaS, onboarding and social graphics.",
+    "traits": [
+      "rounded puffy forms",
+      "matte clay material",
+      "soft diffused shadows",
+      "pastel palette",
+      "slight fingerprint imperfections"
+    ],
+    "palette": [
+      "#FFB5A7",
+      "#A8D8EA",
+      "#FFE6A7",
+      "#F4F1EC"
+    ],
+    "prompt": "3D clay render, soft rounded inflated shapes, matte plasticine material with subtle fingerprint texture, pastel colours, soft studio lighting, gentle ambient occlusion shadows, simple seamless background, Blender style",
+    "avoid": "sharp edges, glossy plastic, harsh lighting, dark moody scenes, photoreal detail, busy backgrounds",
+    "goodFor": [
+      "SaaS hero art",
+      "LinkedIn graphics",
+      "app onboarding",
+      "icons"
+    ],
+    "references": [
+      {
+        "label": "Red Bull: Everything to know about clay illustrations",
+        "url": "https://www.redbull.com/in-en/everything-to-know-about-clay-illustrations-art"
+      },
+      {
+        "label": "Get Illustrations: Clay 3D collection",
+        "url": "https://getillustrations.com/collection/clay-3d-illustrations-collection"
+      },
+      {
+        "label": "Tripo: 3D Clay Style guide",
+        "url": "https://www.tripo3d.ai/blog/explore/3d-clay-style-guide-tools-best-practices"
+      }
+    ]
+  },
+  {
+    "name": "Halftone & Duotone",
+    "slug": "halftone-duotone",
+    "summary": "Images reduced to dot screens and/or two-ink colour mapping for a punchy printed-matter look. Turns any photo into a bold, cohesive graphic.",
+    "traits": [
+      "visible dot pattern",
+      "two-colour tonal mapping",
+      "high contrast",
+      "print-press nostalgia"
+    ],
+    "palette": [
+      "#1B1BFF",
+      "#FF5A36",
+      "#F2E9DC",
+      "#111111"
+    ],
+    "prompt": "duotone halftone image, subject rendered in coarse visible halftone dots, two-colour palette of electric blue and orange-red on cream paper, high contrast, bold poster composition",
+    "avoid": "full-colour photography, soft gradients, fine invisible dots, more than two inks",
+    "goodFor": [
+      "album art",
+      "posters",
+      "editorial covers",
+      "music and event branding"
+    ],
+    "references": [
+      {
+        "label": "G2: What is the duotone effect",
+        "url": "https://learn.g2.com/duotone-effect"
+      },
+      {
+        "label": "Wikipedia: Duotone",
+        "url": "https://en.wikipedia.org/wiki/Duotone"
+      },
+      {
+        "label": "Adobe Stock halftone overlay example",
+        "url": "https://stock.adobe.com/images/halftone-overlay-set-m-scalable-dot-sizes-and-duotone-variants-for-editorial-retro-graphics/1703664557"
+      }
+    ]
+  },
+  {
+    "name": "Glassmorphism / Liquid Glass",
+    "slug": "glassmorphism",
+    "summary": "Frosted, translucent layers with background blur, thin light borders and soft depth. Apple's 2025 Liquid Glass revived it with refractive, lens-like highlights.",
+    "traits": [
+      "background blur",
+      "translucent panels",
+      "thin bright edge highlights",
+      "layered depth",
+      "vivid colour behind glass"
+    ],
+    "palette": [
+      "#FFFFFF",
+      "#7C5CFF",
+      "#3EC6FF",
+      "#FF7AC6"
+    ],
+    "prompt": "glassmorphism UI composition, frosted translucent glass panels with background blur and thin white edge highlights, soft specular reflections, vivid colourful blurred shapes behind, subtle shadows, clean modern layout",
+    "avoid": "opaque flat cards, low-contrast text over glass, heavy drop shadows, plain white backgrounds",
+    "goodFor": [
+      "app UI",
+      "dashboards",
+      "hero mockups",
+      "OS-style visuals"
+    ],
+    "references": [
+      {
+        "label": "NN/g: Glassmorphism",
+        "url": "https://www.nngroup.com/articles/glassmorphism/"
+      },
+      {
+        "label": "LogRocket: Apple Liquid Glass UI",
+        "url": "https://blog.logrocket.com/ux-design/apple-liquid-glass-ui/"
+      },
+      {
+        "label": "Creative Bloq: Stop the glass UI obsession",
+        "url": "https://www.creativebloq.com/web-design/ux-ui/its-time-to-stop-the-apple-inspired-obsession-with-glass-ui-before-it-starts"
+      }
+    ]
+  },
+  {
+    "name": "Y2K Chrome",
+    "slug": "y2k-chrome",
+    "summary": "Early-2000s retrofuturism: liquid metal, glossy bubbles, translucent plastic and cyber-optimistic type. Nostalgic and playful, still strong in fashion and music.",
+    "traits": [
+      "liquid chrome 3D type",
+      "glossy bubble shapes",
+      "iridescent translucent plastic",
+      "stars and sparkles",
+      "rounded chunky fonts"
+    ],
+    "palette": [
+      "#C0C7D1",
+      "#FF5FA2",
+      "#B6FF3B",
+      "#3A7BFF"
+    ],
+    "prompt": "Y2K chrome aesthetic, liquid metal 3D shapes with mirror reflections, glossy translucent plastic, iridescent highlights, sparkles and stars, hot pink and lime accents, retrofuturist 2000s web style",
+    "avoid": "matte flat colours, muted palettes, minimalism, realistic natural lighting",
+    "goodFor": [
+      "fashion campaigns",
+      "music artwork",
+      "Gen Z brand social",
+      "posters"
+    ],
+    "references": [
+      {
+        "label": "Wikipedia: Y2K aesthetic",
+        "url": "https://en.wikipedia.org/wiki/Y2K_aesthetic"
+      },
+      {
+        "label": "Webflow: Y2K aesthetic for web design",
+        "url": "https://webflow.com/blog/y2k-aesthetic"
+      },
+      {
+        "label": "Wix Studio: Y2K design",
+        "url": "https://wix.com/studio/blog/y2k-design"
+      }
+    ]
+  },
+  {
+    "name": "Neo-Brutalism",
+    "slug": "neo-brutalism",
+    "summary": "Raw, loud graphic design with thick black outlines, hard offset shadows and clashing flat colour. Deliberately unpolished yet structured.",
+    "traits": [
+      "thick black borders",
+      "hard offset shadows",
+      "saturated flat colours",
+      "monospace or heavy grotesk type",
+      "raw collision of elements"
+    ],
+    "palette": [
+      "#FFDE59",
+      "#FF6B6B",
+      "#5CE1E6",
+      "#000000"
+    ],
+    "prompt": "neo-brutalist graphic design, thick black outlines, hard offset drop shadows with no blur, flat saturated colours (yellow, coral, cyan), bold grotesque and monospace type, off-white background, raw unpolished layout",
+    "avoid": "soft shadows, gradients, subtle pastel palettes, rounded glossy elements, refined minimalism",
+    "goodFor": [
+      "startup landing pages",
+      "indie products",
+      "posters",
+      "social cards"
+    ],
+    "references": [
+      {
+        "label": "HubSpot: Neo Brutalism guide",
+        "url": "https://blog.hubspot.com/website/neo-brutalism"
+      },
+      {
+        "label": "Envato: Trend Deep Dive Neo-brutalism",
+        "url": "https://author.envato.com/hub/trend-deep-dive-neo-brutalism/"
+      },
+      {
+        "label": "Tuts+: Neo-brutalism typography",
+        "url": "https://design.tutsplus.com/articles/trend-watch-neo-brutalism-typography--cms-108748"
+      }
+    ]
+  },
+  {
+    "name": "Swiss / International Style",
+    "slug": "swiss-international",
+    "summary": "Mid-century Swiss modernism: strict modular grids, sans-serif type, asymmetry and generous whitespace. Objective, clear and timeless.",
+    "traits": [
+      "modular grid",
+      "Helvetica-style sans-serif",
+      "flush-left asymmetry",
+      "whitespace",
+      "limited palette with one accent"
+    ],
+    "palette": [
+      "#FFFFFF",
+      "#111111",
+      "#E30613",
+      "#D9D9D9"
+    ],
+    "prompt": "Swiss International Typographic Style poster, strict modular grid, Helvetica-style sans-serif, flush-left asymmetric layout, generous whitespace, black and white with a single red accent, geometric shapes and photography",
+    "avoid": "decorative fonts, centred layouts, drop shadows, busy textures, many colours",
+    "goodFor": [
+      "identity systems",
+      "posters",
+      "reports",
+      "portfolio sites"
+    ],
+    "references": [
+      {
+        "label": "Wikipedia: Swiss Style (design)",
+        "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)"
+      },
+      {
+        "label": "Smashing: Lessons from Swiss Style",
+        "url": "https://shop.smashingmagazine.com/2009/07/lessons-from-swiss-style-graphic-design"
+      },
+      {
+        "label": "Swiss National Library: International style 1950-1970",
+        "url": "https://www.nb.admin.ch/snl/en/home/publications-research/dossiers/swiss-poster/international-style.html"
+      }
+    ]
+  },
+  {
+    "name": "Editorial Film Photography",
+    "slug": "editorial-film",
+    "summary": "Analog-look photography with grain, soft halation and imperfect flash or natural light. A 2026 counter to over-polished AI imagery.",
+    "traits": [
+      "visible film grain",
+      "muted warm colour grade",
+      "soft halation and vignette",
+      "candid framing",
+      "direct flash or natural light"
+    ],
+    "palette": [
+      "#C8A98B",
+      "#6E7F6A",
+      "#2B2522",
+      "#E9DFD0"
+    ],
+    "prompt": "editorial film photograph, 35mm Kodak Portra 400, natural grain, muted warm tones, soft halation, candid composition, available light or on-camera flash, slight imperfections, shallow depth of field",
+    "avoid": "HDR sharpness, plastic skin, perfect symmetry, oversaturation, studio-clean CGI look",
+    "goodFor": [
+      "lookbooks",
+      "magazine features",
+      "brand storytelling",
+      "personal brand portraits"
+    ],
+    "references": [
+      {
+        "label": "Digital Camera World: Why film grain is the new gold",
+        "url": "https://www.digitalcameraworld.com/cameras/film-cameras/why-film-grain-is-the-new-gold-in-the-digital-photography-age"
+      },
+      {
+        "label": "DIY Photography: 2026 trend - AI meets film grain",
+        "url": "https://www.diyphotography.net/2026-photography-trend-prediction/"
+      },
+      {
+        "label": "Fstoppers: Why Gen Z is ditching digital",
+        "url": "https://fstoppers.com/film/why-gen-z-ditching-digital-5-reasons-film-photography-experiencing-renaissance-707973"
+      }
+    ]
+  },
+  {
+    "name": "Isometric Illustration",
+    "slug": "isometric",
+    "summary": "Technical-looking 30-degree axonometric scenes with no perspective distortion. Great for explaining systems, products and workflows.",
+    "traits": [
+      "30-degree axes",
+      "no vanishing point",
+      "flat shaded faces with 3 tones",
+      "modular blocks",
+      "tidy outlines or none"
+    ],
+    "palette": [
+      "#4F7CFF",
+      "#8FB3FF",
+      "#FFB84D",
+      "#EEF2FA"
+    ],
+    "prompt": "isometric illustration, 30 degree axonometric view, no perspective, clean vector shapes with three-tone flat shading per object, modular tiny scene on a floating platform, limited blue and orange palette",
+    "avoid": "vanishing-point perspective, photoreal textures, inconsistent angles, heavy blur",
+    "goodFor": [
+      "explainers",
+      "product architecture diagrams",
+      "landing pages",
+      "infographics"
+    ],
+    "references": [
+      {
+        "label": "IBM Design Language: Isometric style",
+        "url": "https://www.ibm.com/design/language/illustration/isometric-style/design"
+      },
+      {
+        "label": "Adobe: Beginner guide to isometric art",
+        "url": "https://www.adobe.com/in/creativecloud/roc/blog/design/beginner-guide-to-isometric-art.html"
+      },
+      {
+        "label": "Toptal: Isometric illustration tutorial",
+        "url": "https://www.toptal.com/designers/illustration/isometric-illustration-tutorial"
+      }
+    ]
+  },
+  {
+    "name": "Aurora / Grainy Mesh Gradient",
+    "slug": "aurora-mesh-gradient",
+    "summary": "Soft multi-colour blurred gradients, often with film-like noise for tactility. Gives glowy, atmospheric backgrounds popular in AI and SaaS branding.",
+    "traits": [
+      "multi-point mesh blends",
+      "blurred glowing orbs",
+      "noise grain overlay",
+      "pastel or neon hues",
+      "smooth tonal transitions"
+    ],
+    "palette": [
+      "#7B61FF",
+      "#FF8AD8",
+      "#6EE7F9",
+      "#FFD6A5"
+    ],
+    "prompt": "aurora mesh gradient background, soft blurred multi-colour blobs blending smoothly, violet pink cyan and peach, fine grain noise overlay, glowing atmospheric light, no objects, abstract",
+    "avoid": "hard banding, flat single colour, visible shapes with outlines, muddy brown blends",
+    "goodFor": [
+      "hero backgrounds",
+      "AI product branding",
+      "album covers",
+      "wallpapers"
+    ],
+    "references": [
+      {
+        "label": "Kittl: The resurgence of gradient design",
+        "url": "https://www.kittl.com/article/gradient-graphic-design-trend"
+      },
+      {
+        "label": "Frontend Masters: Grainy Gradients",
+        "url": "https://frontendmasters.com/blog/grainy-gradients/"
+      },
+      {
+        "label": "daisyUI Trends: Mesh gradient / Aurora UI",
+        "url": "https://trends.daisyui.com/trend/mesh-gradient-aurora-ui/"
+      }
+    ]
+  },
+  {
+    "name": "Pixel & Dither",
+    "slug": "pixel-dither",
+    "summary": "Low-resolution pixel art and dithered 1-bit or limited-palette imagery. Retro-computing nostalgia that reads as crafted and techy.",
+    "traits": [
+      "hard-edged pixels",
+      "limited palette",
+      "ordered or Floyd-Steinberg dithering",
+      "no anti-aliasing",
+      "CRT or Game Boy tones"
+    ],
+    "palette": [
+      "#0F380F",
+      "#8BAC0F",
+      "#9BBC0F",
+      "#F5F5DC"
+    ],
+    "prompt": "pixel art with ordered dithering, strict limited palette, hard pixel edges, no anti-aliasing, 1-bit style shading, retro computer aesthetic, crisp low-resolution scene",
+    "avoid": "smooth gradients, anti-aliased edges, mixed pixel sizes, blurry upscaling",
+    "goodFor": [
+      "indie game art",
+      "developer brands",
+      "tech zines",
+      "loading and empty states"
+    ],
+    "references": [
+      {
+        "label": "Wikipedia: Pixel art",
+        "url": "https://en.wikipedia.org/wiki/Pixel_art"
+      },
+      {
+        "label": "The Dithering Renaissance",
+        "url": "https://ohdith.pages.dev/blog/the-dithering-renaissance"
+      },
+      {
+        "label": "Pixel Parmesan: Dithering for pixel artists",
+        "url": "https://pixelparmesan.com/dithering-for-pixel-artists"
+      }
+    ]
+  },
+  {
+    "name": "Paper Cutout Collage",
+    "slug": "paper-cutout-collage",
+    "summary": "Layered torn or scissor-cut shapes, mixed textures and ephemera arranged in a deliberately handmade composition. Playful and editorial.",
+    "traits": [
+      "torn and cut edges",
+      "layered paper textures",
+      "mixed media ephemera",
+      "flat shapes with subtle drop shadow",
+      "off-grid composition"
+    ],
+    "palette": [
+      "#E4572E",
+      "#F3A712",
+      "#2E86AB",
+      "#F6EFE3"
+    ],
+    "prompt": "paper cutout collage, layered torn and scissor-cut paper shapes, visible paper texture and fibres, subtle soft shadows between layers, vintage halftone photo fragments, tape and stamps, warm limited palette",
+    "avoid": "clean vector perfection, digital gradients, glossy 3D, uniform grid layouts",
+    "goodFor": [
+      "editorial covers",
+      "music posters",
+      "brand campaigns",
+      "social carousels"
+    ],
+    "references": [
+      {
+        "label": "Wix Studio: Cutout collages",
+        "url": "https://www.wix.com/studio/blog/cutout-collages"
+      },
+      {
+        "label": "Freepik: Visual trends - Collage",
+        "url": "https://contributor.freepik.com/blog/visual-trends-collage"
+      },
+      {
+        "label": "Adobe Express: Unfinished microtrend",
+        "url": "https://www.adobe.com/express/learn/blog/microtrend-unfinished-article"
+      }
+    ]
+  },
+  {
+    "name": "Bento Grid",
+    "slug": "bento-grid",
+    "summary": "Modular rounded tiles of varied sizes, each holding one product shot, stat or feature, like a lunchbox. Popularised by Apple keynotes and feature pages.",
+    "traits": [
+      "asymmetric rounded tiles",
+      "consistent gutters",
+      "one idea per tile",
+      "mixed tile sizes",
+      "soft dark or light surfaces"
+    ],
+    "palette": [
+      "#0B0B0F",
+      "#1C1C24",
+      "#F5F5F7",
+      "#6C8CFF"
+    ],
+    "prompt": "bento grid layout of rounded rectangle tiles with varied sizes, each tile showing a single product render or UI detail, consistent gutters, soft dark surfaces with subtle borders, Apple keynote style, clean hierarchy",
+    "avoid": "uniform equal cards, cluttered tiles, inconsistent corner radii, tiny text",
+    "goodFor": [
+      "feature pages",
+      "product launches",
+      "portfolio summaries",
+      "dashboards"
+    ],
+    "references": [
+      {
+        "label": "freeCodeCamp: Bento grids in web design",
+        "url": "https://www.freecodecamp.org/news/bento-grids-in-web-design/"
+      },
+      {
+        "label": "Mockuuups: Best bento grid examples",
+        "url": "https://mockuuups.studio/blog/post/best-bento-grid-design-examples/"
+      },
+      {
+        "label": "SaaSFrame: Bento layout trend",
+        "url": "https://www.saasframe.io/blog/the-bento-layout-trend"
+      }
+    ]
+  },
+  {
+    "name": "Hand-Drawn Doodle / Naive",
+    "slug": "hand-drawn-doodle",
+    "summary": "Imperfect, childlike line work and wobbly shapes that signal human authorship. A strong 2026 trend against polished AI output.",
+    "traits": [
+      "wobbly marker or pencil lines",
+      "naive proportions",
+      "visible texture",
+      "playful annotations",
+      "flat bright fills"
+    ],
+    "palette": [
+      "#1F1F1F",
+      "#FFD23F",
+      "#F95738",
+      "#FDF6E3"
+    ],
+    "prompt": "hand-drawn doodle illustration, wobbly black marker lines, naive childlike proportions, flat bright fills slightly outside the lines, paper texture, playful scribbles and annotations",
+    "avoid": "perfect vector curves, symmetrical polish, glossy rendering, corporate stock-illustration look",
+    "goodFor": [
+      "consumer brands",
+      "packaging",
+      "social posts",
+      "education and kids content"
+    ],
+    "references": [
+      {
+        "label": "Creative Bloq: Illustration trends for 2026",
+        "url": "https://www.creativebloq.com/art/illustration/messy-meaningful-and-made-by-humans-the-biggest-illustration-trends-for-2026"
+      },
+      {
+        "label": "DesignRush: Naive design trend 2026",
+        "url": "https://www.designrush.com/best-designs/print/trends/naive-design-trend-2026"
+      },
+      {
+        "label": "Kittl: Doodle art design",
+        "url": "https://www.kittl.com/blogs/doodle-art-design-stl/"
+      }
+    ]
+  }
+]

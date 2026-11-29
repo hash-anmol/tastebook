@@ -1,0 +1,1860 @@
+{
+  "title": "Tastebook",
+  "volume": "01",
+  "tagline": "An open library of good taste.",
+  "description": "A hand-picked, open-source reference book of launch films, landing pages, typefaces and image styles. For designers, founders and the agents that work for them.",
+  "editor": {
+    "name": "Anmol",
+    "url": "https://heyanmol.com"
+  },
+  "siteUrl": "https://heyanmol.com/tastebook",
+  "repo": "https://github.com/heyanmol/tastebook",
+  "license": "MIT (code) · references belong to their owners",
+  "sections": [
+    {
+      "id": "launch-films",
+      "title": "Launch Films",
+      "kicker": "Films that made people care",
+      "description": "Launch videos worth studying for pacing, restraint and the moment the product appears. Each card opens the original film.",
+      "file": "data/launch-videos.json",
+      "layout": "video",
+      "perPage": 4,
+      "entries": [
+        {
+          "title": "To understand the true nature of the universe.",
+          "company": "xAI",
+          "url": "https://x.com/bot/status/2087224798078517251",
+          "platform": "x",
+          "year": 2026,
+          "note": "Mission-statement launch with a grand, minimal tone.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Don't type, just speak.",
+          "company": "Wispr Flow",
+          "url": "https://x.com/tankots/status/2085033208882831615",
+          "platform": "x",
+          "year": 2026,
+          "note": "One-line product promise carried by a simple demo.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "A vibe design partner with an AI-native canvas.",
+          "company": "Stitch (Google)",
+          "url": "https://x.com/stitchbygoogle/status/2034332847893574080",
+          "platform": "x",
+          "year": 2026,
+          "note": "Design-tool launch that shows the canvas up front.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Vibe Code Business Apps. Protect Your Data.",
+          "company": "Superblocks",
+          "url": "https://x.com/bradmenezes/status/2084328970649026710",
+          "platform": "x",
+          "year": 2026,
+          "note": "Enterprise vibe-coding pitch with a security angle.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Launch your fleet of agents.",
+          "company": "Airtable (Hyperagent)",
+          "url": "https://x.com/howietl/status/2057823823526014990",
+          "platform": "x",
+          "year": 2026,
+          "note": "Agent-fleet framing for a familiar product.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "The world's first AI CMO.",
+          "company": "Okara",
+          "url": "https://x.com/askOkara/status/2033562024651968657",
+          "platform": "x",
+          "year": 2026,
+          "note": "Bold category claim in the title.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "AI-powered answer engine",
+          "company": "Perplexity",
+          "url": "https://x.com/perplexity_ai/status/2044805973085454518",
+          "platform": "x",
+          "year": 2026,
+          "note": "Clean product-led launch from a search challenger.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "The first model built for long-context tasks",
+          "company": "Subquadratic",
+          "url": "https://x.com/alex_whedon/status/2051663268704636937",
+          "platform": "x",
+          "year": 2026,
+          "note": "Technical model launch with a single clear claim.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Bookmarks, reinvented",
+          "company": "Mark",
+          "url": "https://x.com/thinkwithmark/status/2054970441035354562",
+          "platform": "x",
+          "year": 2026,
+          "note": "Small consumer app, tight reinvention story.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Seeking the optimal conversion from energy to intelligence",
+          "company": "Moonshot AI (Kimi)",
+          "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+          "platform": "x",
+          "year": 2026,
+          "note": "Philosophical tagline for a model release.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Built to Clean, Born to Communicate",
+          "company": "Matic Robots",
+          "url": "https://x.com/maticrobots/status/2087962897267990915",
+          "platform": "x",
+          "year": 2026,
+          "note": "Hardware launch with a personality-led hook.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "An app designed with every stage of research in mind.",
+          "company": "Claude (Anthropic)",
+          "url": "https://x.com/claudeai/status/2072002740830842899",
+          "platform": "x",
+          "year": 2026,
+          "note": "Workflow-by-stage walkthrough of an app.",
+          "via": "Okara Launch Library",
+          "viaUrl": "https://okara.ai/launch-library"
+        },
+        {
+          "title": "Introducing Claude Code",
+          "company": "Anthropic",
+          "url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+          "platform": "youtube",
+          "year": 2025,
+          "thumbnail": "https://i.ytimg.com/vi/AJpK3YTTKZ4/hqdefault.jpg",
+          "note": "Terminal-first dev tool shown with restraint."
+        },
+        {
+          "title": "Introducing Notion 3.0: Agents",
+          "company": "Notion",
+          "url": "https://www.youtube.com/watch?v=R1cF4T4lgI4",
+          "platform": "youtube",
+          "year": 2025,
+          "thumbnail": "https://i.ytimg.com/vi/R1cF4T4lgI4/hqdefault.jpg",
+          "note": "Polished, playful brand film for an agent feature."
+        },
+        {
+          "title": "Introducing r1",
+          "company": "Rabbit",
+          "url": "https://www.youtube.com/watch?v=22wlLy7hKP4",
+          "platform": "youtube",
+          "year": 2024,
+          "thumbnail": "https://i.ytimg.com/vi/22wlLy7hKP4/hqdefault.jpg",
+          "note": "Hardware reveal with bold orange identity."
+        },
+        {
+          "title": "Introducing v0: Generative UI",
+          "company": "Vercel",
+          "url": "https://www.youtube.com/watch?v=By9wCB9IZp0",
+          "platform": "youtube",
+          "year": 2023,
+          "thumbnail": "https://i.ytimg.com/vi/By9wCB9IZp0/hqdefault.jpg",
+          "note": "Short, clear demo of prompt-to-UI."
+        },
+        {
+          "title": "Introducing Sora 2",
+          "company": "OpenAI",
+          "url": "https://www.youtube.com/watch?v=gzneGhpXwjU",
+          "platform": "youtube",
+          "year": 2025,
+          "thumbnail": "https://i.ytimg.com/vi/gzneGhpXwjU/hqdefault.jpg",
+          "note": "Launch built around the output footage."
+        },
+        {
+          "title": "Introducing GPT-4o",
+          "company": "OpenAI",
+          "url": "https://www.youtube.com/watch?v=DQacCB9tDaw",
+          "platform": "youtube",
+          "year": 2024,
+          "thumbnail": "https://i.ytimg.com/vi/DQacCB9tDaw/hqdefault.jpg",
+          "note": "Live-demo launch that sells the product by using it."
+        },
+        {
+          "title": "Introducing Manus: The General AI Agent",
+          "company": "Manus",
+          "url": "https://www.youtube.com/watch?v=K27diMbCsuw",
+          "platform": "youtube",
+          "year": 2025,
+          "thumbnail": "https://i.ytimg.com/vi/K27diMbCsuw/hqdefault.jpg",
+          "note": "Agent launch with a tight demo cadence."
+        },
+        {
+          "title": "Gen-3 Alpha: Available Now",
+          "company": "Runway",
+          "url": "https://www.youtube.com/watch?v=nByslCkykj8",
+          "platform": "youtube",
+          "year": 2024,
+          "thumbnail": "https://i.ytimg.com/vi/nByslCkykj8/hqdefault.jpg",
+          "note": "Cinematic sizzle reel as the launch itself."
+        },
+        {
+          "title": "All New Atlas",
+          "company": "Boston Dynamics",
+          "url": "https://www.youtube.com/watch?v=29ECwExc-_M",
+          "platform": "youtube",
+          "year": 2024,
+          "thumbnail": "https://i.ytimg.com/vi/29ECwExc-_M/hqdefault.jpg",
+          "note": "Wordless hardware reveal; the motion is the story."
+        },
+        {
+          "title": "Introducing Amazon Go and the world's most advanced shopping technology",
+          "company": "Amazon",
+          "url": "https://www.youtube.com/watch?v=NrmMk1Myrxc",
+          "platform": "youtube",
+          "year": 2016,
+          "thumbnail": "https://i.ytimg.com/vi/NrmMk1Myrxc/hqdefault.jpg",
+          "note": "Concept film that explains a new behavior simply."
+        },
+        {
+          "title": "Veo 3 is now available in preview!",
+          "company": "Google",
+          "url": "https://www.youtube.com/watch?v=3NxT1kxL1nY",
+          "platform": "youtube",
+          "year": 2025,
+          "thumbnail": "https://i.ytimg.com/vi/3NxT1kxL1nY/hqdefault.jpg",
+          "note": "Model launch led by generated footage."
+        }
+      ]
+    },
+    {
+      "id": "landing-pages",
+      "title": "Landing Pages",
+      "kicker": "First impressions, perfected",
+      "description": "Homepages that set the bar for hierarchy, motion and confidence. Each card opens the live site.",
+      "file": "data/landing-pages.json",
+      "layout": "site",
+      "perPage": 4,
+      "entries": [
+        {
+          "name": "Linear",
+          "url": "https://linear.app",
+          "category": "dev tools",
+          "tags": [
+            "dark",
+            "minimal",
+            "product-ui",
+            "precise"
+          ],
+          "note": "Near-black canvas with realistic product mockups; restraint and crisp hierarchy set the benchmark for SaaS pages.",
+          "thumbnail": "https://linear.app/api/og/main?title=Linear&v=4"
+        },
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com",
+          "category": "dev tools",
+          "tags": [
+            "dark",
+            "minimal",
+            "glow",
+            "monochrome"
+          ],
+          "note": "Black-first layout with glowing imagery and tight, confident developer-focused copy.",
+          "thumbnail": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png"
+        },
+        {
+          "name": "Stripe",
+          "url": "https://stripe.com",
+          "category": "fintech",
+          "tags": [
+            "light",
+            "gradient",
+            "bento",
+            "editorial"
+          ],
+          "note": "Big italic headlines, bento feature cards and rich imagery make a dense product feel polished.",
+          "thumbnail": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg"
+        },
+        {
+          "name": "Raycast",
+          "url": "https://raycast.com",
+          "category": "productivity",
+          "tags": [
+            "dark",
+            "glass",
+            "keyboard",
+            "product-ui"
+          ],
+          "note": "Blue glass backdrops and keyboard graphics turn a launcher into something tactile and desirable.",
+          "thumbnail": "https://www.raycast.com/opengraph-image-pwu6ef.png?opengraph-image.1f-98etzkaz5s.png"
+        },
+        {
+          "name": "Framer",
+          "url": "https://www.framer.com",
+          "category": "design tools",
+          "tags": [
+            "product-led",
+            "spacious",
+            "bold-type"
+          ],
+          "note": "Large headlines, interface screenshots and generous spacing; the product sells itself.",
+          "thumbnail": "https://framerusercontent.com/images/vt65Mbfi3w8ymfTyRfbmgM4Tyo.png"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com",
+          "category": "ai",
+          "tags": [
+            "dark",
+            "minimal",
+            "product-ui",
+            "bold-type"
+          ],
+          "note": "Muted brand backdrops and embedded editor UI keep the focus on the product.",
+          "thumbnail": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+        },
+        {
+          "name": "Resend",
+          "url": "https://resend.com",
+          "category": "dev tools",
+          "tags": [
+            "dark",
+            "code",
+            "minimal",
+            "monochrome"
+          ],
+          "note": "Black background, bold headings and real code snippets; developer-first with taste.",
+          "thumbnail": "https://resend.com/static/cover.jpg"
+        },
+        {
+          "name": "Clerk",
+          "url": "https://clerk.com",
+          "category": "dev tools",
+          "tags": [
+            "light",
+            "bento",
+            "product-ui",
+            "modern"
+          ],
+          "note": "Bento grids of real UI components show the product instead of describing it.",
+          "thumbnail": "https://clerk.com/opengraph-image.jpg?opengraph-image.17r31whircaqh.jpg"
+        },
+        {
+          "name": "Mercury",
+          "url": "https://mercury.com",
+          "category": "fintech",
+          "tags": [
+            "light",
+            "whitespace",
+            "illustration",
+            "minimal"
+          ],
+          "note": "Whitespace, abstract illustration and short scannable sections make banking feel calm.",
+          "thumbnail": "https://www.datocms-assets.com/115132/1746056008-2025-04-30_fem_homepage-social_1200x630.webp?auto=format&fit=crop&w=1200"
+        },
+        {
+          "name": "Ramp",
+          "url": "https://ramp.com",
+          "category": "fintech",
+          "tags": [
+            "light",
+            "bold-type",
+            "video",
+            "testimonials"
+          ],
+          "note": "Punchy copy, looping hero video and testimonial cards give a corporate-finance product real energy.",
+          "thumbnail": "https://next.ramp.com/assets/images/default-og-image.jpg"
+        },
+        {
+          "name": "Superlist",
+          "url": "https://superlist.com",
+          "category": "productivity",
+          "tags": [
+            "light",
+            "airy",
+            "minimal",
+            "bold-type"
+          ],
+          "note": "Short bold headlines and plenty of air; the page feels as uncluttered as the app promises to be.",
+          "thumbnail": "https://framerusercontent.com/images/xlouachsGTVuJaHXsYmxxI66e2s.png"
+        },
+        {
+          "name": "Perplexity",
+          "url": "https://perplexity.ai",
+          "category": "ai",
+          "tags": [
+            "dark",
+            "minimal",
+            "search-first"
+          ],
+          "note": "Search-first, stripped-down interface on a dark theme; the product is the landing page.",
+          "thumbnail": "https://frontend-cdn.perplexity.ai/_agi_assets/og/perplexity-default-v1.jpg"
+        },
+        {
+          "name": "Granola",
+          "url": "https://www.granola.ai",
+          "category": "ai",
+          "tags": [
+            "light",
+            "minimal",
+            "product-ui",
+            "clean"
+          ],
+          "note": "White, calm and screenshot-led; bold headlines and clean app shots suit a note-taking tool.",
+          "thumbnail": "https://www.granola.ai/og-image.png"
+        },
+        {
+          "name": "Attio",
+          "url": "https://attio.com",
+          "category": "saas",
+          "tags": [
+            "modern",
+            "product-ui",
+            "bold-type"
+          ],
+          "note": "Bold headline sections with embedded product UI make CRM look contemporary.",
+          "thumbnail": "https://a.storyblok.com/f/234930/2b22c9dfb2/attio-og-default.png"
+        },
+        {
+          "name": "Pitch",
+          "url": "https://pitch.com",
+          "category": "productivity",
+          "tags": [
+            "light",
+            "product-ui",
+            "testimonials",
+            "bold-type"
+          ],
+          "note": "Bold headlines, product screenshots and customer cards in a clean, confident SaaS layout.",
+          "thumbnail": "https://framerusercontent.com/assets/WJrArV3ktU515VCNK75vEu7SjNg.jpg"
+        },
+        {
+          "name": "Rauno Freiberg",
+          "url": "https://rauno.me",
+          "category": "portfolio",
+          "tags": [
+            "minimal",
+            "typography",
+            "text-only",
+            "craft"
+          ],
+          "note": "Typography-led personal site with short imperative statements and plain text navigation.",
+          "thumbnail": "https://rauno.me/og4.png"
+        },
+        {
+          "name": "Cal.com",
+          "url": "https://cal.com",
+          "category": "dev tools",
+          "tags": [
+            "open-source",
+            "benefit-led",
+            "saas"
+          ],
+          "note": "Clear, benefit-led positioning ('scheduling infrastructure for everyone'); strong copy-first structure. Visual details not verified via fetch."
+        },
+        {
+          "name": "PostHog",
+          "url": "https://posthog.com",
+          "category": "dev tools",
+          "tags": [
+            "playful",
+            "illustrative",
+            "neutral-palette",
+            "irreverent"
+          ],
+          "note": "Tongue-in-cheek tone, illustrative mockups and a soft neutral palette; personality in a sea of sameness.",
+          "thumbnail": "https://posthog.com/images/og/default.png"
+        },
+        {
+          "name": "teenage engineering",
+          "url": "https://teenage.engineering",
+          "category": "hardware",
+          "tags": [
+            "minimal",
+            "lowercase",
+            "grid",
+            "product-photography"
+          ],
+          "note": "Lowercase navigation and image-driven product grids; industrial design carried onto the web.",
+          "thumbnail": "https://assets.teenage.engineering/_img/6b0043cbd58c8c7c5a396130_1024.webp"
+        },
+        {
+          "name": "Nothing",
+          "url": "https://nothing.tech",
+          "category": "hardware",
+          "tags": [
+            "light",
+            "minimal",
+            "product-photography",
+            "bold-type"
+          ],
+          "note": "Light, restrained layout with bold headings and large product photography."
+        },
+        {
+          "name": "Notion",
+          "url": "https://www.notion.com",
+          "category": "productivity",
+          "tags": [
+            "light",
+            "minimal",
+            "bold-type",
+            "imagery"
+          ],
+          "note": "Large bold headings, full-width product imagery and grids of customer workspaces.",
+          "thumbnail": "https://www.notion.com/front-static/meta/homepage-dollywood.jpg"
+        },
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com",
+          "category": "dev tools",
+          "tags": [
+            "dark",
+            "code",
+            "cards",
+            "developer"
+          ],
+          "note": "Bold headline, feature cards and inline code samples; developer credibility without clutter.",
+          "thumbnail": "https://supabase.com/images/og/supabase-og.png"
+        },
+        {
+          "name": "Lusion",
+          "url": "https://lusion.co",
+          "category": "studio",
+          "tags": [
+            "3d",
+            "immersive",
+            "interactive",
+            "awwwards"
+          ],
+          "note": "Immersive 3D and motion-heavy studio site; a reference for what interactive web can feel like.",
+          "thumbnail": "https://lusion.co/assets/meta/social_sharing.jpg"
+        },
+        {
+          "name": "basement.studio",
+          "url": "https://basement.studio",
+          "category": "studio",
+          "tags": [
+            "dark",
+            "playful",
+            "bold",
+            "irreverent"
+          ],
+          "note": "Dark, high-energy studio site with irreverent copy ('We make cool shit that performs')."
+        }
+      ]
+    },
+    {
+      "id": "typefaces",
+      "title": "Typefaces",
+      "kicker": "Letters with a point of view",
+      "description": "Typefaces shaping the web right now, the sites that use them well, and what to pair them with. Free faces render live.",
+      "file": "data/fonts.json",
+      "layout": "font",
+      "perPage": 4,
+      "entries": [
+        {
+          "name": "Inter",
+          "foundry": "Rasmus Andersson",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Inter",
+            "weights": [
+              400,
+              500,
+              600,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Inter",
+          "usedBy": [
+            {
+              "name": "The Org",
+              "url": "https://theorg.com"
+            },
+            {
+              "name": "AFAR",
+              "url": "https://www.afar.com"
+            }
+          ],
+          "pairsWith": [
+            "Instrument Serif",
+            "Fraunces",
+            "JetBrains Mono"
+          ],
+          "vibe": [
+            "neutral",
+            "technical",
+            "utilitarian"
+          ],
+          "note": "The default UI workhorse: tuned for screens, invisible in the best way."
+        },
+        {
+          "name": "Space Grotesk",
+          "foundry": "Florian Karsten (derived from Colophon's Space Mono)",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Space Grotesk",
+            "weights": [
+              400,
+              500,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Space+Grotesk",
+          "usedBy": [
+            {
+              "name": "Versus Hotels",
+              "url": "https://versushotels.co"
+            },
+            {
+              "name": "Type Directors Club",
+              "url": "https://www.tdc.org"
+            },
+            {
+              "name": "Formance",
+              "url": "https://www.formance.com"
+            }
+          ],
+          "pairsWith": [
+            "Space Mono",
+            "Instrument Serif",
+            "Inter"
+          ],
+          "vibe": [
+            "quirky",
+            "technical",
+            "retro-futurist"
+          ],
+          "note": "A grotesk with odd, geometric quirks; great for tech brands that want personality."
+        },
+        {
+          "name": "DM Sans",
+          "foundry": "Colophon Foundry (for Google)",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "DM Sans",
+            "weights": [
+              400,
+              500,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/DM+Sans",
+          "usedBy": [
+            {
+              "name": "Zenchef",
+              "url": "https://www.zenchef.com"
+            }
+          ],
+          "pairsWith": [
+            "DM Mono",
+            "Fraunces",
+            "Playfair Display"
+          ],
+          "vibe": [
+            "friendly",
+            "geometric",
+            "clean"
+          ],
+          "note": "Low-contrast geometric sans that reads warm at body sizes."
+        },
+        {
+          "name": "Manrope",
+          "foundry": "Mikhail Sharanda",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Manrope",
+            "weights": [
+              300,
+              400,
+              600,
+              800
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Manrope",
+          "usedBy": [
+            {
+              "name": "Phosphor Icons",
+              "url": "https://phosphoricons.com"
+            },
+            {
+              "name": "Free Faces",
+              "url": "https://www.freefaces.gallery"
+            }
+          ],
+          "pairsWith": [
+            "IBM Plex Mono",
+            "Playfair Display"
+          ],
+          "vibe": [
+            "modern",
+            "airy",
+            "product"
+          ],
+          "note": "Semi-condensed modern sans; the light weights look elegant at large sizes."
+        },
+        {
+          "name": "Satoshi",
+          "foundry": "Indian Type Foundry (Fontshare)",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "fontshare",
+            "family": "satoshi",
+            "weights": [
+              400,
+              500,
+              700,
+              900
+            ],
+            "cssFamily": "Satoshi"
+          },
+          "url": "https://www.fontshare.com/fonts/satoshi",
+          "usedBy": [
+            {
+              "name": "Corby Wenzelbach",
+              "url": "https://corbyw.ca"
+            },
+            {
+              "name": "Monumental",
+              "url": "https://www.monumental.co"
+            }
+          ],
+          "pairsWith": [
+            "Instrument Serif"
+          ],
+          "vibe": [
+            "modern",
+            "startup",
+            "crisp"
+          ],
+          "note": "The startup-default geometric-grotesk; heavy weights get punchy with tight tracking."
+        },
+        {
+          "name": "General Sans",
+          "foundry": "Indian Type Foundry (Fontshare)",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "fontshare",
+            "family": "general-sans",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "cssFamily": "General Sans"
+          },
+          "url": "https://www.fontshare.com/fonts/general-sans",
+          "usedBy": [
+            {
+              "name": "Bien Public",
+              "url": "https://bienpublic-bordeaux.com"
+            }
+          ],
+          "pairsWith": [
+            "Instrument Serif"
+          ],
+          "vibe": [
+            "friendly",
+            "neutral",
+            "editorial"
+          ],
+          "note": "A calm, slightly humanist grotesk that suits brand sites and portfolios."
+        },
+        {
+          "name": "Cabinet Grotesk",
+          "foundry": "Indian Type Foundry (Fontshare)",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "fontshare",
+            "family": "cabinet-grotesk",
+            "weights": [
+              400,
+              500,
+              700,
+              800
+            ],
+            "cssFamily": "Cabinet Grotesk"
+          },
+          "url": "https://www.fontshare.com/fonts/cabinet-grotesk",
+          "usedBy": [
+            {
+              "name": "Matt Imling",
+              "url": "https://mattimling.com"
+            }
+          ],
+          "pairsWith": [
+            "Satoshi",
+            "Instrument Serif"
+          ],
+          "vibe": [
+            "characterful",
+            "bold",
+            "creative"
+          ],
+          "note": "Grotesk with bent, expressive details; shines in heavy display weights."
+        },
+        {
+          "name": "Switzer",
+          "foundry": "Indian Type Foundry (Fontshare), Jeremie Hornus",
+          "classification": "sans",
+          "license": "free",
+          "embed": {
+            "provider": "fontshare",
+            "family": "switzer",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "cssFamily": "Switzer"
+          },
+          "url": "https://www.fontshare.com/fonts/switzer",
+          "usedBy": [
+            {
+              "name": "Every",
+              "url": "https://every.to"
+            },
+            {
+              "name": "StudioWemento",
+              "url": "http://www.studiowemento.com"
+            },
+            {
+              "name": "Aadil Abedi",
+              "url": "https://www.aadilabedi.com"
+            }
+          ],
+          "pairsWith": [
+            "Signifier",
+            "Instrument Serif"
+          ],
+          "vibe": [
+            "swiss",
+            "neutral",
+            "editorial"
+          ],
+          "note": "Clean Swiss-style grotesque; a free stand-in for the Helvetica look in editorial layouts."
+        },
+        {
+          "name": "Fraunces",
+          "foundry": "Undercase Type (Phaedra Charles, Flavia Zimbardi)",
+          "classification": "serif",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Fraunces",
+            "weights": [
+              400,
+              600,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Fraunces",
+          "usedBy": [
+            {
+              "name": "Flask & Field",
+              "url": "https://flaskandfield.com"
+            }
+          ],
+          "pairsWith": [
+            "DM Sans",
+            "DM Mono",
+            "Inter"
+          ],
+          "vibe": [
+            "warm",
+            "soft",
+            "old-style"
+          ],
+          "note": "A soft, wonky old-style serif with a lot of charm; great for food and lifestyle brands."
+        },
+        {
+          "name": "Playfair Display",
+          "foundry": "Claus Eggers Sorensen",
+          "classification": "serif",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Playfair Display",
+            "weights": [
+              400,
+              600,
+              700,
+              900
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Playfair+Display",
+          "usedBy": [
+            {
+              "name": "Parcel",
+              "url": "https://www.fromparcel.com"
+            }
+          ],
+          "pairsWith": [
+            "DM Sans",
+            "Manrope",
+            "Inter"
+          ],
+          "vibe": [
+            "elegant",
+            "high-contrast",
+            "editorial"
+          ],
+          "note": "High-contrast transitional serif for fashion-style headlines; keep it large."
+        },
+        {
+          "name": "Instrument Serif",
+          "foundry": "Rodrigo Fuenzalida, Jordan Egstad (Instrument)",
+          "classification": "serif",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Instrument Serif",
+            "weights": [
+              400
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Instrument+Serif",
+          "usedBy": [
+            {
+              "name": "DJDB (Daejang Dakbal archive)",
+              "url": "https://djdb.kr"
+            }
+          ],
+          "pairsWith": [
+            "Inter",
+            "Satoshi"
+          ],
+          "vibe": [
+            "condensed",
+            "editorial",
+            "trendy"
+          ],
+          "note": "Condensed display serif that adds instant editorial flair over a plain sans."
+        },
+        {
+          "name": "JetBrains Mono",
+          "foundry": "JetBrains",
+          "classification": "mono",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "JetBrains Mono",
+            "weights": [
+              400,
+              500,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/JetBrains+Mono",
+          "usedBy": [
+            {
+              "name": "Mux",
+              "url": "https://www.mux.com"
+            }
+          ],
+          "pairsWith": [
+            "Inter",
+            "Space Grotesk"
+          ],
+          "vibe": [
+            "technical",
+            "developer",
+            "legible"
+          ],
+          "note": "Tall x-height coding mono built for long reading; good for dev-tool UIs."
+        },
+        {
+          "name": "Space Mono",
+          "foundry": "Colophon Foundry",
+          "classification": "mono",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "Space Mono",
+            "weights": [
+              400,
+              700
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/Space+Mono",
+          "usedBy": [
+            {
+              "name": "Help Scout",
+              "url": "https://www.helpscout.com"
+            },
+            {
+              "name": "Formance",
+              "url": "https://www.formance.com"
+            }
+          ],
+          "pairsWith": [
+            "Space Grotesk",
+            "Inter"
+          ],
+          "vibe": [
+            "retro-futurist",
+            "quirky",
+            "technical"
+          ],
+          "note": "Geometric mono with a playful retro feel; use for labels, overlines and annotations."
+        },
+        {
+          "name": "IBM Plex Mono",
+          "foundry": "Mike Abbink / Bold Monday (for IBM)",
+          "classification": "mono",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "IBM Plex Mono",
+            "weights": [
+              400,
+              500,
+              600
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/IBM+Plex+Mono",
+          "usedBy": [
+            {
+              "name": "Phosphor Icons",
+              "url": "https://phosphoricons.com"
+            }
+          ],
+          "pairsWith": [
+            "Manrope"
+          ],
+          "vibe": [
+            "technical",
+            "corporate",
+            "dependable"
+          ],
+          "note": "Sturdy, slightly serious mono for code and tags."
+        },
+        {
+          "name": "DM Mono",
+          "foundry": "Colophon Foundry (for Google)",
+          "classification": "mono",
+          "license": "free",
+          "embed": {
+            "provider": "google",
+            "family": "DM Mono",
+            "weights": [
+              300,
+              400,
+              500
+            ]
+          },
+          "url": "https://fonts.google.com/specimen/DM+Mono",
+          "usedBy": [
+            {
+              "name": "Dirty Vine",
+              "url": "https://dirtyvine.com"
+            },
+            {
+              "name": "Poetry Camera",
+              "url": "https://poetry.camera"
+            },
+            {
+              "name": "Zenchef",
+              "url": "https://www.zenchef.com"
+            },
+            {
+              "name": "Flask & Field",
+              "url": "https://flaskandfield.com"
+            }
+          ],
+          "pairsWith": [
+            "DM Sans",
+            "Fraunces"
+          ],
+          "vibe": [
+            "soft",
+            "friendly",
+            "editorial"
+          ],
+          "note": "A gentle, rounded mono that works as a design accent rather than just code."
+        },
+        {
+          "name": "Neue Haas Grotesk",
+          "foundry": "Christian Schwartz (revival of Haas Grotesk by Max Miedinger and Eduard Hoffmann)",
+          "classification": "sans",
+          "license": "commercial",
+          "embed": {
+            "provider": "none",
+            "family": "",
+            "weights": []
+          },
+          "url": "https://commercialtype.com/catalog/neue_haas_grotesk",
+          "usedBy": [
+            {
+              "name": "Checkout.com",
+              "url": "https://www.checkout.com"
+            },
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com"
+            }
+          ],
+          "pairsWith": [],
+          "vibe": [
+            "swiss",
+            "timeless",
+            "corporate"
+          ],
+          "note": "The original Helvetica look, revived; the quiet backbone of countless editorial sites."
+        },
+        {
+          "name": "Signifier",
+          "foundry": "Klim Type Foundry",
+          "classification": "serif",
+          "license": "commercial",
+          "embed": {
+            "provider": "none",
+            "family": "",
+            "weights": []
+          },
+          "url": "https://klim.co.nz/retail-fonts/signifier/",
+          "usedBy": [
+            {
+              "name": "Every",
+              "url": "https://every.to"
+            },
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com"
+            }
+          ],
+          "pairsWith": [
+            "Switzer",
+            "Soehne"
+          ],
+          "vibe": [
+            "literary",
+            "warm",
+            "contemporary"
+          ],
+          "note": "A literary serif with a modern edge; the go-to for AI and media brands wanting warmth."
+        },
+        {
+          "name": "Söhne",
+          "foundry": "Klim Type Foundry",
+          "classification": "sans",
+          "license": "commercial",
+          "embed": {
+            "provider": "none",
+            "family": "",
+            "weights": []
+          },
+          "url": "https://klim.co.nz/retail-fonts/soehne/",
+          "usedBy": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com"
+            },
+            {
+              "name": "Type Directors Club",
+              "url": "https://www.tdc.org"
+            }
+          ],
+          "pairsWith": [
+            "Signifier"
+          ],
+          "vibe": [
+            "neutral",
+            "refined",
+            "modern"
+          ],
+          "note": "A refined, Akzidenz-flavored grotesk; the premium choice for polished tech sites. (Spelled Söhne by the foundry.)"
+        },
+        {
+          "name": "Canela",
+          "foundry": "Commercial Type",
+          "classification": "serif",
+          "license": "commercial",
+          "embed": {
+            "provider": "none",
+            "family": "",
+            "weights": []
+          },
+          "url": "https://commercialtype.com/catalog/canela",
+          "usedBy": [
+            {
+              "name": "Vanta",
+              "url": "https://www.vanta.com"
+            },
+            {
+              "name": "The Pudding",
+              "url": "https://pudding.cool"
+            }
+          ],
+          "pairsWith": [],
+          "vibe": [
+            "luxurious",
+            "sharp",
+            "editorial"
+          ],
+          "note": "Sharp, sculpted serif between old-style and display; the darling of beauty and brand sites."
+        },
+        {
+          "name": "GT America",
+          "foundry": "Grilli Type",
+          "classification": "sans",
+          "license": "commercial",
+          "embed": {
+            "provider": "none",
+            "family": "",
+            "weights": []
+          },
+          "url": "https://www.grillitype.com/typeface/gt-america",
+          "usedBy": [
+            {
+              "name": "Help Scout",
+              "url": "https://www.helpscout.com"
+            }
+          ],
+          "pairsWith": [
+            "Space Mono"
+          ],
+          "vibe": [
+            "versatile",
+            "american-gothic",
+            "grotesk"
+          ],
+          "note": "Blend of American gothics and European grotesks; huge widths and weights range for flexible systems."
+        }
+      ]
+    },
+    {
+      "id": "image-styles",
+      "title": "Image Styles",
+      "kicker": "Visual languages, decoded",
+      "description": "Image and illustration styles with their traits, palettes and a prompt fragment you or your agent can reuse.",
+      "file": "data/image-styles.json",
+      "layout": "style",
+      "perPage": 4,
+      "entries": [
+        {
+          "name": "Risograph",
+          "slug": "risograph",
+          "summary": "Print look from Riso duplicators: flat spot-colour layers that overlap into new hues, with visible grain and slightly off-register edges. Feels handmade, zine-like and affordable.",
+          "traits": [
+            "grainy ink texture",
+            "2-3 limited spot colours",
+            "overprint multiply blending",
+            "misregistration",
+            "uncoated paper tooth"
+          ],
+          "palette": [
+            "#FF48B0",
+            "#0078BF",
+            "#FFE800",
+            "#F7F3EA"
+          ],
+          "prompt": "risograph print illustration, 3 spot colours (fluorescent pink, blue, yellow) on off-white uncoated paper, overprinted layers with multiply blending, grainy ink texture, slight misregistration, flat shapes, no gradients",
+          "avoid": "smooth digital gradients, photorealism, more than 3-4 colours, perfect alignment, glossy lighting",
+          "goodFor": [
+            "posters",
+            "zines",
+            "editorial illustration",
+            "event flyers"
+          ],
+          "references": [
+            {
+              "label": "Dribbble: An Intro to Risograph Printing",
+              "url": "https://dribbble.com/stories/2020/03/02/intro-to-risograph"
+            },
+            {
+              "label": "Creative Bloq: How to design a three-colour Risograph print",
+              "url": "https://www.creativebloq.com/print-design/three-colour-risograph-print-5128047/2"
+            },
+            {
+              "label": "MasterClass: Risograph printing guide",
+              "url": "https://www.masterclass.com/articles/risograph-printing-guide"
+            }
+          ]
+        },
+        {
+          "name": "3D Clay",
+          "slug": "3d-clay",
+          "summary": "Soft, inflated, matte 3D forms that look like hand-sculpted plasticine or toy vinyl. Friendly and tactile, popular for SaaS, onboarding and social graphics.",
+          "traits": [
+            "rounded puffy forms",
+            "matte clay material",
+            "soft diffused shadows",
+            "pastel palette",
+            "slight fingerprint imperfections"
+          ],
+          "palette": [
+            "#FFB5A7",
+            "#A8D8EA",
+            "#FFE6A7",
+            "#F4F1EC"
+          ],
+          "prompt": "3D clay render, soft rounded inflated shapes, matte plasticine material with subtle fingerprint texture, pastel colours, soft studio lighting, gentle ambient occlusion shadows, simple seamless background, Blender style",
+          "avoid": "sharp edges, glossy plastic, harsh lighting, dark moody scenes, photoreal detail, busy backgrounds",
+          "goodFor": [
+            "SaaS hero art",
+            "LinkedIn graphics",
+            "app onboarding",
+            "icons"
+          ],
+          "references": [
+            {
+              "label": "Red Bull: Everything to know about clay illustrations",
+              "url": "https://www.redbull.com/in-en/everything-to-know-about-clay-illustrations-art"
+            },
+            {
+              "label": "Get Illustrations: Clay 3D collection",
+              "url": "https://getillustrations.com/collection/clay-3d-illustrations-collection"
+            },
+            {
+              "label": "Tripo: 3D Clay Style guide",
+              "url": "https://www.tripo3d.ai/blog/explore/3d-clay-style-guide-tools-best-practices"
+            }
+          ]
+        },
+        {
+          "name": "Halftone & Duotone",
+          "slug": "halftone-duotone",
+          "summary": "Images reduced to dot screens and/or two-ink colour mapping for a punchy printed-matter look. Turns any photo into a bold, cohesive graphic.",
+          "traits": [
+            "visible dot pattern",
+            "two-colour tonal mapping",
+            "high contrast",
+            "print-press nostalgia"
+          ],
+          "palette": [
+            "#1B1BFF",
+            "#FF5A36",
+            "#F2E9DC",
+            "#111111"
+          ],
+          "prompt": "duotone halftone image, subject rendered in coarse visible halftone dots, two-colour palette of electric blue and orange-red on cream paper, high contrast, bold poster composition",
+          "avoid": "full-colour photography, soft gradients, fine invisible dots, more than two inks",
+          "goodFor": [
+            "album art",
+            "posters",
+            "editorial covers",
+            "music and event branding"
+          ],
+          "references": [
+            {
+              "label": "G2: What is the duotone effect",
+              "url": "https://learn.g2.com/duotone-effect"
+            },
+            {
+              "label": "Wikipedia: Duotone",
+              "url": "https://en.wikipedia.org/wiki/Duotone"
+            },
+            {
+              "label": "Adobe Stock halftone overlay example",
+              "url": "https://stock.adobe.com/images/halftone-overlay-set-m-scalable-dot-sizes-and-duotone-variants-for-editorial-retro-graphics/1703664557"
+            }
+          ]
+        },
+        {
+          "name": "Glassmorphism / Liquid Glass",
+          "slug": "glassmorphism",
+          "summary": "Frosted, translucent layers with background blur, thin light borders and soft depth. Apple's 2025 Liquid Glass revived it with refractive, lens-like highlights.",
+          "traits": [
+            "background blur",
+            "translucent panels",
+            "thin bright edge highlights",
+            "layered depth",
+            "vivid colour behind glass"
+          ],
+          "palette": [
+            "#FFFFFF",
+            "#7C5CFF",
+            "#3EC6FF",
+            "#FF7AC6"
+          ],
+          "prompt": "glassmorphism UI composition, frosted translucent glass panels with background blur and thin white edge highlights, soft specular reflections, vivid colourful blurred shapes behind, subtle shadows, clean modern layout",
+          "avoid": "opaque flat cards, low-contrast text over glass, heavy drop shadows, plain white backgrounds",
+          "goodFor": [
+            "app UI",
+            "dashboards",
+            "hero mockups",
+            "OS-style visuals"
+          ],
+          "references": [
+            {
+              "label": "NN/g: Glassmorphism",
+              "url": "https://www.nngroup.com/articles/glassmorphism/"
+            },
+            {
+              "label": "LogRocket: Apple Liquid Glass UI",
+              "url": "https://blog.logrocket.com/ux-design/apple-liquid-glass-ui/"
+            },
+            {
+              "label": "Creative Bloq: Stop the glass UI obsession",
+              "url": "https://www.creativebloq.com/web-design/ux-ui/its-time-to-stop-the-apple-inspired-obsession-with-glass-ui-before-it-starts"
+            }
+          ]
+        },
+        {
+          "name": "Y2K Chrome",
+          "slug": "y2k-chrome",
+          "summary": "Early-2000s retrofuturism: liquid metal, glossy bubbles, translucent plastic and cyber-optimistic type. Nostalgic and playful, still strong in fashion and music.",
+          "traits": [
+            "liquid chrome 3D type",
+            "glossy bubble shapes",
+            "iridescent translucent plastic",
+            "stars and sparkles",
+            "rounded chunky fonts"
+          ],
+          "palette": [
+            "#C0C7D1",
+            "#FF5FA2",
+            "#B6FF3B",
+            "#3A7BFF"
+          ],
+          "prompt": "Y2K chrome aesthetic, liquid metal 3D shapes with mirror reflections, glossy translucent plastic, iridescent highlights, sparkles and stars, hot pink and lime accents, retrofuturist 2000s web style",
+          "avoid": "matte flat colours, muted palettes, minimalism, realistic natural lighting",
+          "goodFor": [
+            "fashion campaigns",
+            "music artwork",
+            "Gen Z brand social",
+            "posters"
+          ],
+          "references": [
+            {
+              "label": "Wikipedia: Y2K aesthetic",
+              "url": "https://en.wikipedia.org/wiki/Y2K_aesthetic"
+            },
+            {
+              "label": "Webflow: Y2K aesthetic for web design",
+              "url": "https://webflow.com/blog/y2k-aesthetic"
+            },
+            {
+              "label": "Wix Studio: Y2K design",
+              "url": "https://wix.com/studio/blog/y2k-design"
+            }
+          ]
+        },
+        {
+          "name": "Neo-Brutalism",
+          "slug": "neo-brutalism",
+          "summary": "Raw, loud graphic design with thick black outlines, hard offset shadows and clashing flat colour. Deliberately unpolished yet structured.",
+          "traits": [
+            "thick black borders",
+            "hard offset shadows",
+            "saturated flat colours",
+            "monospace or heavy grotesk type",
+            "raw collision of elements"
+          ],
+          "palette": [
+            "#FFDE59",
+            "#FF6B6B",
+            "#5CE1E6",
+            "#000000"
+          ],
+          "prompt": "neo-brutalist graphic design, thick black outlines, hard offset drop shadows with no blur, flat saturated colours (yellow, coral, cyan), bold grotesque and monospace type, off-white background, raw unpolished layout",
+          "avoid": "soft shadows, gradients, subtle pastel palettes, rounded glossy elements, refined minimalism",
+          "goodFor": [
+            "startup landing pages",
+            "indie products",
+            "posters",
+            "social cards"
+          ],
+          "references": [
+            {
+              "label": "HubSpot: Neo Brutalism guide",
+              "url": "https://blog.hubspot.com/website/neo-brutalism"
+            },
+            {
+              "label": "Envato: Trend Deep Dive Neo-brutalism",
+              "url": "https://author.envato.com/hub/trend-deep-dive-neo-brutalism/"
+            },
+            {
+              "label": "Tuts+: Neo-brutalism typography",
+              "url": "https://design.tutsplus.com/articles/trend-watch-neo-brutalism-typography--cms-108748"
+            }
+          ]
+        },
+        {
+          "name": "Swiss / International Style",
+          "slug": "swiss-international",
+          "summary": "Mid-century Swiss modernism: strict modular grids, sans-serif type, asymmetry and generous whitespace. Objective, clear and timeless.",
+          "traits": [
+            "modular grid",
+            "Helvetica-style sans-serif",
+            "flush-left asymmetry",
+            "whitespace",
+            "limited palette with one accent"
+          ],
+          "palette": [
+            "#FFFFFF",
+            "#111111",
+            "#E30613",
+            "#D9D9D9"
+          ],
+          "prompt": "Swiss International Typographic Style poster, strict modular grid, Helvetica-style sans-serif, flush-left asymmetric layout, generous whitespace, black and white with a single red accent, geometric shapes and photography",
+          "avoid": "decorative fonts, centred layouts, drop shadows, busy textures, many colours",
+          "goodFor": [
+            "identity systems",
+            "posters",
+            "reports",
+            "portfolio sites"
+          ],
+          "references": [
+            {
+              "label": "Wikipedia: Swiss Style (design)",
+              "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)"
+            },
+            {
+              "label": "Smashing: Lessons from Swiss Style",
+              "url": "https://shop.smashingmagazine.com/2009/07/lessons-from-swiss-style-graphic-design"
+            },
+            {
+              "label": "Swiss National Library: International style 1950-1970",
+              "url": "https://www.nb.admin.ch/snl/en/home/publications-research/dossiers/swiss-poster/international-style.html"
+            }
+          ]
+        },
+        {
+          "name": "Editorial Film Photography",
+          "slug": "editorial-film",
+          "summary": "Analog-look photography with grain, soft halation and imperfect flash or natural light. A 2026 counter to over-polished AI imagery.",
+          "traits": [
+            "visible film grain",
+            "muted warm colour grade",
+            "soft halation and vignette",
+            "candid framing",
+            "direct flash or natural light"
+          ],
+          "palette": [
+            "#C8A98B",
+            "#6E7F6A",
+            "#2B2522",
+            "#E9DFD0"
+          ],
+          "prompt": "editorial film photograph, 35mm Kodak Portra 400, natural grain, muted warm tones, soft halation, candid composition, available light or on-camera flash, slight imperfections, shallow depth of field",
+          "avoid": "HDR sharpness, plastic skin, perfect symmetry, oversaturation, studio-clean CGI look",
+          "goodFor": [
+            "lookbooks",
+            "magazine features",
+            "brand storytelling",
+            "personal brand portraits"
+          ],
+          "references": [
+            {
+              "label": "Digital Camera World: Why film grain is the new gold",
+              "url": "https://www.digitalcameraworld.com/cameras/film-cameras/why-film-grain-is-the-new-gold-in-the-digital-photography-age"
+            },
+            {
+              "label": "DIY Photography: 2026 trend - AI meets film grain",
+              "url": "https://www.diyphotography.net/2026-photography-trend-prediction/"
+            },
+            {
+              "label": "Fstoppers: Why Gen Z is ditching digital",
+              "url": "https://fstoppers.com/film/why-gen-z-ditching-digital-5-reasons-film-photography-experiencing-renaissance-707973"
+            }
+          ]
+        },
+        {
+          "name": "Isometric Illustration",
+          "slug": "isometric",
+          "summary": "Technical-looking 30-degree axonometric scenes with no perspective distortion. Great for explaining systems, products and workflows.",
+          "traits": [
+            "30-degree axes",
+            "no vanishing point",
+            "flat shaded faces with 3 tones",
+            "modular blocks",
+            "tidy outlines or none"
+          ],
+          "palette": [
+            "#4F7CFF",
+            "#8FB3FF",
+            "#FFB84D",
+            "#EEF2FA"
+          ],
+          "prompt": "isometric illustration, 30 degree axonometric view, no perspective, clean vector shapes with three-tone flat shading per object, modular tiny scene on a floating platform, limited blue and orange palette",
+          "avoid": "vanishing-point perspective, photoreal textures, inconsistent angles, heavy blur",
+          "goodFor": [
+            "explainers",
+            "product architecture diagrams",
+            "landing pages",
+            "infographics"
+          ],
+          "references": [
+            {
+              "label": "IBM Design Language: Isometric style",
+              "url": "https://www.ibm.com/design/language/illustration/isometric-style/design"
+            },
+            {
+              "label": "Adobe: Beginner guide to isometric art",
+              "url": "https://www.adobe.com/in/creativecloud/roc/blog/design/beginner-guide-to-isometric-art.html"
+            },
+            {
+              "label": "Toptal: Isometric illustration tutorial",
+              "url": "https://www.toptal.com/designers/illustration/isometric-illustration-tutorial"
+            }
+          ]
+        },
+        {
+          "name": "Aurora / Grainy Mesh Gradient",
+          "slug": "aurora-mesh-gradient",
+          "summary": "Soft multi-colour blurred gradients, often with film-like noise for tactility. Gives glowy, atmospheric backgrounds popular in AI and SaaS branding.",
+          "traits": [
+            "multi-point mesh blends",
+            "blurred glowing orbs",
+            "noise grain overlay",
+            "pastel or neon hues",
+            "smooth tonal transitions"
+          ],
+          "palette": [
+            "#7B61FF",
+            "#FF8AD8",
+            "#6EE7F9",
+            "#FFD6A5"
+          ],
+          "prompt": "aurora mesh gradient background, soft blurred multi-colour blobs blending smoothly, violet pink cyan and peach, fine grain noise overlay, glowing atmospheric light, no objects, abstract",
+          "avoid": "hard banding, flat single colour, visible shapes with outlines, muddy brown blends",
+          "goodFor": [
+            "hero backgrounds",
+            "AI product branding",
+            "album covers",
+            "wallpapers"
+          ],
+          "references": [
+            {
+              "label": "Kittl: The resurgence of gradient design",
+              "url": "https://www.kittl.com/article/gradient-graphic-design-trend"
+            },
+            {
+              "label": "Frontend Masters: Grainy Gradients",
+              "url": "https://frontendmasters.com/blog/grainy-gradients/"
+            },
+            {
+              "label": "daisyUI Trends: Mesh gradient / Aurora UI",
+              "url": "https://trends.daisyui.com/trend/mesh-gradient-aurora-ui/"
+            }
+          ]
+        },
+        {
+          "name": "Pixel & Dither",
+          "slug": "pixel-dither",
+          "summary": "Low-resolution pixel art and dithered 1-bit or limited-palette imagery. Retro-computing nostalgia that reads as crafted and techy.",
+          "traits": [
+            "hard-edged pixels",
+            "limited palette",
+            "ordered or Floyd-Steinberg dithering",
+            "no anti-aliasing",
+            "CRT or Game Boy tones"
+          ],
+          "palette": [
+            "#0F380F",
+            "#8BAC0F",
+            "#9BBC0F",
+            "#F5F5DC"
+          ],
+          "prompt": "pixel art with ordered dithering, strict limited palette, hard pixel edges, no anti-aliasing, 1-bit style shading, retro computer aesthetic, crisp low-resolution scene",
+          "avoid": "smooth gradients, anti-aliased edges, mixed pixel sizes, blurry upscaling",
+          "goodFor": [
+            "indie game art",
+            "developer brands",
+            "tech zines",
+            "loading and empty states"
+          ],
+          "references": [
+            {
+              "label": "Wikipedia: Pixel art",
+              "url": "https://en.wikipedia.org/wiki/Pixel_art"
+            },
+            {
+              "label": "The Dithering Renaissance",
+              "url": "https://ohdith.pages.dev/blog/the-dithering-renaissance"
+            },
+            {
+              "label": "Pixel Parmesan: Dithering for pixel artists",
+              "url": "https://pixelparmesan.com/dithering-for-pixel-artists"
+            }
+          ]
+        },
+        {
+          "name": "Paper Cutout Collage",
+          "slug": "paper-cutout-collage",
+          "summary": "Layered torn or scissor-cut shapes, mixed textures and ephemera arranged in a deliberately handmade composition. Playful and editorial.",
+          "traits": [
+            "torn and cut edges",
+            "layered paper textures",
+            "mixed media ephemera",
+            "flat shapes with subtle drop shadow",
+            "off-grid composition"
+          ],
+          "palette": [
+            "#E4572E",
+            "#F3A712",
+            "#2E86AB",
+            "#F6EFE3"
+          ],
+          "prompt": "paper cutout collage, layered torn and scissor-cut paper shapes, visible paper texture and fibres, subtle soft shadows between layers, vintage halftone photo fragments, tape and stamps, warm limited palette",
+          "avoid": "clean vector perfection, digital gradients, glossy 3D, uniform grid layouts",
+          "goodFor": [
+            "editorial covers",
+            "music posters",
+            "brand campaigns",
+            "social carousels"
+          ],
+          "references": [
+            {
+              "label": "Wix Studio: Cutout collages",
+              "url": "https://www.wix.com/studio/blog/cutout-collages"
+            },
+            {
+              "label": "Freepik: Visual trends - Collage",
+              "url": "https://contributor.freepik.com/blog/visual-trends-collage"
+            },
+            {
+              "label": "Adobe Express: Unfinished microtrend",
+              "url": "https://www.adobe.com/express/learn/blog/microtrend-unfinished-article"
+            }
+          ]
+        },
+        {
+          "name": "Bento Grid",
+          "slug": "bento-grid",
+          "summary": "Modular rounded tiles of varied sizes, each holding one product shot, stat or feature, like a lunchbox. Popularised by Apple keynotes and feature pages.",
+          "traits": [
+            "asymmetric rounded tiles",
+            "consistent gutters",
+            "one idea per tile",
+            "mixed tile sizes",
+            "soft dark or light surfaces"
+          ],
+          "palette": [
+            "#0B0B0F",
+            "#1C1C24",
+            "#F5F5F7",
+            "#6C8CFF"
+          ],
+          "prompt": "bento grid layout of rounded rectangle tiles with varied sizes, each tile showing a single product render or UI detail, consistent gutters, soft dark surfaces with subtle borders, Apple keynote style, clean hierarchy",
+          "avoid": "uniform equal cards, cluttered tiles, inconsistent corner radii, tiny text",
+          "goodFor": [
+            "feature pages",
+            "product launches",
+            "portfolio summaries",
+            "dashboards"
+          ],
+          "references": [
+            {
+              "label": "freeCodeCamp: Bento grids in web design",
+              "url": "https://www.freecodecamp.org/news/bento-grids-in-web-design/"
+            },
+            {
+              "label": "Mockuuups: Best bento grid examples",
+              "url": "https://mockuuups.studio/blog/post/best-bento-grid-design-examples/"
+            },
+            {
+              "label": "SaaSFrame: Bento layout trend",
+              "url": "https://www.saasframe.io/blog/the-bento-layout-trend"
+            }
+          ]
+        },
+        {
+          "name": "Hand-Drawn Doodle / Naive",
+          "slug": "hand-drawn-doodle",
+          "summary": "Imperfect, childlike line work and wobbly shapes that signal human authorship. A strong 2026 trend against polished AI output.",
+          "traits": [
+            "wobbly marker or pencil lines",
+            "naive proportions",
+            "visible texture",
+            "playful annotations",
+            "flat bright fills"
+          ],
+          "palette": [
+            "#1F1F1F",
+            "#FFD23F",
+            "#F95738",
+            "#FDF6E3"
+          ],
+          "prompt": "hand-drawn doodle illustration, wobbly black marker lines, naive childlike proportions, flat bright fills slightly outside the lines, paper texture, playful scribbles and annotations",
+          "avoid": "perfect vector curves, symmetrical polish, glossy rendering, corporate stock-illustration look",
+          "goodFor": [
+            "consumer brands",
+            "packaging",
+            "social posts",
+            "education and kids content"
+          ],
+          "references": [
+            {
+              "label": "Creative Bloq: Illustration trends for 2026",
+              "url": "https://www.creativebloq.com/art/illustration/messy-meaningful-and-made-by-humans-the-biggest-illustration-trends-for-2026"
+            },
+            {
+              "label": "DesignRush: Naive design trend 2026",
+              "url": "https://www.designrush.com/best-designs/print/trends/naive-design-trend-2026"
+            },
+            {
+              "label": "Kittl: Doodle art design",
+              "url": "https://www.kittl.com/blogs/doodle-art-design-stl/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "label": "Okara — Launch Library",
+      "url": "https://okara.ai/launch-library",
+      "for": "Launch films marked “via Okara”"
+    },
+    {
+      "label": "echai ventures — Startup videos",
+      "url": "https://echai.ventures/videos?category=launch",
+      "for": "Discovery of official YouTube launches"
+    },
+    {
+      "label": "Refero",
+      "url": "https://refero.design",
+      "for": "Landing page inspiration"
+    },
+    {
+      "label": "Taste — buildwithtaste.com",
+      "url": "https://buildwithtaste.com/discover",
+      "for": "The “why it works” note format"
+    },
+    {
+      "label": "Typewolf",
+      "url": "https://www.typewolf.com",
+      "for": "Fonts in the wild"
+    },
+    {
+      "label": "Fonts In Use",
+      "url": "https://fontsinuse.com",
+      "for": "Typeface usage"
+    },
+    {
+      "label": "Google Fonts & Fontshare",
+      "url": "https://fonts.google.com",
+      "for": "Live specimens"
+    }
+  ],
+  "generatedAt": "2026-11-29"
+}

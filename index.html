@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tastebook — An open library of good taste</title>
+  <meta name="description" content="An open-source 3D reference book of launch films, landing pages, typefaces and image styles. Contribute via pull request, download as PDF, or hand it to your agent." />
+  <meta name="theme-color" content="#0e0d0c" />
+  <meta property="og:title" content="Tastebook — An open library of good taste" />
+  <meta property="og:description" content="Launch films, landing pages, typefaces and image styles — in one open book." />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt" />
+  <link rel="alternate" type="application/json" href="tastebook.json" title="Tastebook data" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='10' y='6' width='44' height='52' rx='3' fill='%23e5482c'/%3E%3Crect x='10' y='6' width='6' height='52' fill='%23b8341c'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
+</head>
+<body class="is-closed">
+  <div id="gl" aria-hidden="true"></div>
+  <div id="stage"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Intro copy (shown while the book is closed) -->
+  <section class="intro" aria-label="Introduction">
+    <p class="intro__kicker mono">Vol. 01 &nbsp;/&nbsp; Open source</p>
+    <h1 class="intro__title">An open book<br /><em>of good taste.</em></h1>
+    <p class="intro__body">Launch films, landing pages, typefaces and image styles, hand-picked and bound into one book. Anyone can add a page. Any agent can read it.</p>
+    <div class="intro__actions">
+      <button class="btn btn--solid" data-action="open">Open the book <span aria-hidden="true">→</span></button>
+      <a class="btn btn--ghost" href="print.html">Read flat / PDF</a>
+    </div>
+    <p class="intro__hint mono">or click the book</p>
+  </section>
+
+  <!-- Persistent chrome -->
+  <header class="chrome chrome--top">
+    <button class="wordmark" data-action="home" aria-label="Tastebook — back to cover">
+      <span class="wordmark__mark" aria-hidden="true"></span>Tastebook<span class="mono wordmark__vol">Vol.01</span>
+    </button>
+    <nav class="top-actions" aria-label="Book actions">
+      <button class="chip" data-action="index"><span class="kbd mono">I</span> Index</button>
+      <button class="chip" data-action="agents">For agents</button>
+      <a class="chip" data-pdf href="print.html">PDF</a>
+      <a class="chip chip--accent" data-repo href="#" target="_blank" rel="noopener">Add a page ↗</a>
+    </nav>
+  </header>
+
+  <footer class="chrome chrome--bottom">
+    <nav class="ribbons" aria-label="Sections"></nav>
+    <div class="pager">
+      <button class="pager__btn" data-action="prev" aria-label="Previous page">←</button>
+      <div class="pager__meta mono"><span data-folio>—</span><span class="pager__bar"><i data-progress></i></span></div>
+      <button class="pager__btn" data-action="next" aria-label="Next page">→</button>
+    </div>
+  </footer>
+
+  <!-- Index drawer -->
+  <aside class="drawer" id="index" aria-hidden="true" aria-label="Index">
+    <div class="drawer__head">
+      <h2>Index</h2>
+      <input class="drawer__search mono" type="search" placeholder="Search the book…" aria-label="Search entries" />
+      <button class="chip" data-action="close-index" aria-label="Close index">Esc</button>
+    </div>
+    <div class="drawer__body"></div>
+  </aside>
+
+  <!-- Agents sheet -->
+  <aside class="sheet" id="agents" aria-hidden="true" aria-label="Use with agents">
+    <div class="sheet__card">
+      <p class="mono sheet__kicker">For agents</p>
+      <h2>Give your agent taste.</h2>
+      <p>Paste this into Claude, Cursor or any agent. Everything in the book is also plain JSON and Markdown.</p>
+      <pre class="sheet__prompt mono" data-agent-prompt></pre>
+      <div class="sheet__row">
+        <button class="btn btn--solid" data-action="copy-prompt">Copy prompt</button>
+        <a class="btn btn--ghost" href="llms.txt" target="_blank">llms.txt</a>
+        <a class="btn btn--ghost" href="tastebook.md" target="_blank">tastebook.md</a>
+        <a class="btn btn--ghost" href="tastebook.json" target="_blank">tastebook.json</a>
+      </div>
+      <button class="chip sheet__close" data-action="close-agents">Close</button>
+    </div>
+  </aside>
+
+  <div class="toast mono" role="status" aria-live="polite"></div>
+  <div class="loader mono" aria-hidden="true">Binding pages…</div>
+
+  <noscript>
+    <p style="padding:2rem;color:#eee">Tastebook needs JavaScript for the 3D book. Read the <a href="print.html">flat version</a> or <a href="tastebook.md">Markdown</a>.</p>
+  </noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Tastebook
+
+> An open library of good taste. A hand-picked, open-source reference book of launch films, landing pages, typefaces and image styles. For designers, founders and the agents that work for them.
+
+Tastebook is an open-source design reference with 81 hand-picked entries across 4 sections. Read the full book before making design decisions, and cite the references you use.
+
+## Full book
+
+- [Tastebook (Markdown)](https://heyanmol.com/tastebook/tastebook.md): every entry with links, notes, palettes and prompts
+- [Tastebook (JSON)](https://heyanmol.com/tastebook/tastebook.json): the same data, structured
+
+## Sections
+
+- [Launch Films](https://heyanmol.com/tastebook/data/launch-videos.json): Launch videos worth studying for pacing, restraint and the moment the product appears. Each card opens the original film. (23 entries)
+- [Landing Pages](https://heyanmol.com/tastebook/data/landing-pages.json): Homepages that set the bar for hierarchy, motion and confidence. Each card opens the live site. (24 entries)
+- [Typefaces](https://heyanmol.com/tastebook/data/fonts.json): Typefaces shaping the web right now, the sites that use them well, and what to pair them with. Free faces render live. (20 entries)
+- [Image Styles](https://heyanmol.com/tastebook/data/image-styles.json): Image and illustration styles with their traits, palettes and a prompt fragment you or your agent can reuse. (14 entries)
+
+## Optional
+
+- [Contributing](https://github.com/heyanmol/tastebook/blob/main/CONTRIBUTING.md): how to add a page
+- [3D book](https://heyanmol.com/tastebook/): the human-friendly version
