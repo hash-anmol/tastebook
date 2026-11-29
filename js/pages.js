@@ -43,7 +43,8 @@ function filmThumbs(e) {
 function siteThumbs(e) {
   const t = [`assets/thumbs/site-${slugify(e.name)}.jpg`];
   if (e.screenshot) t.push(e.screenshot);
-  t.push(`https://image.thum.io/get/width/900/crop/560/noanimate/${e.url}`);
+  t.push(`https://s0.wp.com/mshots/v1/${encodeURIComponent(e.url)}?w=900&h=560`,
+    `https://image.thum.io/get/width/900/crop/560/noanimate/${e.url}`);
   if (e.thumbnail) t.push(e.thumbnail);
   return t;
 }
@@ -86,10 +87,10 @@ function siteCard(e) {
 }
 
 const fallbackStack = {
-  sans: `'Geist', 'Helvetica Neue', Arial, sans-serif`,
-  serif: `'Instrument Serif', Georgia, serif`,
-  mono: `'Geist Mono', ui-monospace, monospace`,
-  display: `'Instrument Serif', Georgia, serif`,
+  sans: `'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif`,
+  serif: `'Fraunces', Georgia, serif`,
+  mono: `'DM Mono', ui-monospace, monospace`,
+  display: `'Fraunces', Georgia, serif`,
 };
 export function fontFamilyCss(f) {
   const fb = fallbackStack[f.classification] || fallbackStack.sans;

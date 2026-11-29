@@ -189,8 +189,8 @@ export class Book3D {
     c2.width = c2.height = 256;
     const g2 = c2.getContext('2d');
     const grd2 = g2.createRadialGradient(128, 128, 0, 128, 128, 128);
-    grd2.addColorStop(0, 'rgba(255,214,170,0.10)');
-    grd2.addColorStop(1, 'rgba(255,214,170,0)');
+    grd2.addColorStop(0, 'rgba(255,150,110,0.16)');
+    grd2.addColorStop(1, 'rgba(255,150,110,0)');
     g2.fillStyle = grd2;
     g2.fillRect(0, 0, 256, 256);
     this.glow = new THREE.Mesh(

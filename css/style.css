@@ -1,9 +1,15 @@
 /* Tastebook — styles
    Palette: ink-black stage, bone paper, persimmon cloth. */
 
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/fonts/fraunces-latin-opsz-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(../assets/fonts/fraunces-latin-opsz-italic.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/dm-mono-latin-500-normal.woff2) format('woff2')}
+
 :root {
-  --bg: #0e0d0c;
-  --bg2: #1b1916;
+  --bg: #0a0809;
+  --bg2: #17120f;
   --paper: #f3efe6;
   --paper2: #ebe5d8;
   --ink: #191714;
@@ -13,9 +19,9 @@
   --accent: #e5482c;
   --accent-d: #b9341b;
   --cloth: #d9442a;
-  --serif: 'Instrument Serif', 'Times New Roman', serif;
-  --sans: 'Geist', 'Helvetica Neue', Arial, sans-serif;
-  --mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --serif: 'Fraunces', 'Times New Roman', serif;
+  --sans: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'DM Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
   --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -23,9 +29,10 @@
 html, body { margin: 0; height: 100%; overflow: hidden; }
 body {
   background:
-    radial-gradient(ellipse 70% 60% at 50% 42%, #2a2621 0%, #171513 45%, var(--bg) 80%),
+    radial-gradient(ellipse 55% 50% at 62% 46%, rgba(229, 72, 44, 0.20) 0%, rgba(229, 72, 44, 0.06) 40%, transparent 70%),
+    radial-gradient(ellipse 90% 70% at 50% 40%, #241714 0%, #130d0d 48%, var(--bg) 85%),
     var(--bg);
-  color: #efe9de;
+  color: #f1ebe0;
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -41,7 +48,7 @@ a { color: inherit; }
 
 .grain {
   position: fixed; inset: -50%; pointer-events: none; z-index: 30;
-  background-image: var(--noise); opacity: 0.09; mix-blend-mode: overlay;
+  background-image: var(--noise); opacity: 0.06; mix-blend-mode: overlay;
   animation: grain 1.2s steps(6) infinite;
 }
 @keyframes grain {
