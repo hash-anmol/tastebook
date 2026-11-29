@@ -1,0 +1,100 @@
+[
+  {
+    "name": "anidoodle",
+    "url": "https://github.com/alexgreensh/anidoodle",
+    "author": "Alex Greensh",
+    "kind": "Agent skill",
+    "license": "Apache-2.0",
+    "works": "Claude Code · Codex · Grok Build",
+    "tags": [
+      "hand-drawn",
+      "loops",
+      "animation"
+    ],
+    "note": "32 hand-drawn styles that draw themselves step by step. Same source, identical render every time."
+  },
+  {
+    "name": "papercraft",
+    "url": "https://github.com/xikhar/papercraft",
+    "author": "xikhar",
+    "kind": "Agent skill",
+    "license": "MIT",
+    "works": "AI coding agents",
+    "tags": [
+      "paper",
+      "pop-up",
+      "3D"
+    ],
+    "note": "Pop-up paper scenes for pages, games and animation, with reusable three.js and Canvas code."
+  },
+  {
+    "name": "mg-styles-15",
+    "url": "https://github.com/Vincentwei1021/mg-styles-15",
+    "author": "Vincentwei1021",
+    "kind": "Style library",
+    "license": "MIT",
+    "works": "Any AI coding assistant",
+    "tags": [
+      "motion",
+      "styles",
+      "prompts"
+    ],
+    "note": "Fifteen 10-second motion films, each with its prompt and source. Study a style, copy the prompt."
+  },
+  {
+    "name": "unslop",
+    "url": "https://github.com/heydamir/unslop",
+    "author": "Damir Sokolovsky",
+    "kind": "Agent skill",
+    "license": "CC BY 4.0",
+    "works": "Claude Code · Codex · Antigravity",
+    "tags": [
+      "redesign",
+      "audit",
+      "anti-slop"
+    ],
+    "note": "Audits a screen for generic AI tells, sets a direction for your product, then fixes it in passes."
+  },
+  {
+    "name": "Hallmark",
+    "url": "https://github.com/Nutlope/hallmark",
+    "author": "Nutlope",
+    "kind": "Agent skill",
+    "license": "MIT",
+    "works": "Claude Code · Codex · Cursor · OpenCode",
+    "tags": [
+      "themes",
+      "lint",
+      "anti-slop"
+    ],
+    "note": "Builds pages from a catalog of fifty themes and lints out machine-looking patterns before you ship."
+  },
+  {
+    "name": "Open Design",
+    "url": "https://github.com/nexu-io/open-design",
+    "author": "nexu-io",
+    "kind": "Design workspace",
+    "license": "Apache-2.0",
+    "works": "Local-first, teams and agents",
+    "tags": [
+      "workspace",
+      "prototypes",
+      "decks"
+    ],
+    "note": "A workspace where teams and agents make prototypes, decks and images, then iterate on them together."
+  },
+  {
+    "name": "Excalidraw",
+    "url": "https://github.com/excalidraw/excalidraw",
+    "author": "Excalidraw",
+    "kind": "Whiteboard",
+    "license": "MIT",
+    "works": "Browser",
+    "tags": [
+      "sketch",
+      "diagrams",
+      "storyboards"
+    ],
+    "note": "Hand-drawn diagrams and quick plans. The sketchy look keeps early ideas loose and human."
+  }
+]

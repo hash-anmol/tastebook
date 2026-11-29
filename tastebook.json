@@ -8,7 +8,7 @@
     "url": "https://heyanmol.com"
   },
   "siteUrl": "https://heyanmol.com/tastebook",
-  "repo": "https://github.com/heyanmol/tastebook",
+  "repo": "https://github.com/hash-anmol/tastebook",
   "license": "MIT (code) · references belong to their owners",
   "sections": [
     {
@@ -18,7 +18,7 @@
       "description": "Launch videos worth studying for pacing, restraint and the moment the product appears. Each card opens the original film.",
       "file": "data/launch-videos.json",
       "layout": "video",
-      "perPage": 4,
+      "perPage": 9,
       "entries": [
         {
           "title": "To understand the true nature of the universe.",
@@ -238,6 +238,538 @@
           "year": 2025,
           "thumbnail": "https://i.ytimg.com/vi/3NxT1kxL1nY/hqdefault.jpg",
           "note": "Model launch led by generated footage."
+        },
+        {
+          "title": "Introducing Linear Releases",
+          "company": "Linear",
+          "url": "https://www.youtube.com/watch?v=6dIwFoQ0eVg",
+          "platform": "youtube",
+          "note": "Official launch film from Linear's own channel."
+        },
+        {
+          "title": "Introducing Linear Initiatives",
+          "company": "Linear",
+          "url": "https://www.youtube.com/watch?v=FlDVDvzCmn0",
+          "platform": "youtube",
+          "note": "Official launch film from Linear's own channel."
+        },
+        {
+          "title": "Introducing Cursor 3",
+          "company": "Cursor",
+          "url": "https://www.youtube.com/watch?v=UxbULt_hCdA",
+          "platform": "youtube",
+          "note": "Official launch film from Cursor's own channel."
+        },
+        {
+          "title": "Introducing Oura Ring 4: Sleeker. Smarter. Made for you.",
+          "company": "Oura",
+          "url": "https://www.youtube.com/watch?v=lCE7dmBojyg",
+          "platform": "youtube",
+          "note": "Official launch film from Oura's own channel."
+        },
+        {
+          "title": "Introducing Oura Ring 5: The World’s Smallest Smart Ring",
+          "company": "Oura",
+          "url": "https://www.youtube.com/watch?v=8C8dC9yQ7m8",
+          "platform": "youtube",
+          "note": "Official launch film from Oura's own channel."
+        },
+        {
+          "title": "Introducing Cursor 2.0",
+          "company": "Cursor",
+          "url": "https://www.youtube.com/watch?v=An8IM-kPyms",
+          "platform": "youtube",
+          "note": "Official launch film from Cursor's own channel."
+        },
+        {
+          "title": "New Raycast. Coming 2026",
+          "company": "Raycast",
+          "url": "https://www.youtube.com/watch?v=Mi173xGb0ZA",
+          "platform": "youtube",
+          "note": "Official launch film from Raycast's own channel."
+        },
+        {
+          "title": "Introducing Raycast Pro",
+          "company": "Raycast",
+          "url": "https://www.youtube.com/watch?v=Ho4JNQMEgSA",
+          "platform": "youtube",
+          "note": "Official launch film from Raycast's own channel."
+        },
+        {
+          "title": "TX–6 introduction",
+          "company": "Teenage Engineering",
+          "url": "https://www.youtube.com/watch?v=b1hvk4vWgGk",
+          "platform": "youtube",
+          "note": "Official launch film from Teenage Engineering's own channel."
+        },
+        {
+          "title": "introducing EP–1320 medieval",
+          "company": "Teenage Engineering",
+          "url": "https://www.youtube.com/watch?v=LVLsRvGMwMk",
+          "platform": "youtube",
+          "note": "Official launch film from Teenage Engineering's own channel."
+        },
+        {
+          "title": "Framer Event — Introducing Agents, Branching, and a new Community",
+          "company": "Framer",
+          "url": "https://www.youtube.com/watch?v=j4WW4bwWhPk",
+          "platform": "youtube",
+          "note": "Official launch film from Framer's own channel."
+        },
+        {
+          "title": "What we launched at our Spring Event in 90 seconds",
+          "company": "Framer",
+          "url": "https://www.youtube.com/watch?v=NDUDvSQE2Ys",
+          "platform": "youtube",
+          "note": "Official launch film from Framer's own channel."
+        },
+        {
+          "title": "Introducing Perplexity Pages",
+          "company": "Perplexity",
+          "url": "https://www.youtube.com/watch?v=-qGa0oTY120",
+          "platform": "youtube",
+          "note": "Official launch film from Perplexity's own channel."
+        },
+        {
+          "title": "Introducing Ear (3)",
+          "company": "Nothing",
+          "url": "https://www.youtube.com/watch?v=6aSHIYP9F2I",
+          "platform": "youtube",
+          "note": "Official launch film from Nothing's own channel."
+        },
+        {
+          "title": "Ear (a): Design Breakdown",
+          "company": "Nothing",
+          "url": "https://www.youtube.com/watch?v=7eRjsOQZEd4",
+          "platform": "youtube",
+          "note": "Official launch film from Nothing's own channel."
+        },
+        {
+          "title": "Replit Agent 4 Launch Announcement",
+          "company": "Replit",
+          "url": "https://www.youtube.com/watch?v=-2xHmkpmCBM",
+          "platform": "youtube",
+          "note": "Official launch film from Replit's own channel."
+        },
+        {
+          "title": "Now Available: Replit Agent 3",
+          "company": "Replit",
+          "url": "https://www.youtube.com/watch?v=nr6qrQTv7QI",
+          "platform": "youtube",
+          "note": "Official launch film from Replit's own channel."
+        },
+        {
+          "title": "The Windsurf Editor (World’s First Agentic IDE)",
+          "company": "Windsurf",
+          "url": "https://www.youtube.com/watch?v=3xk2qG2QPdU",
+          "platform": "youtube",
+          "note": "Official launch film from Windsurf's own channel."
+        },
+        {
+          "title": "Dyson. Unveiled.",
+          "company": "Dyson",
+          "url": "https://www.youtube.com/watch?v=H4o5e5M75fg",
+          "platform": "youtube",
+          "note": "Official launch film from Dyson's own channel."
+        },
+        {
+          "title": "Introducing the new Framework Laptop 16 with NVIDIA® GeForce RTX™ 5070",
+          "company": "Framework",
+          "url": "https://www.youtube.com/watch?v=OZRG7Og61mw",
+          "platform": "youtube",
+          "note": "Official launch film from Framework's own channel."
+        },
+        {
+          "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
+          "company": "Lovable",
+          "url": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+          "platform": "youtube",
+          "note": "Official launch film from Lovable's own channel."
+        },
+        {
+          "title": "Introducing Lovable Cloud & AI",
+          "company": "Lovable",
+          "url": "https://www.youtube.com/watch?v=kcOrTOT7Kko",
+          "platform": "youtube",
+          "note": "Official launch film from Lovable's own channel."
+        },
+        {
+          "title": "Introducing Runway Gen-4",
+          "company": "Runway",
+          "url": "https://www.youtube.com/watch?v=uRkfzKYFOxc",
+          "platform": "youtube",
+          "note": "Official launch film from Runway's own channel."
+        },
+        {
+          "title": "GoPro: Introducing HERO11 Black — Ultra Versatility + Maximum Performance",
+          "company": "GoPro",
+          "url": "https://www.youtube.com/watch?v=Vejlyg8Y8QY",
+          "platform": "youtube",
+          "note": "Official launch film from GoPro's own channel."
+        },
+        {
+          "title": "Dyson CameraJet™: Official launch with James Dyson",
+          "company": "Dyson",
+          "url": "https://www.youtube.com/watch?v=IuP4jZOs4sY",
+          "platform": "youtube",
+          "note": "Official launch film from Dyson's own channel."
+        },
+        {
+          "title": "Eleven v3 (alpha) - the most expressive Text to Speech model (cinematic launch video)",
+          "company": "ElevenLabs",
+          "url": "https://www.youtube.com/watch?v=nuT-L5Dq1yM",
+          "platform": "youtube",
+          "note": "Official launch film from ElevenLabs's own channel."
+        },
+        {
+          "title": "Introducing Eleven Music",
+          "company": "ElevenLabs",
+          "url": "https://www.youtube.com/watch?v=VDwTSuKbrg8",
+          "platform": "youtube",
+          "note": "Official launch film from ElevenLabs's own channel."
+        },
+        {
+          "title": "Introducing Gamma 5",
+          "company": "Gamma",
+          "url": "https://www.youtube.com/watch?v=BIkL_BeYn78",
+          "platform": "youtube",
+          "note": "Official launch film from Gamma's own channel."
+        },
+        {
+          "title": "DJI - Meet Osmo Pocket",
+          "company": "DJI",
+          "url": "https://www.youtube.com/watch?v=jS-7aSIEJ3M",
+          "platform": "youtube",
+          "note": "Official launch film from DJI's own channel."
+        },
+        {
+          "title": "GoPro: Introducing HERO12 Black",
+          "company": "GoPro",
+          "url": "https://www.youtube.com/watch?v=UZ5G0tVwBkI",
+          "platform": "youtube",
+          "note": "Official launch film from GoPro's own channel."
+        },
+        {
+          "title": "Introducing Gen-4 References",
+          "company": "Runway",
+          "url": "https://www.youtube.com/watch?v=QZFhXyiLfFM",
+          "platform": "youtube",
+          "note": "Official launch film from Runway's own channel."
+        },
+        {
+          "title": "Introducing Gamma 3.0",
+          "company": "Gamma",
+          "url": "https://www.youtube.com/watch?v=Lruw3yQeZDc",
+          "platform": "youtube",
+          "note": "Official launch film from Gamma's own channel."
+        },
+        {
+          "title": "Introducing Gemini 2.0",
+          "company": "Google",
+          "url": "https://www.youtube.com/watch?v=Fs0t6SdODd8",
+          "platform": "youtube",
+          "note": "Official launch film from Google's own channel."
+        },
+        {
+          "title": "R1T & R1S Reveal",
+          "company": "Rivian",
+          "url": "https://www.youtube.com/watch?v=l8xy6PZnJps",
+          "platform": "youtube",
+          "note": "Official launch film from Rivian's own channel."
+        },
+        {
+          "title": "Introducing DJI Osmo Pocket 3",
+          "company": "DJI",
+          "url": "https://www.youtube.com/watch?v=_Bpwo7JlmII",
+          "platform": "youtube",
+          "note": "Official launch film from DJI's own channel."
+        },
+        {
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic",
+          "url": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "platform": "youtube",
+          "note": "Official launch film from Anthropic's own channel."
+        },
+        {
+          "title": "Introducing Claude Opus 4.5",
+          "company": "Anthropic",
+          "url": "https://www.youtube.com/watch?v=56kq0VTkU4k",
+          "platform": "youtube",
+          "note": "Official launch film from Anthropic's own channel."
+        },
+        {
+          "title": "Introducing ChatGPT Atlas",
+          "company": "OpenAI",
+          "url": "https://www.youtube.com/watch?v=8UWKxJbjriY",
+          "platform": "youtube",
+          "note": "Official launch film from OpenAI's own channel."
+        },
+        {
+          "title": "Introducing the Ray-Ban Meta Smart Glasses Collection",
+          "company": "Meta",
+          "url": "https://www.youtube.com/watch?v=E1LW_MteTho",
+          "platform": "youtube",
+          "note": "Official launch film from Meta's own channel."
+        },
+        {
+          "title": "NEO The Home Robot",
+          "company": "1X",
+          "url": "https://www.youtube.com/watch?v=LTYMWadOW7c",
+          "platform": "youtube",
+          "note": "Official launch film from 1X's own channel."
+        },
+        {
+          "title": "Launching Gemini 2.5",
+          "company": "Google",
+          "url": "https://www.youtube.com/watch?v=KXiLPnZdcZI",
+          "platform": "youtube",
+          "note": "Official launch film from Google's own channel."
+        },
+        {
+          "title": "GitHub Copilot X",
+          "company": "GitHub",
+          "url": "https://www.youtube.com/watch?v=4RfD5JiXt3A",
+          "platform": "youtube",
+          "note": "Official launch film from GitHub's own channel."
+        },
+        {
+          "title": "An early peek at Dia, our second product",
+          "company": "The Browser Company",
+          "url": "https://www.youtube.com/watch?v=C25g53PC5QQ",
+          "platform": "youtube",
+          "note": "Official launch film from The Browser Company's own channel."
+        },
+        {
+          "title": "The Airbnb 2024 Summer Release",
+          "company": "Airbnb",
+          "url": "https://www.youtube.com/watch?v=D1MzAMdnoRw",
+          "platform": "youtube",
+          "note": "Official launch film from Airbnb's own channel."
+        },
+        {
+          "title": "Meet the New R1",
+          "company": "Rivian",
+          "url": "https://www.youtube.com/watch?v=aHJw-aj9dsw",
+          "platform": "youtube",
+          "note": "Official launch film from Rivian's own channel."
+        },
+        {
+          "title": "Introducing GPT-5.5",
+          "company": "OpenAI",
+          "url": "https://www.youtube.com/watch?v=blGtYq9mL18",
+          "platform": "youtube",
+          "note": "Official launch film from OpenAI's own channel."
+        },
+        {
+          "title": "Introducing v4.5+",
+          "company": "Suno",
+          "url": "https://www.youtube.com/watch?v=XLa91c7D9AE",
+          "platform": "youtube",
+          "note": "Official launch film from Suno's own channel."
+        },
+        {
+          "title": "Introducing Ramp Treasury: Most banks hope you never see this.",
+          "company": "Ramp",
+          "url": "https://www.youtube.com/watch?v=Lmixruu_ISU",
+          "platform": "youtube",
+          "note": "Official launch film from Ramp's own channel."
+        },
+        {
+          "title": "Introducing Notion AI",
+          "company": "Notion",
+          "url": "https://www.youtube.com/watch?v=FElBbgnNtVA",
+          "platform": "youtube",
+          "note": "Official launch film from Notion's own channel."
+        },
+        {
+          "title": "Introducing Logs by PostHog",
+          "company": "PostHog",
+          "url": "https://www.youtube.com/watch?v=e_SICQg2Wak",
+          "platform": "youtube",
+          "note": "Official launch film from PostHog's own channel."
+        },
+        {
+          "title": "Introducing Source by Webflow",
+          "company": "Webflow",
+          "url": "https://www.youtube.com/watch?v=aYC4SMVspD4",
+          "platform": "youtube",
+          "note": "Official launch film from Webflow's own channel."
+        },
+        {
+          "title": "Introducing Ramp for Canada",
+          "company": "Ramp",
+          "url": "https://www.youtube.com/watch?v=siLimv2o1wY",
+          "platform": "youtube",
+          "note": "Official launch film from Ramp's own channel."
+        },
+        {
+          "title": "Meet Notion Calendar",
+          "company": "Notion",
+          "url": "https://www.youtube.com/watch?v=C4Q2ezioTUM",
+          "platform": "youtube",
+          "note": "Official launch film from Notion's own channel."
+        },
+        {
+          "title": "Shopify Editions Summer '24",
+          "company": "Shopify",
+          "url": "https://www.youtube.com/watch?v=6xozUUwKuOQ",
+          "platform": "youtube",
+          "note": "Official launch film from Shopify's own channel."
+        },
+        {
+          "title": "Introducing The Webflow Way",
+          "company": "Webflow",
+          "url": "https://www.youtube.com/watch?v=aQP9wY3Rtjo",
+          "platform": "youtube",
+          "note": "Official launch film from Webflow's own channel."
+        },
+        {
+          "title": "Meet Magic Studio",
+          "company": "Canva",
+          "url": "https://www.youtube.com/watch?v=bVCRcNlY1yw",
+          "platform": "youtube",
+          "note": "Official launch film from Canva's own channel."
+        },
+        {
+          "title": "Introducing the New #AdobeFirefly Image 3 Model",
+          "company": "Adobe",
+          "url": "https://www.youtube.com/watch?v=vpiALnqE-VQ",
+          "platform": "youtube",
+          "note": "Official launch film from Adobe's own channel."
+        },
+        {
+          "title": "Introducing the new Slack Platform",
+          "company": "Slack",
+          "url": "https://www.youtube.com/watch?v=j9-8UFTHlvk",
+          "platform": "youtube",
+          "note": "Official launch film from Slack's own channel."
+        },
+        {
+          "title": "Introducing Adobe Firefly",
+          "company": "Adobe",
+          "url": "https://www.youtube.com/watch?v=c3z9jYtPx-4",
+          "platform": "youtube",
+          "note": "Official launch film from Adobe's own channel."
+        },
+        {
+          "title": "Introducing Brex Empower",
+          "company": "Brex",
+          "url": "https://www.youtube.com/watch?v=DkfYC66rAAU",
+          "platform": "youtube",
+          "note": "Official launch film from Brex's own channel."
+        },
+        {
+          "title": "Brex 2025 Fall Release: Introducing Intelligent Finance",
+          "company": "Brex",
+          "url": "https://www.youtube.com/watch?v=QCOsZQ6vNco",
+          "platform": "youtube",
+          "note": "Official launch film from Brex's own channel."
+        },
+        {
+          "title": "Introducing Slack Frontline For Non-Desk Workers",
+          "company": "Slack",
+          "url": "https://www.youtube.com/watch?v=mFKATSZkOgA",
+          "platform": "youtube",
+          "note": "Official launch film from Slack's own channel."
+        },
+        {
+          "title": "Introducing the New Calendly",
+          "company": "Calendly",
+          "url": "https://www.youtube.com/watch?v=uWdLrmM0Fj8",
+          "platform": "youtube",
+          "note": "Official launch film from Calendly's own channel."
+        },
+        {
+          "title": "Introducing Enterprise AppGen: AI-Assisted Development from Retool",
+          "company": "Retool",
+          "url": "https://www.youtube.com/watch?v=_Gm1YRlbebw",
+          "platform": "youtube",
+          "note": "Official launch film from Retool's own channel."
+        },
+        {
+          "title": "Introducing the Innovation Workspace: AI-Powered Collaboration Platform for Teams",
+          "company": "Miro",
+          "url": "https://www.youtube.com/watch?v=pqaSH1Ibw-g",
+          "platform": "youtube",
+          "note": "Official launch film from Miro's own channel."
+        },
+        {
+          "title": "Introducing Omma - 3D, Apps, and Websites",
+          "company": "Spline",
+          "url": "https://www.youtube.com/watch?v=8tbyVaWkYfY",
+          "platform": "youtube",
+          "note": "Official launch film from Spline's own channel."
+        },
+        {
+          "title": "Announcing the new Rive",
+          "company": "Rive",
+          "url": "https://www.youtube.com/watch?v=inNaaPYsRCU",
+          "platform": "youtube",
+          "note": "Official launch film from Rive's own channel."
+        },
+        {
+          "title": "Introducing 3D in Hana - A new way to combine 3D and 2D",
+          "company": "Spline",
+          "url": "https://www.youtube.com/watch?v=Jsdl0fsn764",
+          "platform": "youtube",
+          "note": "Official launch film from Spline's own channel."
+        },
+        {
+          "title": "Introducing Pitch 2.0",
+          "company": "Pitch",
+          "url": "https://www.youtube.com/watch?v=tqfeE5G36tM",
+          "platform": "youtube",
+          "note": "Official launch film from Pitch's own channel."
+        },
+        {
+          "title": "Introducing Typeform for Growth",
+          "company": "Typeform",
+          "url": "https://www.youtube.com/watch?v=lQcXq-66GvI",
+          "platform": "youtube",
+          "note": "Official launch film from Typeform's own channel."
+        },
+        {
+          "title": "Dropbox Dash: AI that understands you and your work",
+          "company": "Dropbox",
+          "url": "https://www.youtube.com/watch?v=8Ab9EyV7DGY",
+          "platform": "youtube",
+          "note": "Official launch film from Dropbox's own channel."
+        },
+        {
+          "title": "All the Launches at Config 2024",
+          "company": "Figma",
+          "url": "https://www.youtube.com/watch?v=0wCIP2Ox-EQ",
+          "platform": "youtube",
+          "note": "Official launch film from Figma's own channel."
+        },
+        {
+          "title": "Launch your own stablecoin, agentic commerce tools, and more",
+          "company": "Stripe",
+          "url": "https://www.youtube.com/watch?v=_Gi3to6aUCQ",
+          "platform": "youtube",
+          "note": "Official launch film from Stripe's own channel."
+        },
+        {
+          "title": "It's here: the all-new Descript + Series C led by OpenAI Startup Fund",
+          "company": "Descript",
+          "url": "https://www.youtube.com/watch?v=8ABeZ0cxLNE",
+          "platform": "youtube",
+          "note": "Official launch film from Descript's own channel."
+        },
+        {
+          "title": "All Startups Start Somewhere",
+          "company": "Mercury",
+          "url": "https://www.youtube.com/watch?v=CVfOBvc60L4",
+          "platform": "youtube",
+          "note": "Official launch film from Mercury's own channel."
+        },
+        {
+          "title": "The new Stripe Connect",
+          "company": "Stripe",
+          "url": "https://www.youtube.com/watch?v=UtN3c6hnils",
+          "platform": "youtube",
+          "note": "Official launch film from Stripe's own channel."
         }
       ]
     },
@@ -248,7 +780,7 @@
       "description": "Homepages that set the bar for hierarchy, motion and confidence. Each card opens the live site.",
       "file": "data/landing-pages.json",
       "layout": "site",
-      "perPage": 4,
+      "perPage": 6,
       "entries": [
         {
           "name": "Linear",
@@ -554,6 +1086,413 @@
             "irreverent"
           ],
           "note": "Dark, high-energy studio site with irreverent copy ('We make cool shit that performs')."
+        },
+        {
+          "name": "Rive",
+          "url": "https://rive.app",
+          "category": "studio",
+          "tags": [
+            "motion",
+            "interactive",
+            "dark"
+          ],
+          "note": "The product's own interactive animations run live on the page."
+        },
+        {
+          "name": "Spline",
+          "url": "https://spline.design",
+          "category": "3d",
+          "tags": [
+            "3d",
+            "interactive",
+            "gradient"
+          ],
+          "note": "Interactive 3D sits right in the hero instead of a screenshot."
+        },
+        {
+          "name": "Lovable",
+          "url": "https://lovable.dev",
+          "category": "ai",
+          "tags": [
+            "gradient",
+            "minimal",
+            "prompt-first"
+          ],
+          "note": "A prompt box is the whole hero, over a soft gradient."
+        },
+        {
+          "name": "Replit",
+          "url": "https://replit.com",
+          "category": "dev tools",
+          "tags": [
+            "bold",
+            "prompt-first",
+            "colour"
+          ],
+          "note": "Confident colour and a prompt-first hero that gets you building."
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com",
+          "category": "ai",
+          "tags": [
+            "editorial",
+            "warm",
+            "type-led"
+          ],
+          "note": "Warm, editorial type with generous whitespace and calm illustration."
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com",
+          "category": "ai",
+          "tags": [
+            "minimal",
+            "type-led",
+            "editorial"
+          ],
+          "note": "Quiet, type-led pages where large imagery does the talking."
+        },
+        {
+          "name": "ElevenLabs",
+          "url": "https://elevenlabs.io",
+          "category": "ai",
+          "tags": [
+            "minimal",
+            "audio",
+            "demo"
+          ],
+          "note": "Voice demos live on the page, so the product proves itself."
+        },
+        {
+          "name": "Runway",
+          "url": "https://runway.com",
+          "category": "ai",
+          "tags": [
+            "video",
+            "dark",
+            "cinematic"
+          ],
+          "note": "Video-first: the model's own output is the design."
+        },
+        {
+          "name": "Luma",
+          "url": "https://lumalabs.ai",
+          "category": "ai",
+          "tags": [
+            "video",
+            "cinematic",
+            "minimal"
+          ],
+          "note": "Generated footage carries the page with very little chrome."
+        },
+        {
+          "name": "Krea",
+          "url": "https://www.krea.ai",
+          "category": "ai",
+          "tags": [
+            "grid",
+            "playful",
+            "gallery"
+          ],
+          "note": "A busy, playful wall of generated work shows range fast."
+        },
+        {
+          "name": "Loops",
+          "url": "https://loops.so",
+          "category": "productivity",
+          "tags": [
+            "friendly",
+            "minimal",
+            "calm"
+          ],
+          "note": "Calm palette and friendly voice for an email product."
+        },
+        {
+          "name": "Dub",
+          "url": "https://dub.co",
+          "category": "dev tools",
+          "tags": [
+            "monochrome",
+            "detailed",
+            "illustration"
+          ],
+          "note": "Crisp monochrome with finely drawn product illustrations."
+        },
+        {
+          "name": "Mintlify",
+          "url": "https://mintlify.com",
+          "category": "dev tools",
+          "tags": [
+            "clean",
+            "docs",
+            "minimal"
+          ],
+          "note": "A docs company whose own pages read like great documentation."
+        },
+        {
+          "name": "Zed",
+          "url": "https://zed.dev",
+          "category": "dev tools",
+          "tags": [
+            "technical",
+            "clean",
+            "demo"
+          ],
+          "note": "Editor demos and performance claims in a clean technical layout."
+        },
+        {
+          "name": "Warp",
+          "url": "https://www.warp.dev",
+          "category": "dev tools",
+          "tags": [
+            "dark",
+            "product-led",
+            "colour"
+          ],
+          "note": "The terminal is shown large, dark, with sharp colour accents."
+        },
+        {
+          "name": "Oura",
+          "url": "https://ouraring.com",
+          "category": "hardware",
+          "tags": [
+            "photography",
+            "premium",
+            "calm"
+          ],
+          "note": "Product photography does the work in a calm, premium palette."
+        },
+        {
+          "name": "Monzo",
+          "url": "https://monzo.com",
+          "category": "fintech",
+          "tags": [
+            "colour",
+            "friendly",
+            "bold"
+          ],
+          "note": "A single hot coral and a friendly voice run through everything."
+        },
+        {
+          "name": "Pentagram",
+          "url": "https://www.pentagram.com",
+          "category": "studio",
+          "tags": [
+            "editorial",
+            "grid",
+            "work-led"
+          ],
+          "note": "A design studio's own grid: the work leads, the chrome stays out of the way."
+        },
+        {
+          "name": "Locomotive",
+          "url": "https://locomotive.ca",
+          "category": "studio",
+          "tags": [
+            "motion",
+            "scroll",
+            "editorial"
+          ],
+          "note": "A studio site known for smooth, scroll-driven motion."
+        },
+        {
+          "name": "Active Theory",
+          "url": "https://activetheory.net",
+          "category": "3d",
+          "tags": [
+            "webgl",
+            "3d",
+            "immersive"
+          ],
+          "note": "A WebGL-heavy studio showcase that treats the browser as a stage."
+        },
+        {
+          "name": "Resn",
+          "url": "https://resn.co.nz",
+          "category": "studio",
+          "tags": [
+            "playful",
+            "experimental",
+            "interactive"
+          ],
+          "note": "Experimental, playful interactions from a long-running creative studio."
+        },
+        {
+          "name": "Cuberto",
+          "url": "https://cuberto.com",
+          "category": "studio",
+          "tags": [
+            "motion",
+            "cursor",
+            "agency"
+          ],
+          "note": "Motion-rich agency site with custom cursor effects."
+        },
+        {
+          "name": "Sunsama",
+          "url": "https://www.sunsama.com",
+          "category": "productivity",
+          "tags": [
+            "calm",
+            "soft",
+            "product-led"
+          ],
+          "note": "A calm planner with a soft palette and clear product shots."
+        },
+        {
+          "name": "Things",
+          "url": "https://culturedcode.com/things/",
+          "category": "productivity",
+          "tags": [
+            "apple-style",
+            "warm",
+            "simple"
+          ],
+          "note": "An Apple-style showcase that stays simple and warm."
+        },
+        {
+          "name": "Endel",
+          "url": "https://endel.io",
+          "category": "consumer",
+          "tags": [
+            "atmospheric",
+            "gradient",
+            "calm"
+          ],
+          "note": "Atmospheric visuals that match the sound it sells."
+        },
+        {
+          "name": "Figma",
+          "url": "https://www.figma.com",
+          "category": "design",
+          "tags": [
+            "colour-blocking",
+            "bold",
+            "product-led"
+          ],
+          "note": "Bold colour-blocked sections with the product shown in context."
+        },
+        {
+          "name": "Webflow",
+          "url": "https://webflow.com",
+          "category": "design",
+          "tags": [
+            "interactive",
+            "bold",
+            "motion"
+          ],
+          "note": "An interaction-rich page that demonstrates what the product builds."
+        },
+        {
+          "name": "Apple Vision Pro",
+          "url": "https://www.apple.com/apple-vision-pro/",
+          "category": "hardware",
+          "tags": [
+            "scroll",
+            "cinematic",
+            "product-led"
+          ],
+          "note": "Apple's scroll-driven product storytelling at its most cinematic."
+        },
+        {
+          "name": "Bruno Simon",
+          "url": "https://bruno-simon.com",
+          "category": "3d",
+          "tags": [
+            "3d",
+            "game",
+            "portfolio"
+          ],
+          "note": "A portfolio you drive through in 3D."
+        },
+        {
+          "name": "Dennis Snellenberg",
+          "url": "https://dennissnellenberg.com",
+          "category": "portfolio",
+          "tags": [
+            "motion",
+            "minimal",
+            "type-led"
+          ],
+          "note": "A portfolio with refined page transitions and big type."
+        },
+        {
+          "name": "Lando Norris",
+          "url": "https://landonorris.com",
+          "category": "consumer",
+          "tags": [
+            "bold",
+            "motion",
+            "3d"
+          ],
+          "note": "A personal brand site with a loud identity and playful motion."
+        },
+        {
+          "name": "Darkroom",
+          "url": "https://darkroom.engineering",
+          "category": "studio",
+          "tags": [
+            "webgl",
+            "motion",
+            "minimal"
+          ],
+          "note": "A small studio known for smooth, technical front-end craft."
+        },
+        {
+          "name": "Obys",
+          "url": "https://obys.agency",
+          "category": "studio",
+          "tags": [
+            "editorial",
+            "motion",
+            "agency"
+          ],
+          "note": "An agency site with editorial layouts and confident motion."
+        },
+        {
+          "name": "Immersive Garden",
+          "url": "https://immersive-g.com",
+          "category": "studio",
+          "tags": [
+            "webgl",
+            "immersive",
+            "cinematic"
+          ],
+          "note": "An immersive studio site that leans on WebGL and film-like pacing."
+        },
+        {
+          "name": "Jitter",
+          "url": "https://jitter.video",
+          "category": "design",
+          "tags": [
+            "motion",
+            "playful",
+            "product-led"
+          ],
+          "note": "A motion-design tool that shows its output as the pitch."
+        },
+        {
+          "name": "Emil Kowalski",
+          "url": "https://emilkowal.ski",
+          "category": "portfolio",
+          "tags": [
+            "minimal",
+            "craft",
+            "interaction"
+          ],
+          "note": "A designer-engineer's site where small interaction details are the point."
+        },
+        {
+          "name": "Paco",
+          "url": "https://paco.me",
+          "category": "portfolio",
+          "tags": [
+            "minimal",
+            "type-led",
+            "craft"
+          ],
+          "note": "A minimal personal site with precise type and interaction details."
         }
       ]
     },
@@ -1817,18 +2756,127 @@
           ]
         }
       ]
+    },
+    {
+      "id": "craft-tools",
+      "title": "Craft Tools",
+      "kicker": "Keep it from looking generated",
+      "description": "Open-source skills and libraries for making work that feels hand-made: loose sketches, paper, motion styles, and anti-slop checks.",
+      "file": "data/tools.json",
+      "layout": "tool",
+      "perPage": 7,
+      "entries": [
+        {
+          "name": "anidoodle",
+          "url": "https://github.com/alexgreensh/anidoodle",
+          "author": "Alex Greensh",
+          "kind": "Agent skill",
+          "license": "Apache-2.0",
+          "works": "Claude Code · Codex · Grok Build",
+          "tags": [
+            "hand-drawn",
+            "loops",
+            "animation"
+          ],
+          "note": "32 hand-drawn styles that draw themselves step by step. Same source, identical render every time."
+        },
+        {
+          "name": "papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "author": "xikhar",
+          "kind": "Agent skill",
+          "license": "MIT",
+          "works": "AI coding agents",
+          "tags": [
+            "paper",
+            "pop-up",
+            "3D"
+          ],
+          "note": "Pop-up paper scenes for pages, games and animation, with reusable three.js and Canvas code."
+        },
+        {
+          "name": "mg-styles-15",
+          "url": "https://github.com/Vincentwei1021/mg-styles-15",
+          "author": "Vincentwei1021",
+          "kind": "Style library",
+          "license": "MIT",
+          "works": "Any AI coding assistant",
+          "tags": [
+            "motion",
+            "styles",
+            "prompts"
+          ],
+          "note": "Fifteen 10-second motion films, each with its prompt and source. Study a style, copy the prompt."
+        },
+        {
+          "name": "unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "author": "Damir Sokolovsky",
+          "kind": "Agent skill",
+          "license": "CC BY 4.0",
+          "works": "Claude Code · Codex · Antigravity",
+          "tags": [
+            "redesign",
+            "audit",
+            "anti-slop"
+          ],
+          "note": "Audits a screen for generic AI tells, sets a direction for your product, then fixes it in passes."
+        },
+        {
+          "name": "Hallmark",
+          "url": "https://github.com/Nutlope/hallmark",
+          "author": "Nutlope",
+          "kind": "Agent skill",
+          "license": "MIT",
+          "works": "Claude Code · Codex · Cursor · OpenCode",
+          "tags": [
+            "themes",
+            "lint",
+            "anti-slop"
+          ],
+          "note": "Builds pages from a catalog of fifty themes and lints out machine-looking patterns before you ship."
+        },
+        {
+          "name": "Open Design",
+          "url": "https://github.com/nexu-io/open-design",
+          "author": "nexu-io",
+          "kind": "Design workspace",
+          "license": "Apache-2.0",
+          "works": "Local-first, teams and agents",
+          "tags": [
+            "workspace",
+            "prototypes",
+            "decks"
+          ],
+          "note": "A workspace where teams and agents make prototypes, decks and images, then iterate on them together."
+        },
+        {
+          "name": "Excalidraw",
+          "url": "https://github.com/excalidraw/excalidraw",
+          "author": "Excalidraw",
+          "kind": "Whiteboard",
+          "license": "MIT",
+          "works": "Browser",
+          "tags": [
+            "sketch",
+            "diagrams",
+            "storyboards"
+          ],
+          "note": "Hand-drawn diagrams and quick plans. The sketchy look keeps early ideas loose and human."
+        }
+      ]
     }
   ],
   "credits": [
     {
-      "label": "Okara — Launch Library",
+      "label": "Okara Launch Library",
       "url": "https://okara.ai/launch-library",
       "for": "Launch films marked “via Okara”"
     },
     {
-      "label": "echai ventures — Startup videos",
+      "label": "echai ventures",
       "url": "https://echai.ventures/videos?category=launch",
-      "for": "Discovery of official YouTube launches"
+      "for": "Finding official launch videos"
     },
     {
       "label": "Refero",
@@ -1836,9 +2884,9 @@
       "for": "Landing page inspiration"
     },
     {
-      "label": "Taste — buildwithtaste.com",
+      "label": "Taste",
       "url": "https://buildwithtaste.com/discover",
-      "for": "The “why it works” note format"
+      "for": "The “why it works” note idea"
     },
     {
       "label": "Typewolf",
@@ -1853,7 +2901,12 @@
     {
       "label": "Google Fonts & Fontshare",
       "url": "https://fonts.google.com",
-      "for": "Live specimens"
+      "for": "Live font previews"
+    },
+    {
+      "label": "Every repo in Craft Tools",
+      "url": "https://github.com/hash-anmol/tastebook/blob/main/data/tools.json",
+      "for": "Credit to each author"
     }
   ],
   "generatedAt": "2026-11-29"

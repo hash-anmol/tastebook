@@ -25,9 +25,27 @@ function img(srcs, alt, placeholder) {
     <template>${placeholder}</template>`;
 }
 
-function ytThumb(url) {
-  const m = String(url).match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/);
-  return m ? `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg` : null;
+export const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const ytId = (url) => (String(url).match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/) || [])[1];
+const xId = (url) => (String(url).match(/status\/(\d+)/) || [])[1];
+
+// Thumbnails are found by naming convention, so contributors never touch image fields.
+// Local copies (written by scripts/capture.mjs) win; live sources are the fallback.
+function filmThumbs(e) {
+  const t = [];
+  const y = ytId(e.url), x = xId(e.url);
+  if (y) t.push(`assets/thumbs/yt-${y}.jpg`);
+  if (x) t.push(`assets/thumbs/x-${x}.jpg`);
+  if (e.thumbnail) t.push(e.thumbnail);
+  if (y) t.push(`https://i.ytimg.com/vi/${y}/hqdefault.jpg`);
+  return t;
+}
+function siteThumbs(e) {
+  const t = [`assets/thumbs/site-${slugify(e.name)}.jpg`];
+  if (e.screenshot) t.push(e.screenshot);
+  t.push(`https://image.thum.io/get/width/900/crop/560/noanimate/${e.url}`);
+  if (e.thumbnail) t.push(e.thumbnail);
+  return t;
 }
 
 /* ---------------------------------------------------------- entry cards */
@@ -41,14 +59,14 @@ function videoCard(e) {
       <span class="ph__name">${esc(e.company)}</span>
       <span class="ph__line mono">${esc(e.title)}</span>
     </div>`;
-  const thumbs = [e.thumbnail, e.platform === 'youtube' ? ytThumb(e.url) : null];
+  const thumbs = filmThumbs(e);
   return `<a class="card card--video" href="${esc(e.url)}" target="_blank" rel="noopener">
     <div class="thumb thumb--video">${img(thumbs, e.title, ph)}
       <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="badge mono">${platformLabel[e.platform] || 'Watch'}</span>
     </div>
     <div class="card__row"><h3 class="card__name">${esc(e.company)}</h3>${e.year ? `<span class="mono card__year">${e.year}</span>` : ''}</div>
-    <p class="card__quote">“${esc(e.title)}”</p>
+    <p class="card__quote">${esc(e.title)}</p>
     <p class="card__note">${esc(e.note || '')}</p>
     ${e.via ? `<span class="via mono">via ${esc(e.via.replace(' Launch Library', ''))}</span>` : ''}
   </a>`;
@@ -60,11 +78,10 @@ function siteCard(e) {
   return `<a class="card card--site" href="${esc(e.url)}" target="_blank" rel="noopener">
     <div class="thumb thumb--site">
       <div class="browser"><i></i><i></i><i></i><span class="mono">${esc(hostOf(e.url))}</span></div>
-      <div class="thumb__img">${img([e.screenshot, e.thumbnail], e.name, ph)}</div>
+      <div class="thumb__img">${img(siteThumbs(e), e.name, ph)}</div>
     </div>
     <div class="card__row"><h3 class="card__name">${esc(e.name)}</h3><span class="mono card__year">${esc(e.category || '')}</span></div>
     <p class="card__note">${esc(e.note || '')}</p>
-    <div class="tags">${(e.tags || []).slice(0, 4).map((t) => `<span class="tag mono">${esc(t)}</span>`).join('')}</div>
   </a>`;
 }
 
@@ -180,7 +197,18 @@ function genericCard(e) {
   </a>`;
 }
 
-const renderers = { video: videoCard, site: siteCard, font: fontCard, style: styleCard, card: genericCard };
+function toolCard(e) {
+  const repo = String(e.url).replace(/^https?:\/\/github\.com\//, '');
+  return `<a class="tool" href="${esc(e.url)}" target="_blank" rel="noopener">
+    <div class="tool__top"><h3 class="tool__name">${esc(e.name)}</h3>
+      <span class="mono tool__kind">${esc(e.kind || '')}</span></div>
+    <p class="mono tool__repo">${esc(repo)}${e.license ? ` · ${esc(e.license)}` : ''}</p>
+    <p class="tool__note">${esc(e.note || '')}</p>
+    <div class="tags">${(e.tags || []).slice(0, 3).map((t) => `<span class="tag mono">${esc(t)}</span>`).join('')}${e.works ? `<span class="mono tool__works">${esc(e.works)}</span>` : ''}</div>
+  </a>`;
+}
+
+const renderers = { video: videoCard, site: siteCard, font: fontCard, style: styleCard, tool: toolCard, card: genericCard };
 const entryTitle = (e) => e.company ? `${e.company} — ${e.title}` : (e.name || e.title);
 
 /* -------------------------------------------------------------- pages */
@@ -271,31 +299,28 @@ export function buildPages(book, sectionData) {
     }
   }
 
-  // credits / colophon
+  // credits & contribute: always on a left page, back endpaper closes the book
   if (pages.length % 2 === 1) {
     push({ kind: 'notes', label: 'Notes', html: `${head('Notes', '')}<div class="notes"><div class="notes__lines"></div><p class="mono">Space for your own references.</p></div>` });
   }
+  const repoPath = new URL(book.repo).pathname.replace(/^\//, '');
   const credits = push({
     kind: 'text', label: 'Credits', section: 'credits',
-    html: `${head('Credits', '')}<div class="prose prose--credits">
-      <h2>Credits &amp;<br /><em>sources.</em></h2>
-      <p>Tastebook links to, and never rehosts, the work it references. Thumbnails are loaded from their original sources. All work belongs to its creators.</p>
+    html: `${head('Credits &amp; contribute', '')}<div class="prose prose--credits">
+      <h2>Credits.</h2>
+      <p>Every card links to the original. Nothing here is ours. Thumbnails load from the source.</p>
       <ul class="credits">${(book.credits || []).map((c) => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.label)}</a><span class="mono">${esc(c.for || '')}</span></li>`).join('')}</ul>
-      <p class="mono prose__fine">Something of yours in here and want it out, or credited differently? Open an issue and it's done.</p>
+      <h3 class="addyours">Add your own.</h3>
+      <ol class="steps">
+        <li>Add an entry to a file in <span class="mono">/data</span>.</li>
+        <li>Run <span class="mono">npm run check</span>.</li>
+        <li>Open a pull request on <a href="${esc(book.repo)}" target="_blank" rel="noopener">${esc(repoPath)}</a>.</li>
+      </ol>
+      <p class="fine">No Git? Open an issue with the link. Want something removed or re-credited? Same place.</p>
     </div>`,
   });
-  toc.push({ n: '—', sec: { id: 'credits', title: 'Credits & sources' }, page: credits.index, count: null });
-  push({
-    kind: 'colophon', label: 'Colophon',
-    html: `<div class="colophon">
-      <p class="mono">Colophon</p>
-      <p>Set in <i>Instrument Serif</i>, Geist and Geist Mono. Bound in the browser with Three.js. Printed nowhere; read everywhere.</p>
-      <div class="colophon__mark" aria-hidden="true"></div>
-      <p class="mono">Open source · ${esc(hostOf(book.repo))}${esc(new URL(book.repo).pathname)}</p>
-      <p class="mono colophon__end">Fin.</p>
-    </div>`,
-  });
-  if (pages.length % 2 === 1) push({ kind: 'endpaper endpaper--back', label: 'Endpaper', html: `<div class="endpaper"></div>` });
+  toc.push({ n: '—', sec: { id: 'credits', title: 'Credits & contribute' }, page: credits.index, count: null });
+  push({ kind: 'endpaper endpaper--back', label: 'Endpaper', html: `<div class="endpaper"></div>` });
 
   contents.html = `${head('Contents', '')}<div class="contents">
       <h2 class="contents__title">Contents</h2>

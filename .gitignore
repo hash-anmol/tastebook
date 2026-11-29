@@ -1,3 +1,5 @@
 node_modules/
 tastebook.pdf
 .DS_Store
+capture-report.json
+verify-result.json

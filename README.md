@@ -16,6 +16,7 @@
 | 02 | **Landing Pages** | Homepages that set the bar, with live links and tags |
 | 03 | **Typefaces** | Faces shaping the web, the sites using them and what to pair them with. Free faces render live |
 | 04 | **Image Styles** | Visual languages with traits, palettes and a reusable image-generation prompt |
+| 05 | **Craft Tools** | Open-source skills and libraries for work that doesn't look generated |
 
 ## Give your agent taste
 
@@ -39,9 +40,22 @@ data/
   landing-pages.json   ← 02 Landing Pages
   fonts.json           ← 03 Typefaces
   image-styles.json    ← 04 Image Styles
+  tools.json           ← 05 Craft Tools
 ```
 
 Add an entry, run `npm run check`, open a pull request. The book re-paginates itself. See [CONTRIBUTING.md](CONTRIBUTING.md) for the fields, and how to add a **whole new section** with one line in `book.json`.
+
+## Thumbnails
+
+Thumbnails are found by file name, so contributors never edit an image field:
+
+| Where | File in `assets/thumbs/` |
+|---|---|
+| YouTube film | `yt-<videoId>.jpg` |
+| X post film | `x-<statusId>.jpg` |
+| Landing page | `site-<name-slug>.jpg` |
+
+On every push to `main`, the deploy workflow runs `scripts/capture.mjs`, which downloads the YouTube thumbnails and X posters and takes a screenshot of every landing page, then commits the images. Until a file exists, the book falls back to the live source (YouTube's own thumbnail, a screenshot service, the site's social image) and finally to a designed placeholder. Run `npm run capture` locally to fill them in yourself. `npm run verify` checks any YouTube id against YouTube's oEmbed endpoint (real title and channel).
 
 ## How it's built
 
@@ -74,7 +88,7 @@ npm run pdf          # render tastebook.pdf
 ```json
 {
   "redirects": [{ "source": "/tastebook", "destination": "/tastebook/", "permanent": true }],
-  "rewrites": [{ "source": "/tastebook/:path*", "destination": "https://<user>.github.io/tastebook/:path*" }]
+  "rewrites": [{ "source": "/tastebook/:path*", "destination": "https://hash-anmol.github.io/tastebook/:path*" }]
 }
 ```
 

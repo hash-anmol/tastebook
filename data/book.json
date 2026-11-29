@@ -3,9 +3,12 @@
   "volume": "01",
   "tagline": "An open library of good taste.",
   "description": "A hand-picked, open-source reference book of launch films, landing pages, typefaces and image styles. For designers, founders and the agents that work for them.",
-  "editor": { "name": "Anmol", "url": "https://heyanmol.com" },
+  "editor": {
+    "name": "Anmol",
+    "url": "https://heyanmol.com"
+  },
   "siteUrl": "https://heyanmol.com/tastebook",
-  "repo": "https://github.com/heyanmol/tastebook",
+  "repo": "https://github.com/hash-anmol/tastebook",
   "license": "MIT (code) · references belong to their owners",
   "sections": [
     {
@@ -15,7 +18,7 @@
       "description": "Launch videos worth studying for pacing, restraint and the moment the product appears. Each card opens the original film.",
       "file": "data/launch-videos.json",
       "layout": "video",
-      "perPage": 4
+      "perPage": 9
     },
     {
       "id": "landing-pages",
@@ -24,7 +27,7 @@
       "description": "Homepages that set the bar for hierarchy, motion and confidence. Each card opens the live site.",
       "file": "data/landing-pages.json",
       "layout": "site",
-      "perPage": 4
+      "perPage": 6
     },
     {
       "id": "typefaces",
@@ -43,15 +46,57 @@
       "file": "data/image-styles.json",
       "layout": "style",
       "perPage": 4
+    },
+    {
+      "id": "craft-tools",
+      "title": "Craft Tools",
+      "kicker": "Keep it from looking generated",
+      "description": "Open-source skills and libraries for making work that feels hand-made: loose sketches, paper, motion styles, and anti-slop checks.",
+      "file": "data/tools.json",
+      "layout": "tool",
+      "perPage": 7
     }
   ],
   "credits": [
-    { "label": "Okara — Launch Library", "url": "https://okara.ai/launch-library", "for": "Launch films marked “via Okara”" },
-    { "label": "echai ventures — Startup videos", "url": "https://echai.ventures/videos?category=launch", "for": "Discovery of official YouTube launches" },
-    { "label": "Refero", "url": "https://refero.design", "for": "Landing page inspiration" },
-    { "label": "Taste — buildwithtaste.com", "url": "https://buildwithtaste.com/discover", "for": "The “why it works” note format" },
-    { "label": "Typewolf", "url": "https://www.typewolf.com", "for": "Fonts in the wild" },
-    { "label": "Fonts In Use", "url": "https://fontsinuse.com", "for": "Typeface usage" },
-    { "label": "Google Fonts & Fontshare", "url": "https://fonts.google.com", "for": "Live specimens" }
+    {
+      "label": "Okara Launch Library",
+      "url": "https://okara.ai/launch-library",
+      "for": "Launch films marked “via Okara”"
+    },
+    {
+      "label": "echai ventures",
+      "url": "https://echai.ventures/videos?category=launch",
+      "for": "Finding official launch videos"
+    },
+    {
+      "label": "Refero",
+      "url": "https://refero.design",
+      "for": "Landing page inspiration"
+    },
+    {
+      "label": "Taste",
+      "url": "https://buildwithtaste.com/discover",
+      "for": "The “why it works” note idea"
+    },
+    {
+      "label": "Typewolf",
+      "url": "https://www.typewolf.com",
+      "for": "Fonts in the wild"
+    },
+    {
+      "label": "Fonts In Use",
+      "url": "https://fontsinuse.com",
+      "for": "Typeface usage"
+    },
+    {
+      "label": "Google Fonts & Fontshare",
+      "url": "https://fonts.google.com",
+      "for": "Live font previews"
+    },
+    {
+      "label": "Every repo in Craft Tools",
+      "url": "https://github.com/hash-anmol/tastebook/blob/main/data/tools.json",
+      "for": "Credit to each author"
+    }
   ]
 }

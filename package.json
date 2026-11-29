@@ -10,7 +10,8 @@
     "check": "node scripts/build.mjs --check",
     "build": "node scripts/build.mjs",
     "capture": "node scripts/capture.mjs",
-    "pdf": "node scripts/pdf.mjs"
+    "pdf": "node scripts/pdf.mjs",
+    "verify": "node scripts/verify-videos.mjs --data"
   },
   "devDependencies": {
     "playwright": "^1.50.0"

@@ -54,6 +54,16 @@ Open the right file in [`/data`](data) and append an object.
 ```
 The preview art is generated from `slug` and `palette`. Known slugs get bespoke art (riso, clay, halftone, glass, chrome, brutal, swiss, film, iso, aurora, pixel, collage, bento, doodle). Others get palette bands.
 
+**Craft tool** — `data/tools.json`
+```json
+{ "name": "papercraft", "url": "https://github.com/xikhar/papercraft", "author": "xikhar", "kind": "Agent skill",
+  "license": "MIT", "works": "AI coding agents", "tags": ["paper", "3D"],
+  "note": "Pop-up paper scenes for pages, games and animation." }
+```
+Only tools that help with *taste*: styles, anti-slop checks, hand-made looks. Not general utilities.
+
+**Before you submit a launch film:** confirm it's on the brand's own channel. `node scripts/verify-videos.mjs <videoId>` prints the real title and channel from YouTube.
+
 ## 2. Add a whole new section
 
 Add one object to `sections` in [`data/book.json`](data/book.json) and create its data file:

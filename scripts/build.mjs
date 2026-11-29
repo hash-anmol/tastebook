@@ -18,6 +18,7 @@ const REQUIRED = {
   site: ['name', 'url', 'note'],
   font: ['name', 'classification', 'license', 'note'],
   style: ['name', 'slug', 'summary', 'palette', 'prompt'],
+  tool: ['name', 'url', 'note'],
   card: ['title', 'url', 'note'],
 };
 const URL_FIELDS = ['url', 'thumbnail', 'screenshot', 'image', 'viaUrl'];
@@ -98,6 +99,9 @@ for (const sec of book.sections) {
         ...(e.avoid ? [`- Avoid: ${line(e.avoid)}`] : []),
         ...(e.goodFor?.length ? [`- Good for: ${e.goodFor.join(', ')}`] : []),
         ...(e.references?.length ? [`- References: ${e.references.map((r) => `[${r.label}](${r.url})`).join(', ')}`] : []), '');
+    } else if (sec.layout === 'tool') {
+      md.push(`### ${e.name}`, `- Repo: ${e.url}`, `- ${e.kind || 'Tool'}${e.license ? ` · license: ${e.license}` : ''}${e.works ? ` · works with: ${e.works}` : ''}`,
+        ...(e.author ? [`- By: ${e.author}`] : []), `- What it does: ${line(e.note)}`, '');
     } else {
       md.push(`### ${e.title || e.name}`, `- URL: ${e.url}`, `- ${line(e.note)}`, '');
     }

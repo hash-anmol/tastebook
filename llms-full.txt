@@ -2,7 +2,7 @@
 
 > An open library of good taste. A hand-picked, open-source reference book of launch films, landing pages, typefaces and image styles. For designers, founders and the agents that work for them.
 
-Source: https://heyanmol.com/tastebook · Repo: https://github.com/heyanmol/tastebook · 81 references
+Source: https://heyanmol.com/tastebook · Repo: https://github.com/hash-anmol/tastebook · 201 references
 
 ## How to use this as an agent
 
@@ -118,6 +118,310 @@ Launch videos worth studying for pacing, restraint and the moment the product ap
 ### Google — “Veo 3 is now available in preview!” (2025)
 - Watch: https://www.youtube.com/watch?v=3NxT1kxL1nY
 - Why it works: Model launch led by generated footage.
+
+### Linear — “Introducing Linear Releases”
+- Watch: https://www.youtube.com/watch?v=6dIwFoQ0eVg
+- Why it works: Official launch film from Linear's own channel.
+
+### Linear — “Introducing Linear Initiatives”
+- Watch: https://www.youtube.com/watch?v=FlDVDvzCmn0
+- Why it works: Official launch film from Linear's own channel.
+
+### Cursor — “Introducing Cursor 3”
+- Watch: https://www.youtube.com/watch?v=UxbULt_hCdA
+- Why it works: Official launch film from Cursor's own channel.
+
+### Oura — “Introducing Oura Ring 4: Sleeker. Smarter. Made for you.”
+- Watch: https://www.youtube.com/watch?v=lCE7dmBojyg
+- Why it works: Official launch film from Oura's own channel.
+
+### Oura — “Introducing Oura Ring 5: The World’s Smallest Smart Ring”
+- Watch: https://www.youtube.com/watch?v=8C8dC9yQ7m8
+- Why it works: Official launch film from Oura's own channel.
+
+### Cursor — “Introducing Cursor 2.0”
+- Watch: https://www.youtube.com/watch?v=An8IM-kPyms
+- Why it works: Official launch film from Cursor's own channel.
+
+### Raycast — “New Raycast. Coming 2026”
+- Watch: https://www.youtube.com/watch?v=Mi173xGb0ZA
+- Why it works: Official launch film from Raycast's own channel.
+
+### Raycast — “Introducing Raycast Pro”
+- Watch: https://www.youtube.com/watch?v=Ho4JNQMEgSA
+- Why it works: Official launch film from Raycast's own channel.
+
+### Teenage Engineering — “TX–6 introduction”
+- Watch: https://www.youtube.com/watch?v=b1hvk4vWgGk
+- Why it works: Official launch film from Teenage Engineering's own channel.
+
+### Teenage Engineering — “introducing EP–1320 medieval”
+- Watch: https://www.youtube.com/watch?v=LVLsRvGMwMk
+- Why it works: Official launch film from Teenage Engineering's own channel.
+
+### Framer — “Framer Event — Introducing Agents, Branching, and a new Community”
+- Watch: https://www.youtube.com/watch?v=j4WW4bwWhPk
+- Why it works: Official launch film from Framer's own channel.
+
+### Framer — “What we launched at our Spring Event in 90 seconds”
+- Watch: https://www.youtube.com/watch?v=NDUDvSQE2Ys
+- Why it works: Official launch film from Framer's own channel.
+
+### Perplexity — “Introducing Perplexity Pages”
+- Watch: https://www.youtube.com/watch?v=-qGa0oTY120
+- Why it works: Official launch film from Perplexity's own channel.
+
+### Nothing — “Introducing Ear (3)”
+- Watch: https://www.youtube.com/watch?v=6aSHIYP9F2I
+- Why it works: Official launch film from Nothing's own channel.
+
+### Nothing — “Ear (a): Design Breakdown”
+- Watch: https://www.youtube.com/watch?v=7eRjsOQZEd4
+- Why it works: Official launch film from Nothing's own channel.
+
+### Replit — “Replit Agent 4 Launch Announcement”
+- Watch: https://www.youtube.com/watch?v=-2xHmkpmCBM
+- Why it works: Official launch film from Replit's own channel.
+
+### Replit — “Now Available: Replit Agent 3”
+- Watch: https://www.youtube.com/watch?v=nr6qrQTv7QI
+- Why it works: Official launch film from Replit's own channel.
+
+### Windsurf — “The Windsurf Editor (World’s First Agentic IDE)”
+- Watch: https://www.youtube.com/watch?v=3xk2qG2QPdU
+- Why it works: Official launch film from Windsurf's own channel.
+
+### Dyson — “Dyson. Unveiled.”
+- Watch: https://www.youtube.com/watch?v=H4o5e5M75fg
+- Why it works: Official launch film from Dyson's own channel.
+
+### Framework — “Introducing the new Framework Laptop 16 with NVIDIA® GeForce RTX™ 5070”
+- Watch: https://www.youtube.com/watch?v=OZRG7Og61mw
+- Why it works: Official launch film from Framework's own channel.
+
+### Lovable — “Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.”
+- Watch: https://www.youtube.com/watch?v=xDwR1_vrIg8
+- Why it works: Official launch film from Lovable's own channel.
+
+### Lovable — “Introducing Lovable Cloud & AI”
+- Watch: https://www.youtube.com/watch?v=kcOrTOT7Kko
+- Why it works: Official launch film from Lovable's own channel.
+
+### Runway — “Introducing Runway Gen-4”
+- Watch: https://www.youtube.com/watch?v=uRkfzKYFOxc
+- Why it works: Official launch film from Runway's own channel.
+
+### GoPro — “GoPro: Introducing HERO11 Black — Ultra Versatility + Maximum Performance”
+- Watch: https://www.youtube.com/watch?v=Vejlyg8Y8QY
+- Why it works: Official launch film from GoPro's own channel.
+
+### Dyson — “Dyson CameraJet™: Official launch with James Dyson”
+- Watch: https://www.youtube.com/watch?v=IuP4jZOs4sY
+- Why it works: Official launch film from Dyson's own channel.
+
+### ElevenLabs — “Eleven v3 (alpha) - the most expressive Text to Speech model (cinematic launch video)”
+- Watch: https://www.youtube.com/watch?v=nuT-L5Dq1yM
+- Why it works: Official launch film from ElevenLabs's own channel.
+
+### ElevenLabs — “Introducing Eleven Music”
+- Watch: https://www.youtube.com/watch?v=VDwTSuKbrg8
+- Why it works: Official launch film from ElevenLabs's own channel.
+
+### Gamma — “Introducing Gamma 5”
+- Watch: https://www.youtube.com/watch?v=BIkL_BeYn78
+- Why it works: Official launch film from Gamma's own channel.
+
+### DJI — “DJI - Meet Osmo Pocket”
+- Watch: https://www.youtube.com/watch?v=jS-7aSIEJ3M
+- Why it works: Official launch film from DJI's own channel.
+
+### GoPro — “GoPro: Introducing HERO12 Black”
+- Watch: https://www.youtube.com/watch?v=UZ5G0tVwBkI
+- Why it works: Official launch film from GoPro's own channel.
+
+### Runway — “Introducing Gen-4 References”
+- Watch: https://www.youtube.com/watch?v=QZFhXyiLfFM
+- Why it works: Official launch film from Runway's own channel.
+
+### Gamma — “Introducing Gamma 3.0”
+- Watch: https://www.youtube.com/watch?v=Lruw3yQeZDc
+- Why it works: Official launch film from Gamma's own channel.
+
+### Google — “Introducing Gemini 2.0”
+- Watch: https://www.youtube.com/watch?v=Fs0t6SdODd8
+- Why it works: Official launch film from Google's own channel.
+
+### Rivian — “R1T & R1S Reveal”
+- Watch: https://www.youtube.com/watch?v=l8xy6PZnJps
+- Why it works: Official launch film from Rivian's own channel.
+
+### DJI — “Introducing DJI Osmo Pocket 3”
+- Watch: https://www.youtube.com/watch?v=_Bpwo7JlmII
+- Why it works: Official launch film from DJI's own channel.
+
+### Anthropic — “Introducing Claude Design by Anthropic Labs”
+- Watch: https://www.youtube.com/watch?v=t_LBECIQQqs
+- Why it works: Official launch film from Anthropic's own channel.
+
+### Anthropic — “Introducing Claude Opus 4.5”
+- Watch: https://www.youtube.com/watch?v=56kq0VTkU4k
+- Why it works: Official launch film from Anthropic's own channel.
+
+### OpenAI — “Introducing ChatGPT Atlas”
+- Watch: https://www.youtube.com/watch?v=8UWKxJbjriY
+- Why it works: Official launch film from OpenAI's own channel.
+
+### Meta — “Introducing the Ray-Ban Meta Smart Glasses Collection”
+- Watch: https://www.youtube.com/watch?v=E1LW_MteTho
+- Why it works: Official launch film from Meta's own channel.
+
+### 1X — “NEO The Home Robot”
+- Watch: https://www.youtube.com/watch?v=LTYMWadOW7c
+- Why it works: Official launch film from 1X's own channel.
+
+### Google — “Launching Gemini 2.5”
+- Watch: https://www.youtube.com/watch?v=KXiLPnZdcZI
+- Why it works: Official launch film from Google's own channel.
+
+### GitHub — “GitHub Copilot X”
+- Watch: https://www.youtube.com/watch?v=4RfD5JiXt3A
+- Why it works: Official launch film from GitHub's own channel.
+
+### The Browser Company — “An early peek at Dia, our second product”
+- Watch: https://www.youtube.com/watch?v=C25g53PC5QQ
+- Why it works: Official launch film from The Browser Company's own channel.
+
+### Airbnb — “The Airbnb 2024 Summer Release”
+- Watch: https://www.youtube.com/watch?v=D1MzAMdnoRw
+- Why it works: Official launch film from Airbnb's own channel.
+
+### Rivian — “Meet the New R1”
+- Watch: https://www.youtube.com/watch?v=aHJw-aj9dsw
+- Why it works: Official launch film from Rivian's own channel.
+
+### OpenAI — “Introducing GPT-5.5”
+- Watch: https://www.youtube.com/watch?v=blGtYq9mL18
+- Why it works: Official launch film from OpenAI's own channel.
+
+### Suno — “Introducing v4.5+”
+- Watch: https://www.youtube.com/watch?v=XLa91c7D9AE
+- Why it works: Official launch film from Suno's own channel.
+
+### Ramp — “Introducing Ramp Treasury: Most banks hope you never see this.”
+- Watch: https://www.youtube.com/watch?v=Lmixruu_ISU
+- Why it works: Official launch film from Ramp's own channel.
+
+### Notion — “Introducing Notion AI”
+- Watch: https://www.youtube.com/watch?v=FElBbgnNtVA
+- Why it works: Official launch film from Notion's own channel.
+
+### PostHog — “Introducing Logs by PostHog”
+- Watch: https://www.youtube.com/watch?v=e_SICQg2Wak
+- Why it works: Official launch film from PostHog's own channel.
+
+### Webflow — “Introducing Source by Webflow”
+- Watch: https://www.youtube.com/watch?v=aYC4SMVspD4
+- Why it works: Official launch film from Webflow's own channel.
+
+### Ramp — “Introducing Ramp for Canada”
+- Watch: https://www.youtube.com/watch?v=siLimv2o1wY
+- Why it works: Official launch film from Ramp's own channel.
+
+### Notion — “Meet Notion Calendar”
+- Watch: https://www.youtube.com/watch?v=C4Q2ezioTUM
+- Why it works: Official launch film from Notion's own channel.
+
+### Shopify — “Shopify Editions Summer '24”
+- Watch: https://www.youtube.com/watch?v=6xozUUwKuOQ
+- Why it works: Official launch film from Shopify's own channel.
+
+### Webflow — “Introducing The Webflow Way”
+- Watch: https://www.youtube.com/watch?v=aQP9wY3Rtjo
+- Why it works: Official launch film from Webflow's own channel.
+
+### Canva — “Meet Magic Studio”
+- Watch: https://www.youtube.com/watch?v=bVCRcNlY1yw
+- Why it works: Official launch film from Canva's own channel.
+
+### Adobe — “Introducing the New #AdobeFirefly Image 3 Model”
+- Watch: https://www.youtube.com/watch?v=vpiALnqE-VQ
+- Why it works: Official launch film from Adobe's own channel.
+
+### Slack — “Introducing the new Slack Platform”
+- Watch: https://www.youtube.com/watch?v=j9-8UFTHlvk
+- Why it works: Official launch film from Slack's own channel.
+
+### Adobe — “Introducing Adobe Firefly”
+- Watch: https://www.youtube.com/watch?v=c3z9jYtPx-4
+- Why it works: Official launch film from Adobe's own channel.
+
+### Brex — “Introducing Brex Empower”
+- Watch: https://www.youtube.com/watch?v=DkfYC66rAAU
+- Why it works: Official launch film from Brex's own channel.
+
+### Brex — “Brex 2025 Fall Release: Introducing Intelligent Finance”
+- Watch: https://www.youtube.com/watch?v=QCOsZQ6vNco
+- Why it works: Official launch film from Brex's own channel.
+
+### Slack — “Introducing Slack Frontline For Non-Desk Workers”
+- Watch: https://www.youtube.com/watch?v=mFKATSZkOgA
+- Why it works: Official launch film from Slack's own channel.
+
+### Calendly — “Introducing the New Calendly”
+- Watch: https://www.youtube.com/watch?v=uWdLrmM0Fj8
+- Why it works: Official launch film from Calendly's own channel.
+
+### Retool — “Introducing Enterprise AppGen: AI-Assisted Development from Retool”
+- Watch: https://www.youtube.com/watch?v=_Gm1YRlbebw
+- Why it works: Official launch film from Retool's own channel.
+
+### Miro — “Introducing the Innovation Workspace: AI-Powered Collaboration Platform for Teams”
+- Watch: https://www.youtube.com/watch?v=pqaSH1Ibw-g
+- Why it works: Official launch film from Miro's own channel.
+
+### Spline — “Introducing Omma - 3D, Apps, and Websites”
+- Watch: https://www.youtube.com/watch?v=8tbyVaWkYfY
+- Why it works: Official launch film from Spline's own channel.
+
+### Rive — “Announcing the new Rive”
+- Watch: https://www.youtube.com/watch?v=inNaaPYsRCU
+- Why it works: Official launch film from Rive's own channel.
+
+### Spline — “Introducing 3D in Hana - A new way to combine 3D and 2D”
+- Watch: https://www.youtube.com/watch?v=Jsdl0fsn764
+- Why it works: Official launch film from Spline's own channel.
+
+### Pitch — “Introducing Pitch 2.0”
+- Watch: https://www.youtube.com/watch?v=tqfeE5G36tM
+- Why it works: Official launch film from Pitch's own channel.
+
+### Typeform — “Introducing Typeform for Growth”
+- Watch: https://www.youtube.com/watch?v=lQcXq-66GvI
+- Why it works: Official launch film from Typeform's own channel.
+
+### Dropbox — “Dropbox Dash: AI that understands you and your work”
+- Watch: https://www.youtube.com/watch?v=8Ab9EyV7DGY
+- Why it works: Official launch film from Dropbox's own channel.
+
+### Figma — “All the Launches at Config 2024”
+- Watch: https://www.youtube.com/watch?v=0wCIP2Ox-EQ
+- Why it works: Official launch film from Figma's own channel.
+
+### Stripe — “Launch your own stablecoin, agentic commerce tools, and more”
+- Watch: https://www.youtube.com/watch?v=_Gi3to6aUCQ
+- Why it works: Official launch film from Stripe's own channel.
+
+### Descript — “It's here: the all-new Descript + Series C led by OpenAI Startup Fund”
+- Watch: https://www.youtube.com/watch?v=8ABeZ0cxLNE
+- Why it works: Official launch film from Descript's own channel.
+
+### Mercury — “All Startups Start Somewhere”
+- Watch: https://www.youtube.com/watch?v=CVfOBvc60L4
+- Why it works: Official launch film from Mercury's own channel.
+
+### Stripe — “The new Stripe Connect”
+- Watch: https://www.youtube.com/watch?v=UtN3c6hnils
+- Why it works: Official launch film from Stripe's own channel.
 
 ## Landing Pages
 
@@ -242,6 +546,191 @@ Homepages that set the bar for hierarchy, motion and confidence. Each card opens
 - URL: https://basement.studio
 - Category: studio · Tags: dark, playful, bold, irreverent
 - Why it works: Dark, high-energy studio site with irreverent copy ('We make cool shit that performs').
+
+### Rive
+- URL: https://rive.app
+- Category: studio · Tags: motion, interactive, dark
+- Why it works: The product's own interactive animations run live on the page.
+
+### Spline
+- URL: https://spline.design
+- Category: 3d · Tags: 3d, interactive, gradient
+- Why it works: Interactive 3D sits right in the hero instead of a screenshot.
+
+### Lovable
+- URL: https://lovable.dev
+- Category: ai · Tags: gradient, minimal, prompt-first
+- Why it works: A prompt box is the whole hero, over a soft gradient.
+
+### Replit
+- URL: https://replit.com
+- Category: dev tools · Tags: bold, prompt-first, colour
+- Why it works: Confident colour and a prompt-first hero that gets you building.
+
+### Anthropic
+- URL: https://www.anthropic.com
+- Category: ai · Tags: editorial, warm, type-led
+- Why it works: Warm, editorial type with generous whitespace and calm illustration.
+
+### OpenAI
+- URL: https://openai.com
+- Category: ai · Tags: minimal, type-led, editorial
+- Why it works: Quiet, type-led pages where large imagery does the talking.
+
+### ElevenLabs
+- URL: https://elevenlabs.io
+- Category: ai · Tags: minimal, audio, demo
+- Why it works: Voice demos live on the page, so the product proves itself.
+
+### Runway
+- URL: https://runway.com
+- Category: ai · Tags: video, dark, cinematic
+- Why it works: Video-first: the model's own output is the design.
+
+### Luma
+- URL: https://lumalabs.ai
+- Category: ai · Tags: video, cinematic, minimal
+- Why it works: Generated footage carries the page with very little chrome.
+
+### Krea
+- URL: https://www.krea.ai
+- Category: ai · Tags: grid, playful, gallery
+- Why it works: A busy, playful wall of generated work shows range fast.
+
+### Loops
+- URL: https://loops.so
+- Category: productivity · Tags: friendly, minimal, calm
+- Why it works: Calm palette and friendly voice for an email product.
+
+### Dub
+- URL: https://dub.co
+- Category: dev tools · Tags: monochrome, detailed, illustration
+- Why it works: Crisp monochrome with finely drawn product illustrations.
+
+### Mintlify
+- URL: https://mintlify.com
+- Category: dev tools · Tags: clean, docs, minimal
+- Why it works: A docs company whose own pages read like great documentation.
+
+### Zed
+- URL: https://zed.dev
+- Category: dev tools · Tags: technical, clean, demo
+- Why it works: Editor demos and performance claims in a clean technical layout.
+
+### Warp
+- URL: https://www.warp.dev
+- Category: dev tools · Tags: dark, product-led, colour
+- Why it works: The terminal is shown large, dark, with sharp colour accents.
+
+### Oura
+- URL: https://ouraring.com
+- Category: hardware · Tags: photography, premium, calm
+- Why it works: Product photography does the work in a calm, premium palette.
+
+### Monzo
+- URL: https://monzo.com
+- Category: fintech · Tags: colour, friendly, bold
+- Why it works: A single hot coral and a friendly voice run through everything.
+
+### Pentagram
+- URL: https://www.pentagram.com
+- Category: studio · Tags: editorial, grid, work-led
+- Why it works: A design studio's own grid: the work leads, the chrome stays out of the way.
+
+### Locomotive
+- URL: https://locomotive.ca
+- Category: studio · Tags: motion, scroll, editorial
+- Why it works: A studio site known for smooth, scroll-driven motion.
+
+### Active Theory
+- URL: https://activetheory.net
+- Category: 3d · Tags: webgl, 3d, immersive
+- Why it works: A WebGL-heavy studio showcase that treats the browser as a stage.
+
+### Resn
+- URL: https://resn.co.nz
+- Category: studio · Tags: playful, experimental, interactive
+- Why it works: Experimental, playful interactions from a long-running creative studio.
+
+### Cuberto
+- URL: https://cuberto.com
+- Category: studio · Tags: motion, cursor, agency
+- Why it works: Motion-rich agency site with custom cursor effects.
+
+### Sunsama
+- URL: https://www.sunsama.com
+- Category: productivity · Tags: calm, soft, product-led
+- Why it works: A calm planner with a soft palette and clear product shots.
+
+### Things
+- URL: https://culturedcode.com/things/
+- Category: productivity · Tags: apple-style, warm, simple
+- Why it works: An Apple-style showcase that stays simple and warm.
+
+### Endel
+- URL: https://endel.io
+- Category: consumer · Tags: atmospheric, gradient, calm
+- Why it works: Atmospheric visuals that match the sound it sells.
+
+### Figma
+- URL: https://www.figma.com
+- Category: design · Tags: colour-blocking, bold, product-led
+- Why it works: Bold colour-blocked sections with the product shown in context.
+
+### Webflow
+- URL: https://webflow.com
+- Category: design · Tags: interactive, bold, motion
+- Why it works: An interaction-rich page that demonstrates what the product builds.
+
+### Apple Vision Pro
+- URL: https://www.apple.com/apple-vision-pro/
+- Category: hardware · Tags: scroll, cinematic, product-led
+- Why it works: Apple's scroll-driven product storytelling at its most cinematic.
+
+### Bruno Simon
+- URL: https://bruno-simon.com
+- Category: 3d · Tags: 3d, game, portfolio
+- Why it works: A portfolio you drive through in 3D.
+
+### Dennis Snellenberg
+- URL: https://dennissnellenberg.com
+- Category: portfolio · Tags: motion, minimal, type-led
+- Why it works: A portfolio with refined page transitions and big type.
+
+### Lando Norris
+- URL: https://landonorris.com
+- Category: consumer · Tags: bold, motion, 3d
+- Why it works: A personal brand site with a loud identity and playful motion.
+
+### Darkroom
+- URL: https://darkroom.engineering
+- Category: studio · Tags: webgl, motion, minimal
+- Why it works: A small studio known for smooth, technical front-end craft.
+
+### Obys
+- URL: https://obys.agency
+- Category: studio · Tags: editorial, motion, agency
+- Why it works: An agency site with editorial layouts and confident motion.
+
+### Immersive Garden
+- URL: https://immersive-g.com
+- Category: studio · Tags: webgl, immersive, cinematic
+- Why it works: An immersive studio site that leans on WebGL and film-like pacing.
+
+### Jitter
+- URL: https://jitter.video
+- Category: design · Tags: motion, playful, product-led
+- Why it works: A motion-design tool that shows its output as the pitch.
+
+### Emil Kowalski
+- URL: https://emilkowal.ski
+- Category: portfolio · Tags: minimal, craft, interaction
+- Why it works: A designer-engineer's site where small interaction details are the point.
+
+### Paco
+- URL: https://paco.me
+- Category: portfolio · Tags: minimal, type-led, craft
+- Why it works: A minimal personal site with precise type and interaction details.
 
 ## Typefaces
 
@@ -549,14 +1038,61 @@ Imperfect, childlike line work and wobbly shapes that signal human authorship. A
 - Good for: consumer brands, packaging, social posts, education and kids content
 - References: [Creative Bloq: Illustration trends for 2026](https://www.creativebloq.com/art/illustration/messy-meaningful-and-made-by-humans-the-biggest-illustration-trends-for-2026), [DesignRush: Naive design trend 2026](https://www.designrush.com/best-designs/print/trends/naive-design-trend-2026), [Kittl: Doodle art design](https://www.kittl.com/blogs/doodle-art-design-stl/)
 
+## Craft Tools
+
+Open-source skills and libraries for making work that feels hand-made: loose sketches, paper, motion styles, and anti-slop checks.
+
+### anidoodle
+- Repo: https://github.com/alexgreensh/anidoodle
+- Agent skill · license: Apache-2.0 · works with: Claude Code · Codex · Grok Build
+- By: Alex Greensh
+- What it does: 32 hand-drawn styles that draw themselves step by step. Same source, identical render every time.
+
+### papercraft
+- Repo: https://github.com/xikhar/papercraft
+- Agent skill · license: MIT · works with: AI coding agents
+- By: xikhar
+- What it does: Pop-up paper scenes for pages, games and animation, with reusable three.js and Canvas code.
+
+### mg-styles-15
+- Repo: https://github.com/Vincentwei1021/mg-styles-15
+- Style library · license: MIT · works with: Any AI coding assistant
+- By: Vincentwei1021
+- What it does: Fifteen 10-second motion films, each with its prompt and source. Study a style, copy the prompt.
+
+### unslop
+- Repo: https://github.com/heydamir/unslop
+- Agent skill · license: CC BY 4.0 · works with: Claude Code · Codex · Antigravity
+- By: Damir Sokolovsky
+- What it does: Audits a screen for generic AI tells, sets a direction for your product, then fixes it in passes.
+
+### Hallmark
+- Repo: https://github.com/Nutlope/hallmark
+- Agent skill · license: MIT · works with: Claude Code · Codex · Cursor · OpenCode
+- By: Nutlope
+- What it does: Builds pages from a catalog of fifty themes and lints out machine-looking patterns before you ship.
+
+### Open Design
+- Repo: https://github.com/nexu-io/open-design
+- Design workspace · license: Apache-2.0 · works with: Local-first, teams and agents
+- By: nexu-io
+- What it does: A workspace where teams and agents make prototypes, decks and images, then iterate on them together.
+
+### Excalidraw
+- Repo: https://github.com/excalidraw/excalidraw
+- Whiteboard · license: MIT · works with: Browser
+- By: Excalidraw
+- What it does: Hand-drawn diagrams and quick plans. The sketchy look keeps early ideas loose and human.
+
 ## Credits
 
-- [Okara — Launch Library](https://okara.ai/launch-library) — Launch films marked “via Okara”
-- [echai ventures — Startup videos](https://echai.ventures/videos?category=launch) — Discovery of official YouTube launches
+- [Okara Launch Library](https://okara.ai/launch-library) — Launch films marked “via Okara”
+- [echai ventures](https://echai.ventures/videos?category=launch) — Finding official launch videos
 - [Refero](https://refero.design) — Landing page inspiration
-- [Taste — buildwithtaste.com](https://buildwithtaste.com/discover) — The “why it works” note format
+- [Taste](https://buildwithtaste.com/discover) — The “why it works” note idea
 - [Typewolf](https://www.typewolf.com) — Fonts in the wild
 - [Fonts In Use](https://fontsinuse.com) — Typeface usage
-- [Google Fonts & Fontshare](https://fonts.google.com) — Live specimens
+- [Google Fonts & Fontshare](https://fonts.google.com) — Live font previews
+- [Every repo in Craft Tools](https://github.com/hash-anmol/tastebook/blob/main/data/tools.json) — Credit to each author
 
 All referenced work belongs to its creators. Tastebook links to originals and does not rehost them.

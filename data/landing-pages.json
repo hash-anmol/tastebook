@@ -303,5 +303,412 @@
       "irreverent"
     ],
     "note": "Dark, high-energy studio site with irreverent copy ('We make cool shit that performs')."
+  },
+  {
+    "name": "Rive",
+    "url": "https://rive.app",
+    "category": "studio",
+    "tags": [
+      "motion",
+      "interactive",
+      "dark"
+    ],
+    "note": "The product's own interactive animations run live on the page."
+  },
+  {
+    "name": "Spline",
+    "url": "https://spline.design",
+    "category": "3d",
+    "tags": [
+      "3d",
+      "interactive",
+      "gradient"
+    ],
+    "note": "Interactive 3D sits right in the hero instead of a screenshot."
+  },
+  {
+    "name": "Lovable",
+    "url": "https://lovable.dev",
+    "category": "ai",
+    "tags": [
+      "gradient",
+      "minimal",
+      "prompt-first"
+    ],
+    "note": "A prompt box is the whole hero, over a soft gradient."
+  },
+  {
+    "name": "Replit",
+    "url": "https://replit.com",
+    "category": "dev tools",
+    "tags": [
+      "bold",
+      "prompt-first",
+      "colour"
+    ],
+    "note": "Confident colour and a prompt-first hero that gets you building."
+  },
+  {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com",
+    "category": "ai",
+    "tags": [
+      "editorial",
+      "warm",
+      "type-led"
+    ],
+    "note": "Warm, editorial type with generous whitespace and calm illustration."
+  },
+  {
+    "name": "OpenAI",
+    "url": "https://openai.com",
+    "category": "ai",
+    "tags": [
+      "minimal",
+      "type-led",
+      "editorial"
+    ],
+    "note": "Quiet, type-led pages where large imagery does the talking."
+  },
+  {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "ai",
+    "tags": [
+      "minimal",
+      "audio",
+      "demo"
+    ],
+    "note": "Voice demos live on the page, so the product proves itself."
+  },
+  {
+    "name": "Runway",
+    "url": "https://runway.com",
+    "category": "ai",
+    "tags": [
+      "video",
+      "dark",
+      "cinematic"
+    ],
+    "note": "Video-first: the model's own output is the design."
+  },
+  {
+    "name": "Luma",
+    "url": "https://lumalabs.ai",
+    "category": "ai",
+    "tags": [
+      "video",
+      "cinematic",
+      "minimal"
+    ],
+    "note": "Generated footage carries the page with very little chrome."
+  },
+  {
+    "name": "Krea",
+    "url": "https://www.krea.ai",
+    "category": "ai",
+    "tags": [
+      "grid",
+      "playful",
+      "gallery"
+    ],
+    "note": "A busy, playful wall of generated work shows range fast."
+  },
+  {
+    "name": "Loops",
+    "url": "https://loops.so",
+    "category": "productivity",
+    "tags": [
+      "friendly",
+      "minimal",
+      "calm"
+    ],
+    "note": "Calm palette and friendly voice for an email product."
+  },
+  {
+    "name": "Dub",
+    "url": "https://dub.co",
+    "category": "dev tools",
+    "tags": [
+      "monochrome",
+      "detailed",
+      "illustration"
+    ],
+    "note": "Crisp monochrome with finely drawn product illustrations."
+  },
+  {
+    "name": "Mintlify",
+    "url": "https://mintlify.com",
+    "category": "dev tools",
+    "tags": [
+      "clean",
+      "docs",
+      "minimal"
+    ],
+    "note": "A docs company whose own pages read like great documentation."
+  },
+  {
+    "name": "Zed",
+    "url": "https://zed.dev",
+    "category": "dev tools",
+    "tags": [
+      "technical",
+      "clean",
+      "demo"
+    ],
+    "note": "Editor demos and performance claims in a clean technical layout."
+  },
+  {
+    "name": "Warp",
+    "url": "https://www.warp.dev",
+    "category": "dev tools",
+    "tags": [
+      "dark",
+      "product-led",
+      "colour"
+    ],
+    "note": "The terminal is shown large, dark, with sharp colour accents."
+  },
+  {
+    "name": "Oura",
+    "url": "https://ouraring.com",
+    "category": "hardware",
+    "tags": [
+      "photography",
+      "premium",
+      "calm"
+    ],
+    "note": "Product photography does the work in a calm, premium palette."
+  },
+  {
+    "name": "Monzo",
+    "url": "https://monzo.com",
+    "category": "fintech",
+    "tags": [
+      "colour",
+      "friendly",
+      "bold"
+    ],
+    "note": "A single hot coral and a friendly voice run through everything."
+  },
+  {
+    "name": "Pentagram",
+    "url": "https://www.pentagram.com",
+    "category": "studio",
+    "tags": [
+      "editorial",
+      "grid",
+      "work-led"
+    ],
+    "note": "A design studio's own grid: the work leads, the chrome stays out of the way."
+  },
+  {
+    "name": "Locomotive",
+    "url": "https://locomotive.ca",
+    "category": "studio",
+    "tags": [
+      "motion",
+      "scroll",
+      "editorial"
+    ],
+    "note": "A studio site known for smooth, scroll-driven motion."
+  },
+  {
+    "name": "Active Theory",
+    "url": "https://activetheory.net",
+    "category": "3d",
+    "tags": [
+      "webgl",
+      "3d",
+      "immersive"
+    ],
+    "note": "A WebGL-heavy studio showcase that treats the browser as a stage."
+  },
+  {
+    "name": "Resn",
+    "url": "https://resn.co.nz",
+    "category": "studio",
+    "tags": [
+      "playful",
+      "experimental",
+      "interactive"
+    ],
+    "note": "Experimental, playful interactions from a long-running creative studio."
+  },
+  {
+    "name": "Cuberto",
+    "url": "https://cuberto.com",
+    "category": "studio",
+    "tags": [
+      "motion",
+      "cursor",
+      "agency"
+    ],
+    "note": "Motion-rich agency site with custom cursor effects."
+  },
+  {
+    "name": "Sunsama",
+    "url": "https://www.sunsama.com",
+    "category": "productivity",
+    "tags": [
+      "calm",
+      "soft",
+      "product-led"
+    ],
+    "note": "A calm planner with a soft palette and clear product shots."
+  },
+  {
+    "name": "Things",
+    "url": "https://culturedcode.com/things/",
+    "category": "productivity",
+    "tags": [
+      "apple-style",
+      "warm",
+      "simple"
+    ],
+    "note": "An Apple-style showcase that stays simple and warm."
+  },
+  {
+    "name": "Endel",
+    "url": "https://endel.io",
+    "category": "consumer",
+    "tags": [
+      "atmospheric",
+      "gradient",
+      "calm"
+    ],
+    "note": "Atmospheric visuals that match the sound it sells."
+  },
+  {
+    "name": "Figma",
+    "url": "https://www.figma.com",
+    "category": "design",
+    "tags": [
+      "colour-blocking",
+      "bold",
+      "product-led"
+    ],
+    "note": "Bold colour-blocked sections with the product shown in context."
+  },
+  {
+    "name": "Webflow",
+    "url": "https://webflow.com",
+    "category": "design",
+    "tags": [
+      "interactive",
+      "bold",
+      "motion"
+    ],
+    "note": "An interaction-rich page that demonstrates what the product builds."
+  },
+  {
+    "name": "Apple Vision Pro",
+    "url": "https://www.apple.com/apple-vision-pro/",
+    "category": "hardware",
+    "tags": [
+      "scroll",
+      "cinematic",
+      "product-led"
+    ],
+    "note": "Apple's scroll-driven product storytelling at its most cinematic."
+  },
+  {
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com",
+    "category": "3d",
+    "tags": [
+      "3d",
+      "game",
+      "portfolio"
+    ],
+    "note": "A portfolio you drive through in 3D."
+  },
+  {
+    "name": "Dennis Snellenberg",
+    "url": "https://dennissnellenberg.com",
+    "category": "portfolio",
+    "tags": [
+      "motion",
+      "minimal",
+      "type-led"
+    ],
+    "note": "A portfolio with refined page transitions and big type."
+  },
+  {
+    "name": "Lando Norris",
+    "url": "https://landonorris.com",
+    "category": "consumer",
+    "tags": [
+      "bold",
+      "motion",
+      "3d"
+    ],
+    "note": "A personal brand site with a loud identity and playful motion."
+  },
+  {
+    "name": "Darkroom",
+    "url": "https://darkroom.engineering",
+    "category": "studio",
+    "tags": [
+      "webgl",
+      "motion",
+      "minimal"
+    ],
+    "note": "A small studio known for smooth, technical front-end craft."
+  },
+  {
+    "name": "Obys",
+    "url": "https://obys.agency",
+    "category": "studio",
+    "tags": [
+      "editorial",
+      "motion",
+      "agency"
+    ],
+    "note": "An agency site with editorial layouts and confident motion."
+  },
+  {
+    "name": "Immersive Garden",
+    "url": "https://immersive-g.com",
+    "category": "studio",
+    "tags": [
+      "webgl",
+      "immersive",
+      "cinematic"
+    ],
+    "note": "An immersive studio site that leans on WebGL and film-like pacing."
+  },
+  {
+    "name": "Jitter",
+    "url": "https://jitter.video",
+    "category": "design",
+    "tags": [
+      "motion",
+      "playful",
+      "product-led"
+    ],
+    "note": "A motion-design tool that shows its output as the pitch."
+  },
+  {
+    "name": "Emil Kowalski",
+    "url": "https://emilkowal.ski",
+    "category": "portfolio",
+    "tags": [
+      "minimal",
+      "craft",
+      "interaction"
+    ],
+    "note": "A designer-engineer's site where small interaction details are the point."
+  },
+  {
+    "name": "Paco",
+    "url": "https://paco.me",
+    "category": "portfolio",
+    "tags": [
+      "minimal",
+      "type-led",
+      "craft"
+    ],
+    "note": "A minimal personal site with precise type and interaction details."
   }
 ]
